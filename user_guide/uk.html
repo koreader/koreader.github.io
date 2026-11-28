@@ -4164,78 +4164,78 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 
 					<p>У вікні, яке відкрилося, впишіть <span class="ui">ім'я користувача</span> та <span class="ui">пароль</span>, а потім натисніть кнопку <span class="ui">Зареєструватись</span>. Це створить обліковий запис на <span class="external">сервері синхронізації KOReader</span>, який буде зберігати ваш поступ читання.</p>
 
-					<div class="L3-Smaller-heading">2. Login to your sync account</div>
+					<div class="L3-Smaller-heading">2. Вхід до облікового запису синхронізації</div>
 
-					<p>Open the same menu on the devices that you want to sync. Enter your <span class="ui">username</span> and <span class="ui">password</span> and this time press the <span class="ui">Login</span> button. After this, your devices will be connected to your sync account.</p>
+					<p>Відкрийте те ж меню на пристрої, який бажаєте синхронізувати. Впишіть своє <span class="ui">ім'я користувача</span> та <span class="ui">пароль</span> і цього разу натисніть кнопку <span class="ui">Увійти</span>. Після цього пристрій буде підключений до вашого облікового запису синронізації.</p>
 
-					<p>You can give recognizable names to your devices. Again from the same menu, press the <span class="ui">Device hostname</span> and enter a name for the current device.</p>
+					<p>Для пристрою можна призначити впізнавану назву. Знову ж, в тому ж меню натисніть <span class="ui">Назва хосту пристрою</span> і впишіть назву для цього пристрою.</p>
 
-					<div class="L3-Smaller-heading">3. Sync your progress</div>
+					<div class="L3-Smaller-heading">3. Синхронізація поступу</div>
 
-					<p>After everything is set up, you can synchronize your reading progress automatically or manually:</p>
+					<p>Коли все налаштовано, можна автоматично або власноруч синхронізувати поступ читання:</p>
 
 					<ul>
-						<li><b>Automatic sync:</b> To synchronize <b>automatically</b>, enable the <span class="ui">Automatically keep documents in sync</span> menu item. Now whenever you <b>close a book</b> or <b>suspend/resume your device</b>, KOReader will send your reading progress to the server (of course this requires an available network connection).</li>
+						<li><b>Автоматична синхронізація.</b> Щоб синхронізувати <b>автоматично</b>, увімкніть пункт меню <span class="ui">Автоматично синхронізувати документи</span>. Тепер після кожного <b>закриття книги</b> або <b>призупинення/відновлення роботи пристрою</b>, KOReader буде надсилати ваш поступ читання на сервер (звісно, це потребує робочого з'єднання з Інтернетом).</li>
 
-						<li><b>Manual sync:</b> If you don't have constant internet connection on your device for battery or availability reasons, you can choose to synchronize <b>manually</b>. You have many options to trigger a synchronization:
+						<li><b>Синхронізація власноруч.</b> Якщо пристрій не має постійного з'єднання з Інтернетом через розряд акумулятора абощо, можна обрати синхронізацію <b>власноруч</b>. Є багато варіантів, як ініціювати синхронізацію:
 
 						<ol>
-							<li><b>From the menu:</b> In the <span class="ui">Progress sync</span> plugin's menu you can press the <span class="ui">Push progress from this device now</span> menu item to send your progress on the current device to the server. To receive the latest progress from the server, press <span class="ui">Pull progress from other devices now</span> menu item.</li>
+							<li><b>З меню.</b> У меню модуля <span class="ui">Синхронізація поступу</span> можна натиснути пункт меню <span class="ui">Надіслати поступ з цього пристрою зараз</span>, щоб надіслати ваш поступ на даному пристрої на сервер. Щоб отримати останній поступ з сервера, натисніть пункт меню <span class="ui">Отримати поступ з інших пристроїв зараз</span>.</li>
 
-							<li><b>With gestures:</b> These actions (push/pull progress) are available in the <span class="ui">Gesture manager</span> so you can assign them to any gesture you like.</li>
+							<li><b>Жестами.</b> Дії (надіслати/отримати поступ) доступні у <span class="ui">Менеджері жестів</span>, тож можна призначити їх на будь-який жест.</li>
 
-							<li><b>With quick menu:</b> You can add these actions to your <span class="ui">Quick Menu</span>.</li>
+							<li><b>З Швидкого меню.</b> Можна додати цю дію до <span class="ui">Швидкого меню</span>.</li>
 
-							<li><b>From profiles:</b> You can add these actions to your <span class="ui">Profiles</span>. Especially with the auto-execute feature of <span class="ui">profiles</span>, you can trigger sync with various filters and conditions.</li>
+							<li><b>З профілів.</b> Можна додати ці дії до <span class="ui">Профілів</span>. Особливо з функцією автовиконання <span class="ui">профілів</span>, можна ініціювати синхронізацію з різними фільтрами та умовами.</li>
 						</ol></li>
 					</ul>
 
-					<div class="L3-Smaller-heading">Document matching method options</div>
+					<div class="L3-Smaller-heading">Варіанти методів зіставлення документів</div>
 
-					<p>In order to sync the progress of a document on two different devices, KOReader first has to identify these two files as "same". Sometimes this can be tricky, so we have two methods that you can choose from, depending on your usage of KOReader. You can change the method from the <span class="ui">Document matching method</span> option in the <b>progress sync</b> menu.</p>
-
-					<br>
-					<p><b>Binary matching (default)</b></p>
-					<p>By default, <b>progress sync</b> uses <span class="ui">Binary matching</span> method to identify the files. In this method, KOReader generates a partial <b>MD5 hash</b> of the file’s content (which looks like this: 0b229176d4e8db7f...). Any tiny change to the file, completely changes this hash so <b>binary matching</b> method works only if both files are perfectly identical.</p>
-
-					<p>If you are copying the <b>exact same file</b> manually to all your devices, this method should work. But for example if you are using <span class="external">Calibre</span> to send books to your devices, <b>binary matching</b> will fail.</p>
-
-					<p>Because <span class="external">Calibre</span> writes its own information like <b>viewer progress</b> directly into the file, which changes the <b>file hash calculation</b>, so KOReader will treat these files (original and <span class="external">Calibre</span> modified) as two different books. If you have this problem you can use the alternative method explained below.</p>
+					<p>Щоб синхронізувати поступ читання документу на двох різних пристроях, KOReader спершу повинен ідентифікувати ці два файли як «один і той же». Іноді це може бути непросто, тому є два методи, з яких можна обирати, залежно від способу використання KOReader. Метод можна змінити у функції <span class="ui">Метод зіставлення документів</span> у меню <b>синхронізація поступу</b>.</p>
 
 					<br>
-					<p><b>Filename matching</b></p>
+					<p><b>Двійкове зіставлення (типово)</b></p>
+					<p>Типово, <b>синхронізація поступу</b> використовує метод <span class="ui">Двійкового зіставлення</span>, щоб ідентифікувати файли. У цьому методі KOReader генерує частковий <b>MD5-хеш</b> вмісту файлу (виглядає приблизно так: 0b229176d4e8db7f...). Будь-які дрібні зміни у файлі повністю змінюють цей хеш, тож метод <b>двійкового зіставлення</b> працює лише якщо обидва файли є ідентичними.</p>
 
-					<p>This is a "looser" matching method designed for users whose files might vary slightly between devices due to the changes made to the documents by other software like <span class="external">Calibre</span>, as explained above.</p>
+					<p>Якщо ви власноруч копіюєте <b>той самий файл</b> на усі пристрої, цей метод повинен працювати. Однак, наприклад, якщо для надсилання файлів на пристрої використовуєте <span class="external">Calibre</span>, <b>двійкове зіставлення</b> не буде працювати.</p>
 
-					<p>In this method, KOReader only checks if the <b>filenames (including the extension) of the two documents</b> are identical to match them. So if you are using <span class="external">Calibre</span> or some other library management software to manage your library across different devices, you can change to <span class="ui">Filename matching</span>.</p>
+					<p>Так відбувається, бо <span class="external">Calibre</span> дописує власну інформацію, на зразок <b>поступу перегляду</b>, просто у файл, що змінює <b>обчислення хешу файлу</b>, тож KOReader буде розглядати ці файли (оригінальний і змінений програмою <span class="external">Calibre</span>) як дві різні книги. Якщо така проблема виникла, можна використати альтернативний метод, описаний нижче.</p>
 
-					<div class="info"><span class="microns_info" title="Contextual information"></span> You can also have a look at the <a href="#L2-metadatastorage" class="internalink">Book metadata storage options</a> section of the guide for in-depth information.</div>
+					<br>
+					<p><b>Заставлення назв файлів</b></p>
 
-					<div class="L3-Smaller-heading">Privacy and security of the synchronization process</div>
+					<p>Це «нечіткий» метод зіставлення, розроблений для користувачів, чиї файли на різних пристроях можуть мати невеликі відмінності через зміни, внесені у документи іншими програмами на зразок <span class="external">Calibre</span>.</p>
+
+					<p>У цьому методі KOReader перевіряє й зіставляє тільки чи <b>назви файлів (включаючи розширення) двох документів</b> є ідентичними. Тож якщо ви використовуєте <span class="external">Calibre</span> або інше програмне забезпечення для керування власною бібліотекою на різних пристроях, метод можна змінити на <span class="ui">Зіставлення назв файлів</span>.</p>
+
+					<div class="info"><span class="microns_info" title="Контекстна інформація"></span> Детальніші відомості про це можна прочитати у розділі <a href="#L2-metadatastorage" class="internalink">Сховище метаданих книги</a>.</div>
+
+					<div class="L3-Smaller-heading">Приватність і безпека процесу синхронізації</div>
 
 					<ul>
-						<li><span class="external">KOReader sync server</span>, the software that handles KOReader's synchronization process is an open-source project. You can find more information including the source code on its <a href="https://github.com/koreader/koreader-sync-server">GitHub page</a>.</li>
+						<li><span class="external">Сервер синхронізації KOReader</span> – це програмне забезпечення, яке відповідає за процес синхронізації KOReader. Проєкт має відкритий вихідний код. Більше відомостей, включно з вихідним кодом, можна знайти на цій <a href="https://github.com/koreader/koreader-sync-server">сторінці GitHub</a>.</li>
 
-						<li>Synchronization server <b>does not store file name or content</b>. This means, the server can't know what you are reading. When you synchronize the progress of a document, only this information is transferred and kept on the server:
+						<li>Сервер синхронізації <b>не зберігає назви чи вміст файлів</b>. Це означає, що сервер не може знати, що ви читаєте. Коли синхронізується поступ читання документа, передається і зберігається на сервері лише ця інформація:
 
 							<ol>
-								<li>User name (that you have chosen)</li>
-								<li>Unique id of the document (MD5 hash of the file which looks like this: 0b229176...)</li>
-								<li>Furthest reading position for this document</li>
+								<li>Ім'я користувача (вказане вами)</li>
+								<li>Унікальний ідентифікатор документа (MD5-хеш файлу, який виглядає так: 0b229176...)</li>
+								<li>Останнє місце читання конкретного документа</li>
 							</ol></li>
 
-						<li>Your password <b>is not stored</b> on the server (only a MD5 hash is kept).</li>
+						<li>Ваш пароль <b>не зберігається</b> на сервері (зберігається лише MD5-хеш).</li>
 
-						<li>All communication between KOReader and the sync server is secured with HTTPS.</li>
+						<li>Весь обмін даними між KOReader і сервером синхронізації захищено за допомогою HTTPS.</li>
 					</ul>
 
-					<div class="L3-Smaller-heading">Hosting your own sync server <span class="microns_warning" title="Advanced topic"></span></div>
+					<div class="L3-Smaller-heading">Розміщення власного сервера синхронізації <span class="microns_warning" title="Тема поглибленого рівня"></span></div>
 
-					<p>You also have the option to host your own sync server if you wish. You can use the official <a href="https://github.com/koreader/koreader-sync-server">KOReader sync server</a> or one of the alternatives you can see on this <a href="https://github.com/ruiribeiro04/awesome-koreader/#sync-servers-self-hosted">page</a>.</p>
+					<p>Кожен, за бажанням, має змогу розмістити власний сервер синхронізації. Можна використовувати офіційний <a href="https://github.com/koreader/koreader-sync-server">сервер синхронізації KOReader</a> або одну з альтернатив, які можна побачити на цій <a href="https://github.com/ruiribeiro04/awesome-koreader/#sync-servers-self-hosted">сторінці</a>.</p>
 
-					<p>There are also other projects like <a href="https://github.com/janeczku/calibre-web">Calibre-Web</a> which are library management solutions with an integrated <b>KOReader sync server</b>.</p>
+					<p>Існують також інші проєкти, на зразок <a href="https://github.com/janeczku/calibre-web">Calibre-Web</a>, які дозволяють керувати власною цифровою бібліотекою за допомогою інтегрованого <b>сервера синхронізації KOReader</b>.</p>
 
-					<div class="L2-Sub-heading" id="L2-metadataarchive" data-jump>9.7 Book Metadata Archive</div>
+					<div class="L2-Sub-heading" id="L2-metadataarchive" data-jump>9.7 Архів метаданих книги</div>
 
 					<p>First we will explain KOReader's file deletion behavior so you will better understand the <b>Book Metadata Archive</b> feature:</p>
 
