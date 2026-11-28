@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-28 10:52+0000\n"
-"PO-Revision-Date: 2026-11-28 10:51+0000\n"
+"PO-Revision-Date: 2026-11-28 15:37+0000\n"
 "Last-Translator: Vitalii <stopchan@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Ukrainian <https://hosted.weblate.org/projects/koreader/user-"
 "guide/uk/>\n"
@@ -11829,7 +11829,7 @@ msgstr ""
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:5340-6
 msgid "2. Login to your sync account"
-msgstr ""
+msgstr "2. Вхід до облікового запису синхронізації"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:5342-6
 msgid ""
@@ -11838,6 +11838,10 @@ msgid ""
 "time press the <span class=\"ui\">Login</span> button. After this, your "
 "devices will be connected to your sync account."
 msgstr ""
+"Відкрийте те ж меню на пристрої, який бажаєте синхронізувати. Впишіть своє "
+"<span class=\"ui\">ім'я користувача</span> та <span class=\"ui\">пароль</"
+"span> і цього разу натисніть кнопку <span class=\"ui\">Увійти</span>. Після "
+"цього пристрій буде підключений до вашого облікового запису синронізації."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:5347-6
 msgid ""
@@ -11845,16 +11849,21 @@ msgid ""
 "press the <span class=\"ui\">Device hostname</span> and enter a name for the "
 "current device."
 msgstr ""
+"Для пристрою можна призначити впізнавану назву. Знову ж, в тому ж меню "
+"натисніть <span class=\"ui\">Назва хосту пристрою</span> і впишіть назву для "
+"цього пристрою."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:5350-6
 msgid "3. Sync your progress"
-msgstr ""
+msgstr "3. Синхронізація поступу"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:5352-6
 msgid ""
 "After everything is set up, you can synchronize your reading progress "
 "automatically or manually:"
 msgstr ""
+"Коли все налаштовано, можна автоматично або власноруч синхронізувати поступ "
+"читання:"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ul.li:5355-7
 msgid ""
@@ -11864,6 +11873,12 @@ msgid ""
 "KOReader will send your reading progress to the server (of course this "
 "requires an available network connection)."
 msgstr ""
+"<b>Автоматична синхронізація.</b> Щоб синхронізувати <b>автоматично</b>, "
+"увімкніть пункт меню <span class=\"ui\">Автоматично синхронізувати "
+"документи</span>. Тепер після кожного <b>закриття книги</b> або <b>"
+"призупинення/відновлення роботи пристрою</b>, KOReader буде надсилати ваш "
+"поступ читання на сервер (звісно, це потребує робочого з'єднання з "
+"Інтернетом)."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ul.li:5360-7
 msgid ""
@@ -11871,6 +11886,9 @@ msgid ""
 "device for battery or availability reasons, you can choose to synchronize "
 "<b>manually</b>. You have many options to trigger a synchronization:"
 msgstr ""
+"<b>Синхронізація власноруч.</b> Якщо пристрій не має постійного з'єднання з "
+"Інтернетом через розряд акумулятора абощо, можна обрати синхронізацію <b>"
+"власноруч</b>. Є багато варіантів, як ініціювати синхронізацію:"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ul.li.ol.li:5364-8
 msgid ""
@@ -11880,6 +11898,11 @@ msgid ""
 "the server. To receive the latest progress from the server, press <span "
 "class=\"ui\">Pull progress from other devices now</span> menu item."
 msgstr ""
+"<b>З меню.</b> У меню модуля <span class=\"ui\">Синхронізація поступу</span> "
+"можна натиснути пункт меню <span class=\"ui\">Надіслати поступ з цього "
+"пристрою зараз</span>, щоб надіслати ваш поступ на даному пристрої на "
+"сервер. Щоб отримати останній поступ з сервера, натисніть пункт меню <span "
+"class=\"ui\">Отримати поступ з інших пристроїв зараз</span>."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ul.li.ol.li:5370-8
 msgid ""
@@ -11887,14 +11910,17 @@ msgid ""
 "the <span class=\"ui\">Gesture manager</span> so you can assign them to any "
 "gesture you like."
 msgstr ""
+"<b>Жестами.</b> Дії (надіслати/отримати поступ) доступні у <span "
+"class=\"ui\">Менеджері жестів</span>, тож можна призначити їх на будь-який "
+"жест."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ul.li.ol.li:5374-8
-#, fuzzy
-#| msgid "You can add it to your <span class=\"ui\">Quick Menu</span>"
 msgid ""
 "<b>With quick menu:</b> You can add these actions to your <span "
 "class=\"ui\">Quick Menu</span>."
-msgstr "Його можна додати до <span class=\"ui\">Швидкого меню</span>"
+msgstr ""
+"<b>З Швидкого меню.</b> Можна додати цю дію до <span class=\"ui\">Швидкого "
+"меню</span>."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ul.li.ol.li:5377-8
 msgid ""
@@ -11903,10 +11929,13 @@ msgid ""
 "<span class=\"ui\">profiles</span>, you can trigger sync with various "
 "filters and conditions."
 msgstr ""
+"<b>З профілів.</b> Можна додати ці дії до <span class=\"ui\">Профілів</span>"
+". Особливо з функцією автовиконання <span class=\"ui\">профілів</span>, "
+"можна ініціювати синхронізацію з різними фільтрами та умовами."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:5382-6
 msgid "Document matching method options"
-msgstr ""
+msgstr "Варіанти методів зіставлення документів"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:5384-6
 msgid ""
@@ -11917,10 +11946,16 @@ msgid ""
 "class=\"ui\">Document matching method</span> option in the <b>progress sync</"
 "b> menu."
 msgstr ""
+"Щоб синхронізувати поступ читання документу на двох різних пристроях, "
+"KOReader спершу повинен ідентифікувати ці два файли як «один і той же». "
+"Іноді це може бути непросто, тому є два методи, з яких можна обирати, "
+"залежно від способу використання KOReader. Метод можна змінити у функції "
+"<span class=\"ui\">Метод зіставлення документів</span> у меню <b>"
+"синхронізація поступу</b>."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:5389-6
 msgid "Binary matching (default)"
-msgstr ""
+msgstr "Двійкове зіставлення (типово)"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:5390-6
 msgid ""
@@ -11931,6 +11966,12 @@ msgid ""
 "hash so <b>binary matching</b> method works only if both files are perfectly "
 "identical."
 msgstr ""
+"Типово, <b>синхронізація поступу</b> використовує метод <span class=\"ui\">"
+"Двійкового зіставлення</span>, щоб ідентифікувати файли. У цьому методі "
+"KOReader генерує частковий <b>MD5-хеш</b> вмісту файлу (виглядає приблизно "
+"так: 0b229176d4e8db7f...). Будь-які дрібні зміни у файлі повністю змінюють "
+"цей хеш, тож метод <b>двійкового зіставлення</b> працює лише якщо обидва "
+"файли є ідентичними."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:5396-6
 msgid ""
@@ -11939,6 +11980,10 @@ msgid ""
 "class=\"external\">Calibre</span> to send books to your devices, <b>binary "
 "matching</b> will fail."
 msgstr ""
+"Якщо ви власноруч копіюєте <b>той самий файл</b> на усі пристрої, цей метод "
+"повинен працювати. Однак, наприклад, якщо для надсилання файлів на пристрої "
+"використовуєте <span class=\"external\">Calibre</span>, <b>двійкове "
+"зіставлення</b> не буде працювати."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:5401-6
 msgid ""
@@ -11949,10 +11994,16 @@ msgid ""
 "books. If you have this problem you can use the alternative method explained "
 "below."
 msgstr ""
+"Так відбувається, бо <span class=\"external\">Calibre</span> дописує власну "
+"інформацію, на зразок <b>поступу перегляду</b>, просто у файл, що змінює <b>"
+"обчислення хешу файлу</b>, тож KOReader буде розглядати ці файли "
+"(оригінальний і змінений програмою <span class=\"external\">Calibre</span>) "
+"як дві різні книги. Якщо така проблема виникла, можна використати "
+"альтернативний метод, описаний нижче."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:5407-6
 msgid "Filename matching"
-msgstr ""
+msgstr "Заставлення назв файлів"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:5409-6
 msgid ""
@@ -11961,6 +12012,10 @@ msgid ""
 "other software like <span class=\"external\">Calibre</span>, as explained "
 "above."
 msgstr ""
+"Це «нечіткий» метод зіставлення, розроблений для користувачів, чиї файли на "
+"різних пристроях можуть мати невеликі відмінності через зміни, внесені у "
+"документи іншими програмами на зразок <span class=\"external\">Calibre</span>"
+"."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:5411-6
 msgid ""
@@ -11970,6 +12025,11 @@ msgid ""
 "management software to manage your library across different devices, you can "
 "change to <span class=\"ui\">Filename matching</span>."
 msgstr ""
+"У цьому методі KOReader перевіряє й зіставляє тільки чи <b>назви файлів "
+"(включаючи розширення) двох документів</b> є ідентичними. Тож якщо ви "
+"використовуєте <span class=\"external\">Calibre</span> або інше програмне "
+"забезпечення для керування власною бібліотекою на різних пристроях, метод "
+"можна змінити на <span class=\"ui\">Зіставлення назв файлів</span>."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:5415-6
 msgid ""
@@ -11978,10 +12038,13 @@ msgid ""
 "class=\"internalink\">Book metadata storage options</a> section of the guide "
 "for in-depth information."
 msgstr ""
+"<span class=\"microns_info\" title=\"Контекстна інформація\"></span> "
+"Детальніші відомості про це можна прочитати у розділі <a href=\"#L2-"
+"metadatastorage\" class=\"internalink\">Сховище метаданих книги</a>."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:5419-6
 msgid "Privacy and security of the synchronization process"
-msgstr ""
+msgstr "Приватність і безпека процесу синхронізації"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ul.li:5422-7
 msgid ""
@@ -11990,6 +12053,11 @@ msgid ""
 "can find more information including the source code on its <a href=\"https://"
 "github.com/koreader/koreader-sync-server\">GitHub page</a>."
 msgstr ""
+"<span class=\"external\">Сервер синхронізації KOReader</span> – це програмне "
+"забезпечення, яке відповідає за процес синхронізації KOReader. Проєкт має "
+"відкритий вихідний код. Більше відомостей, включно з вихідним кодом, можна "
+"знайти на цій <a href=\"https://github.com/koreader/koreader-sync-server\">"
+"сторінці GitHub</a>."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ul.li:5424-7
 msgid ""
@@ -11998,38 +12066,46 @@ msgid ""
 "progress of a document, only this information is transferred and kept on the "
 "server:"
 msgstr ""
+"Сервер синхронізації <b>не зберігає назви чи вміст файлів</b>. Це означає, "
+"що сервер не може знати, що ви читаєте. Коли синхронізується поступ читання "
+"документа, передається і зберігається на сервері лише ця інформація:"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ul.li.ol.li:5427-9
 msgid "User name (that you have chosen)"
-msgstr ""
+msgstr "Ім'я користувача (вказане вами)"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ul.li.ol.li:5428-9
 msgid ""
 "Unique id of the document (MD5 hash of the file which looks like this: "
 "0b229176...)"
 msgstr ""
+"Унікальний ідентифікатор документа (MD5-хеш файлу, який виглядає так: "
+"0b229176...)"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ul.li.ol.li:5429-9
-#, fuzzy
-#| msgid "You are reading a PDF document"
 msgid "Furthest reading position for this document"
-msgstr "Ви читаєте документ PDF"
+msgstr "Останнє місце читання конкретного документа"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ul.li:5432-7
 msgid ""
 "Your password <b>is not stored</b> on the server (only a MD5 hash is kept)."
 msgstr ""
+"Ваш пароль <b>не зберігається</b> на сервері (зберігається лише MD5-хеш)."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ul.li:5435-7
 msgid ""
 "All communication between KOReader and the sync server is secured with HTTPS."
 msgstr ""
+"Весь обмін даними між KOReader і сервером синхронізації захищено за "
+"допомогою HTTPS."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:5438-6
 msgid ""
 "Hosting your own sync server <span class=\"microns_warning\" "
 "title=\"Advanced topic\"></span>"
 msgstr ""
+"Розміщення власного сервера синхронізації <span class=\"microns_warning\" "
+"title=\"Тема поглибленого рівня\"></span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:5440-6
 msgid ""
@@ -12039,6 +12115,11 @@ msgid ""
 "this <a href=\"https://github.com/ruiribeiro04/awesome-koreader/#sync-"
 "servers-self-hosted\">page</a>."
 msgstr ""
+"Кожен, за бажанням, має змогу розмістити власний сервер синхронізації. Можна "
+"використовувати офіційний <a href=\"https://github.com/koreader/koreader-"
+"sync-server\">сервер синхронізації KOReader</a> або одну з альтернатив, які "
+"можна побачити на цій <a href=\"https://github.com/ruiribeiro04/awesome-"
+"koreader/#sync-servers-self-hosted\">сторінці</a>."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:5443-6
 msgid ""
@@ -12046,11 +12127,14 @@ msgid ""
 "calibre-web\">Calibre-Web</a> which are library management solutions with an "
 "integrated <b>KOReader sync server</b>."
 msgstr ""
+"Існують також інші проєкти, на зразок <a href=\"https://github.com/janeczku/"
+"calibre-web\">Calibre-Web</a>, які дозволяють керувати власною цифровою "
+"бібліотекою за допомогою інтегрованого <b>сервера синхронізації KOReader</b>."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:5446-6
 msgctxt "user_guide/en.html:L2-metadataarchive"
 msgid "9.7 Book Metadata Archive"
-msgstr ""
+msgstr "9.7 Архів метаданих книги"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:5448-6
 msgid ""
