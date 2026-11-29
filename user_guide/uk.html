@@ -4237,35 +4237,35 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 
 					<div class="L2-Sub-heading" id="L2-metadataarchive" data-jump>9.7 Архів метаданих книги</div>
 
-					<p>First we will explain KOReader's file deletion behavior so you will better understand the <b>Book Metadata Archive</b> feature:</p>
+					<p>Спершу ми роз'яснимо поведінку KOReader при видаленні файлу, щоб було легше зрозуміти функцію <b>Архів метаданих книги</b>.</p>
 
-					<p>Normally when you copy a document to your device and open it for the first time, KOReader creates a new directory with a name like <span class="ui">your_document_name.sdr</span> and uses this directory to keep the settings, annotations and progress for this document.</p>
+					<p>Зазвичай, при копіюванні документа на пристрій і його відкритті вперше, KOReader створює нову теку з назвою на зразок <span class="ui">назва_документа.sdr</span> і використовує цю теку для зберігання налаштувань, анотацій та поступу для цього документа.</p>
 
-					<p>When you delete a document using KOReader's <span class="ui">File Browser</span>, KOReader deletes this <b>.sdr directory</b> too. Which means that you lose all the settings, annotations and progress for the deleted document. If you copy this document to your e-reader again and open it with KOReader, it will be like opening it for the first time.</p>
+					<p>Коли ви видаляєте документ за допомогою <span class="ui">Оглядача файлів</span> у KOReader, програма одночасно видаляє цю <b>теку .sdr</b>. Це означає, що усі налаштування, анотації і поступ видаленого документа втрачаються. Якщо ж ви копіюєте цей документ на е-читалку знову і відкриваєте у KOReader, це буде наче відкриваєте документ вперше.</p>
 
-					<p>But for example, what if you want to delete the finished books (maybe you don't like clutter in your library or you are out of space), but also you don't want to lose the highlights from these books? <b>Book Metadata Archive</b> feature allows you to do this.</p>
+					<p>Але, наприклад, що як потрібно видалити прочитані книги (ймовірно, щоб зменшити кількість файлів у бібліотеці або на пристрої бракує місця), однак не бажаєте втрачати виділення у цьому документі? Функція <b>Архів метаданих книги</b> дозволяє зробити саме так.</p>
 
 					<br>
 
-					<p><b>How this feature works:</b></p>
+					<p><b>Як працює ця функція:</b></p>
 
 					<ol>
-						<li>First you have to activate the feature by choosing an <b>archive location</b> here:
-							<div class="menu-breadcrumbs">TOP MENU / <img class="img_inline" src="pictures/gear.svg" style="width:26px;"> / Document / Book metadata archive / Archive location:</div></li>
+						<li>Спершу потрібно активувати функцію вибравши <b>розташування архіву</b> тут:
+							<div class="menu-breadcrumbs">ВЕРХНЄ МЕНЮ / <img class="img_inline" src="pictures/gear.svg" style="width:26px;"> / Документ / Архів метаданих книги / Розташування архіву:</div></li>
 
-						<li>Now when you delete a document from the <span class="ui">File Browser</span>, you will see this option is enabled in the confirmation dialog: <span class="ui">[ ] save book to metadata archive</span></li>
+						<li>Тепер при видаленні документа з <span class="ui">Оглядача файлів</span> ця функція буде увімкнена у діалоговому вікні підтвердження: <span class="ui">[ ] зберегти метадані книги до архіву</span></li>
 
-						<li>If you check this option when deleting, KOReader will copy the settings file for this document to your archive directory which you have chosen at the first step above.</li>
+						<li>Якщо відзначити цю функцію під час видалення, KOReader скопіює файл налаштувань для цього документа до архівної теки, яку було обрано під час першого кроку вище.</li>
 
-						<li>Then KOReader will delete your document and its associated <span class="ui">your_document_name.sdr</span> directory.</li>
+						<li>Потім KOReader видалить документ і асоційовану з ним теку <span class="ui">назва_документа.sdr</span>.</li>
 					</ol>
 
-					<p>Your document is deleted, but its settings are in the archive. If you copy this document to your device again and open it, KOReader will notice that the settings for this document are in the archive and tell you this: <b>"This book was previously opened on this device. Would you like to restore its metadata from the archive?"</b> <span class="ui">Restore</span> button will use this archived settings file for this document so you will get back the settings, annotations and progress for this document.</p>
+					<p>Документ видалено, але його налаштування збережено в архіві. Якщо ви знову скопіюєте видалений документ на пристрій і відкриєте його, KOReader помітить, що налаштування для цього документа є в архіві і повідомить таке: <b>«Ця книга вже відкривалася на даному пристрої. Бажаєте відновити її метадані з архіву?»</b> Кнопка <span class="ui">Відновити</span> використає цей архівний файл налаштувань для даного документа, тож налаштування, анотації і поступ для цього документа будуть повернуті назад.</p>
 
-					<p>You can see the list of archived documents here:</p>
-					<div class="menu-breadcrumbs">TOP MENU / <img class="img_inline" src="pictures/gear.svg" style="width:26px;"> / Document / Book metadata archive / Archived books list</div>
+					<p>Список архівних документів можна побачити тут:</p>
+					<div class="menu-breadcrumbs">ВЕРХНЄ МЕНЮ / <img class="img_inline" src="pictures/gear.svg" style="width:26px;"> / Документ / Архів метаданих книги / Список архівованих книг</div>
 
-					<p>From this list, you can access the archived document's <b>information/metadata</b> and <b>bookmarks</b> by tapping on the name of the document. Also you can delete the document from the archive.</p>
+					<p>З цього списку можна отримати доступ до <b>information/metadata</b> та <b>закладок</b> архівованих документів дотиком до назви документа. Документи з архіву також можна видаляти.</p>
 
 					<br>
 
