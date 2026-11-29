@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-28 15:38+0000\n"
-"PO-Revision-Date: 2026-11-28 15:37+0000\n"
+"PO-Revision-Date: 2026-11-29 15:51+0000\n"
 "Last-Translator: Vitalii <stopchan@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Ukrainian <https://hosted.weblate.org/projects/koreader/user-"
 "guide/uk/>\n"
@@ -12141,6 +12141,8 @@ msgid ""
 "First we will explain KOReader's file deletion behavior so you will better "
 "understand the <b>Book Metadata Archive</b> feature:"
 msgstr ""
+"Спершу ми роз'яснимо поведінку KOReader при видаленні файлу, щоб було легше "
+"зрозуміти функцію <b>Архів метаданих книги</b>."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:5451-6
 msgid ""
@@ -12149,6 +12151,10 @@ msgid ""
 "class=\"ui\">your_document_name.sdr</span> and uses this directory to keep "
 "the settings, annotations and progress for this document."
 msgstr ""
+"Зазвичай, при копіюванні документа на пристрій і його відкритті вперше, "
+"KOReader створює нову теку з назвою на зразок <span class=\"ui\">"
+"назва_документа.sdr</span> і використовує цю теку для зберігання "
+"налаштувань, анотацій та поступу для цього документа."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:5454-6
 msgid ""
@@ -12158,6 +12164,11 @@ msgid ""
 "you copy this document to your e-reader again and open it with KOReader, it "
 "will be like opening it for the first time."
 msgstr ""
+"Коли ви видаляєте документ за допомогою <span class=\"ui\">Оглядача файлів</"
+"span> у KOReader, програма одночасно видаляє цю <b>теку .sdr</b>. Це "
+"означає, що усі налаштування, анотації і поступ видаленого документа "
+"втрачаються. Якщо ж ви копіюєте цей документ на е-читалку знову і "
+"відкриваєте у KOReader, це буде наче відкриваєте документ вперше."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:5457-6
 msgid ""
@@ -12166,30 +12177,30 @@ msgid ""
 "don't want to lose the highlights from these books? <b>Book Metadata "
 "Archive</b> feature allows you to do this."
 msgstr ""
+"Але, наприклад, що як потрібно видалити прочитані книги (ймовірно, щоб "
+"зменшити кількість файлів у бібліотеці або на пристрої бракує місця), однак "
+"не бажаєте втрачати виділення у цьому документі? Функція <b>Архів метаданих "
+"книги</b> дозволяє зробити саме так."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:5462-6
-#, fuzzy
-#| msgid "To use this feature you need to:"
 msgid "How this feature works:"
-msgstr "Для використання цієї функції потрібно:"
+msgstr "Як працює ця функція:"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ol.li:5465-7
 msgid ""
 "First you have to activate the feature by choosing an <b>archive location</"
 "b> here:"
 msgstr ""
+"Спершу потрібно активувати функцію вибравши <b>розташування архіву</b> тут:"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ol.li.div:5467-8
-#, fuzzy
-#| msgid ""
-#| "TOP MENU / <img class=\"img_inline\" src=\"pictures/gear.svg\" "
-#| "style=\"width:26px;\"> / Document / Book metadata location"
 msgid ""
 "TOP MENU / <img class=\"img_inline\" src=\"pictures/gear.svg\" "
 "style=\"width:26px;\"> / Document / Book metadata archive / Archive location:"
 msgstr ""
 "ВЕРХНЄ МЕНЮ / <img class=\"img_inline\" src=\"pictures/gear.svg\" "
-"style=\"width:26px;\"> / Документ / Розташування метаданих книги"
+"style=\"width:26px;\"> / Документ / Архів метаданих книги / Розташування "
+"архіву:"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ol.li:5470-7
 msgid ""
@@ -12197,6 +12208,9 @@ msgid ""
 "span>, you will see this option is enabled in the confirmation dialog: <span "
 "class=\"ui\">[ ] save book to metadata archive</span>"
 msgstr ""
+"Тепер при видаленні документа з <span class=\"ui\">Оглядача файлів</span> ця "
+"функція буде увімкнена у діалоговому вікні підтвердження: <span class=\"ui\">"
+"[ ] зберегти метадані книги до архіву</span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ol.li:5472-7
 msgid ""
@@ -12204,12 +12218,17 @@ msgid ""
 "for this document to your archive directory which you have chosen at the "
 "first step above."
 msgstr ""
+"Якщо відзначити цю функцію під час видалення, KOReader скопіює файл "
+"налаштувань для цього документа до архівної теки, яку було обрано під час "
+"першого кроку вище."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ol.li:5474-7
 msgid ""
 "Then KOReader will delete your document and its associated <span "
 "class=\"ui\">your_document_name.sdr</span> directory."
 msgstr ""
+"Потім KOReader видалить документ і асоційовану з ним теку <span class=\"ui\">"
+"назва_документа.sdr</span>."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:5478-6
 msgid ""
@@ -12221,25 +12240,27 @@ msgid ""
 "span> button will use this archived settings file for this document so you "
 "will get back the settings, annotations and progress for this document."
 msgstr ""
+"Документ видалено, але його налаштування збережено в архіві. Якщо ви знову "
+"скопіюєте видалений документ на пристрій і відкриєте його, KOReader "
+"помітить, що налаштування для цього документа є в архіві і повідомить таке: "
+"<b>«Ця книга вже відкривалася на даному пристрої. Бажаєте відновити її "
+"метадані з архіву?»</b> Кнопка <span class=\"ui\">Відновити</span> "
+"використає цей архівний файл налаштувань для даного документа, тож "
+"налаштування, анотації і поступ для цього документа будуть повернуті назад."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:5482-6
-#, fuzzy
-#| msgid "You can remove this custom book cover here:"
 msgid "You can see the list of archived documents here:"
-msgstr "Вилучити цю власну обкладинку книги можна тут:"
+msgstr "Список архівних документів можна побачити тут:"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:5483-6
-#, fuzzy
-#| msgid ""
-#| "TOP MENU / <img class=\"img_inline\" src=\"pictures/gear.svg\" "
-#| "style=\"width:26px;\"> / Document / Book metadata location: book folder"
 msgid ""
 "TOP MENU / <img class=\"img_inline\" src=\"pictures/gear.svg\" "
 "style=\"width:26px;\"> / Document / Book metadata archive / Archived books "
 "list"
 msgstr ""
 "ВЕРХНЄ МЕНЮ / <img class=\"img_inline\" src=\"pictures/gear.svg\" "
-"style=\"width:26px;\"> / Документ / Розташування метаданих книги: тека книги"
+"style=\"width:26px;\"> / Документ / Архів метаданих книги / Список "
+"архівованих книг"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:5486-6
 msgid ""
@@ -12247,6 +12268,9 @@ msgid ""
 "metadata</b> and <b>bookmarks</b> by tapping on the name of the document. "
 "Also you can delete the document from the archive."
 msgstr ""
+"З цього списку можна отримати доступ до <b>information/metadata</b> та <b>"
+"закладок</b> архівованих документів дотиком до назви документа. Документи з "
+"архіву також можна видаляти."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:5492-6
 msgid "Save metadata to archive on book closing"
