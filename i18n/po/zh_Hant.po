@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-30 10:21+0000\n"
-"PO-Revision-Date: 2026-11-28 10:51+0000\n"
+"PO-Revision-Date: 2026-12-01 11:53+0000\n"
 "Last-Translator: gswang <gswang@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Chinese (Traditional Han script) <https://hosted.weblate.org/"
 "projects/koreader/user-guide/zh_Hant/>\n"
@@ -228,11 +228,11 @@ msgstr "9.6 同步閱讀進度 <span class=\"microns_highlight\"></span>"
 
 #: user_guide/en.html%2Bhtml.body.div.nav.ul.li.ul.li:1081-7
 msgid "9.7 Book Metadata Archive"
-msgstr "9.7 書籍元資料存檔"
+msgstr "9.7 書籍中繼資料存檔"
 
 #: user_guide/en.html%2Bhtml.body.div.nav.ul.li.ul.li:1082-7
 msgid "9.8 Book Metadata Storage"
-msgstr "9.8 書籍元資料儲存"
+msgstr "9.8 書籍中繼資料儲存"
 
 #: user_guide/en.html%2Bhtml.body.div.nav.ul.li:1086-6
 msgid "10 GESTURES AND KEYBOARD SHORTCUTS"
@@ -1472,7 +1472,7 @@ msgid ""
 "button."
 msgstr ""
 "在<span class=\"ui\">歷史記錄</span>介面點擊左上角的漢堡狀選單鍵，可以按照<b>"
-"檔名</b>或<b>書籍元資料</b>檢索書籍。"
+"檔名</b>或<b>書籍中繼資料</b>檢索書籍。"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:1616-6
 msgid ""
@@ -6075,9 +6075,9 @@ msgid ""
 "from the metadata included in the font, so <b>font names are not important</"
 "b> when copying to your device."
 msgstr ""
-"啟動時，KOReader 會讀取各字型內嵌的<b>字型元資料/資訊</b>來整理可用字型，並按"
-"字型系列和字重分類。KOReader 會嘗試從字型所含元資料中判斷<b>字型系列資訊</"
-"b>，因此把字型複製到裝置時<b>字型名稱並不重要</b>。"
+"啟動時，KOReader 會讀取各字型內嵌的<b>字型中繼資料/資訊</b>來整理可用字型，並"
+"按字型系列和字重分類。KOReader 會嘗試從字型所含中繼資料中判斷<b>字型系列資"
+"訊</b>，因此把字型複製到裝置時<b>字型名稱並不重要</b>。"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ol.li:3496-7
 msgid ""
@@ -8968,8 +8968,8 @@ msgid ""
 "correct, name field may show useless information. Select this option to show "
 "the file name instead of metadata."
 msgstr ""
-"<span class=\"ui\">忽略元資料</span>：如果你的書籍元資料不正確，名稱欄位可能"
-"會顯示無用的資訊。選擇此選項可顯示檔名而不是元資料。"
+"<span class=\"ui\">忽略中繼資料</span>：如果你的書籍中繼資料不正確，名稱欄位"
+"可能會顯示無用的資訊。選擇此選項可顯示檔名而不是中繼資料。"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:4677-6
 msgid ""
@@ -8979,10 +8979,10 @@ msgid ""
 "might need to be updated. If you see wrong cover or metadata, you can "
 "refresh the book information with this menu item."
 msgstr ""
-"<span class=\"ui\">重新整理快取的書籍資訊</span>：KOReader 在將書籍的元資料和"
-"書籍封面新增到庫中時快取書籍的元資料和封面。如果你在複製到裝置後對書籍進行了"
-"一些更改，則可能需要更新此資訊。如果你看到錯誤的封面或元資料，則可以使用此選"
-"單項重新整理書籍資訊。"
+"<span class=\"ui\">重新整理快取的書籍資訊</span>：KOReader 在將書籍的中繼資料"
+"和書籍封面新增到庫中時快取書籍的中繼資料和封面。如果你在複製到裝置後對書籍進"
+"行了一些更改，則可能需要更新此資訊。如果你看到錯誤的封面或中繼資料，則可以使"
+"用此選單項重新整理書籍資訊。"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:4680-6
 msgid "Showing hidden files and directories in File Browser"
@@ -9107,8 +9107,8 @@ msgid ""
 "Otherwise KOReader will only look at the file names for the word you entered."
 msgstr ""
 "如果你也想在資料夾中搜尋，請選中<span class=\"ui\">包含子資料夾</span>選項。"
-"如果你想讓 KOReader 在搜尋書籍的元資料，你可以選擇<span class=\"ui\">搜尋書籍"
-"元資料</span>。否則，KOReader 只會搜尋檔名。"
+"如果你想讓 KOReader 在搜尋書籍的中繼資料，你可以選擇<span class=\"ui\">搜尋書"
+"籍中繼資料</span>。否則，KOReader 只會搜尋檔名。"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ol.li:4726-7
 msgid ""
@@ -9845,8 +9845,8 @@ msgstr ""
 "收藏清單可能十分冗長，因此 KOReader 提供多種篩選方式以便更容易地找到要讀的書"
 "籍。如前圖所示，<b>方框 2 </b>和<b>方框 3 </b>標出了書籍篩選選項。<b>方框 2 "
 "</b>可以按照書籍閱讀狀態（未讀、在讀、已讀、擱置）篩選；<b>方框 3 </b>可以透"
-"過書籍元資料（作者、叢書、語種、關鍵詞）篩選。兩種篩選方式還可組合使用，你也"
-"可以像這個例子一樣組合這兩組篩選器：\"<b>向我展示這份收藏清單中 Isaac "
+"過書籍中繼資料（作者、叢書、語種、關鍵詞）篩選。兩種篩選方式還可組合使用，你"
+"也可以像這個例子一樣組合這兩組篩選器：\"<b>向我展示這份收藏清單中 Isaac "
 "Asimov<span class=\"ui\">（按作者 -> Isaac Asimov）</span>編寫的我還沒有開始"
 "閱讀的新書<span class=\"ui\">（按狀態 -> 未讀）</span>。</b>\""
 
@@ -9859,9 +9859,9 @@ msgid ""
 "can also use <span class=\"external\">Calibre</span> for this task, a third-"
 "party application which makes managing your book metadata much easier."
 msgstr ""
-"在<span class=\"ui\">檔案瀏覽器</span>中長按某本書，可以更新書籍元資料或檢視"
-"<span class=\"ui\">書籍資訊</span>。在彈出的對話方塊中長按任意項，可以編輯<b>"
-"作者</b>或<b>關鍵詞</b>等書籍元資料。該操作也可透過 <span "
+"在<span class=\"ui\">檔案瀏覽器</span>中長按某本書，可以更新書籍中繼資料或檢"
+"視<span class=\"ui\">書籍資訊</span>。在彈出的對話方塊中長按任意項，可以編"
+"輯<b>作者</b>或<b>關鍵詞</b>等書籍中繼資料。該操作也可透過 <span "
 "class=\"external\">Calibre</span> 完成，這是一款便捷管理書籍元資料的第三方軟"
 "體。"
 
@@ -9874,12 +9874,12 @@ msgid ""
 "file, it only adds custom metadata as a file in the book's <b>.sdr folder</"
 "b>, so this metadata is visible in KOReader only."
 msgstr ""
-"<span class=\"microns_info\" title=\"Contextual information\"></span> 請注"
-"意，<span class=\"external\">Calibre</span> 會改寫書籍內部的元資料，因此將檔"
-"案從 <span class=\"external\">Calibre</span> 中匯出後，修改過的元資料仍然有"
-"效；但 KOReader 不會修改書籍檔案，而是將自訂的書籍元資料以獨立檔案的形式儲存"
-"於與書籍關聯的<b> .sdr 資料夾</b>中，因此這些改動的元資料僅可使用 KOReader 檢"
-"視。"
+"<span class=\"microns_info\" title=\"Contextual information\"></span> 請注意"
+"，<span class=\"external\">Calibre</span> 會改寫書籍內部的中繼資料，因此將檔"
+"案從 <span class=\"external\">Calibre</span> 中匯出後，修改過的中繼資料仍然有"
+"效；但 KOReader 不會修改書籍檔案，而是將自訂的書籍中繼資料以獨立檔案的形式儲"
+"存於與書籍關聯的<b> .sdr 資料夾</b>中，因此這些改動的中繼資料僅可使用 "
+"KOReader 檢視。"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:5036-6
 msgid "Searching in collections"
@@ -9891,8 +9891,8 @@ msgid ""
 "for a phrase <b>in the book titles and metadata</b> or you can also search "
 "<b>inside the book texts</b>. You can open the search dialog from:"
 msgstr ""
-"在收藏清單中有兩種不同的搜尋操作：在<b>書名及元資料</b>檢索關鍵詞，或者在<b>"
-"書籍內文</b>搜尋。搜尋對話方塊可透過下列路徑呼出："
+"在收藏清單中有兩種不同的搜尋操作：在<b>書名及中繼資料</b>檢索關鍵詞，或者"
+"在<b>書籍內文</b>搜尋。搜尋對話方塊可透過下列路徑呼出："
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:5041-6
 msgid ""
@@ -10917,8 +10917,8 @@ msgid ""
 "for in-depth information."
 msgstr ""
 "<span class=\"microns_info\" title=\"Contextual information\"></span> 你也可"
-"以查閱本指南的<a href=\"#L2-metadatastorage\" class=\"internalink\">書籍元資"
-"料儲存選項</a>一節，瞭解更深入的資訊。"
+"以查閱本指南的<a href=\"#L2-metadatastorage\" class=\"internalink\">書籍中繼"
+"資料儲存選項</a>一節，瞭解更深入的資訊。"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:5419-6
 msgid "Privacy and security of the synchronization process"
@@ -11002,14 +11002,14 @@ msgstr ""
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:5446-6
 msgctxt "user_guide/en.html:L2-metadataarchive"
 msgid "9.7 Book Metadata Archive"
-msgstr "9.7 書籍元資料存檔"
+msgstr "9.7 書籍中繼資料存檔"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:5448-6
 msgid ""
 "First we will explain KOReader's file deletion behavior so you will better "
 "understand the <b>Book Metadata Archive</b> feature:"
 msgstr ""
-"我們先說明 KOReader 的檔案刪除行為，以便你更好地理解<b>書籍元資料存檔</b>功"
+"我們先說明 KOReader 的檔案刪除行為，以便你更好地理解<b>書籍中繼資料存檔</b>功"
 "能："
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:5451-6
@@ -11043,9 +11043,9 @@ msgid ""
 "don't want to lose the highlights from these books? <b>Book Metadata "
 "Archive</b> feature allows you to do this."
 msgstr ""
-"但舉個例子：如果你想刪掉已讀完的書（也許是不想讓書庫雜亂，或者儲存空間不"
-"足），卻又不想丟失這些書裡的劃線，該怎麼辦？<b>書籍元資料存檔</b>功能就能幫你"
-"做到。"
+"但舉個例子：如果你想刪掉已讀完的書（也許是不想讓書庫雜亂，或者儲存空間不足）"
+"，卻又不想丟失這些書裡的劃線，該怎麼辦？<b>書籍中繼資料存檔</b>功能就能幫你做"
+"到。"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:5462-6
 msgid "How this feature works:"
@@ -11063,7 +11063,7 @@ msgid ""
 "style=\"width:26px;\"> / Document / Book metadata archive / Archive location:"
 msgstr ""
 "頂部選單 / <img class=\"img_inline\" src=\"pictures/gear.svg\" "
-"style=\"width:26px;\"> / 文件 / 書籍元資料存檔 / 存檔位置："
+"style=\"width:26px;\"> / 文件 / 書籍中繼資料存檔 / 存檔位置："
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ol.li:5470-7
 msgid ""
@@ -11072,7 +11072,7 @@ msgid ""
 "class=\"ui\">[ ] save book to metadata archive</span>"
 msgstr ""
 "此後，當你從<span class=\"ui\">檔案瀏覽器</span>刪除文件時，確認對話方塊中會"
-"出現已啟用的該選項：<span class=\"ui\">[ ] 儲存書籍元資料以歸檔</span>"
+"出現已啟用的該選項：<span class=\"ui\">[ ] 儲存書籍中繼資料以歸檔</span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ol.li:5472-7
 msgid ""
@@ -11103,8 +11103,8 @@ msgid ""
 msgstr ""
 "文件雖已刪除，但其設定仍儲存在存檔中。如果再次把該文件複製到裝置並開啟，"
 "KOReader 會發現存檔中存有它的設定，並提示：<b>「此書曾在本裝置上開啟過。是否"
-"從存檔恢復其元資料？」</b>點擊<span class=\"ui\">恢復</span>按鈕即可用這份存"
-"檔設定為該文件找回設定、標註和閱讀進度。"
+"從存檔恢復其中繼資料？」</b>點擊<span class=\"ui\">恢復</span>按鈕即可用這份"
+"存檔設定為該文件找回設定、標註和閱讀進度。"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:5482-6
 msgid "You can see the list of archived documents here:"
@@ -11117,7 +11117,7 @@ msgid ""
 "list"
 msgstr ""
 "頂部選單 / <img class=\"img_inline\" src=\"pictures/gear.svg\" "
-"style=\"width:26px;\"> / 文件 / 書籍元資料存檔 / 已歸檔書籍清單"
+"style=\"width:26px;\"> / 文件 / 書籍中繼資料存檔 / 已歸檔書籍清單"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:5486-6
 msgid ""
@@ -11125,12 +11125,12 @@ msgid ""
 "metadata</b> and <b>bookmarks</b> by tapping on the name of the document. "
 "Also you can delete the document from the archive."
 msgstr ""
-"在此清單中，點擊文件名稱即可檢視已歸檔文件的<b>資訊/元資料</b>和<b>書籤</b>；"
-"也可以把該文件從存檔中刪除。"
+"在此清單中，點擊文件名稱即可檢視已歸檔文件的<b>資訊/中繼資料</b>和<b>書籤</b>"
+"；也可以把該文件從存檔中刪除。"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:5492-6
 msgid "Save metadata to archive on book closing"
-msgstr "當關閉書籍時將元資料儲存至存檔"
+msgstr "當關閉書籍時將中繼資料儲存至存檔"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:5493-6
 msgid ""
@@ -11153,9 +11153,9 @@ msgid ""
 "for this document."
 msgstr ""
 "<span class=\"microns_info\"></span> 如果啟用了<span class=\"ui\">當關閉書籍"
-"時將元資料儲存至存檔</span>選項，卻在檔案刪除對話方塊中取消了<span "
-"class=\"ui\">儲存書籍元資料以歸檔</span>選項，KOReader 將刪除此前為該文件建立"
-"的設定存檔檔案。"
+"時將中繼資料儲存至存檔</span>選項，卻在檔案刪除對話方塊中取消了<span "
+"class=\"ui\">儲存書籍中繼資料以歸檔</span>選項，KOReader 將刪除此前為該文件建"
+"立的設定存檔檔案。"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:5501-6
 msgid ""
@@ -11169,19 +11169,19 @@ msgid ""
 "class=\"internalink\" href=\"L2-metadatastorage\">Book Metadata Storage</a>"
 msgstr ""
 "<span class=\"microns_warning\" title=\"Warning\"></span> KOReader 透過檔案"
-"雜湊識別被刪除的檔案。這意味著重新複製回裝置的檔案必須與被刪除的檔案完全一"
-"致。任何改動（例如寫入檔案的 Calibre 元資料或新增的 PDF 劃線）都會改變檔案雜"
+"雜湊識別被刪除的檔案。這意味著重新複製回裝置的檔案必須與被刪除的檔案完全一致"
+"。任何改動（例如寫入檔案的 Calibre 中繼資料或新增的 PDF 劃線）都會改變檔案雜"
 "湊。此時 KOReader 無法提供<span class=\"ui\">恢復</span>選項，因為它會把該檔"
 "案視為另一份檔案。更詳細的資訊請參閱本指南的下一節：<a class=\"internalink\" "
-"href=\"L2-metadatastorage\">書籍元資料儲存</a>"
+"href=\"L2-metadatastorage\">書籍中繼資料儲存</a>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:5505-6
 msgid ""
 "9.8 Book Metadata Storage<span class=\"microns_warning\" title=\"Advanced "
 "topic\"></span>"
 msgstr ""
-"9.8 書籍元資料儲存<span class=\"microns_warning\" title=\"Advanced "
-"topic\"></span>"
+"9.8 書籍中繼資料儲存<span class=\"microns_warning\" title=\"Advanced topic\">"
+"</span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:5507-6
 msgid ""
@@ -11189,8 +11189,8 @@ msgid ""
 "same directory as your book file. We call this <b>metadata</b> and it "
 "includes:"
 msgstr ""
-"KOReader 將與書籍相關的設定和額外資訊儲存在與書籍檔案相同的目錄中。我們稱之為"
-"<b>元資料</b>，它包括："
+"KOReader 將與書籍相關的設定和額外資訊儲存在與書籍檔案相同的目錄中。我們稱之"
+"為<b>中繼資料</b>，它包括："
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ul.li:5510-7
 msgid "Visual settings for the book"
@@ -11211,8 +11211,8 @@ msgid ""
 "are three different methods to store the metadata and each method has its "
 "own benefits/negatives."
 msgstr ""
-"在最近的一次更改中，我們添加了儲存此元資料的新方法，以解決與裝置之間同步相關"
-"的某些問題。目前有三種不同的方法來儲存元資料，每種方法都有自己的優缺點。"
+"在最近的一次更改中，我們添加了儲存此中繼資料的新方法，以解決與裝置之間同步相"
+"關的某些問題。目前有三種不同的方法來儲存中繼資料，每種方法都有自己的優缺點。"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:5517-6
 msgid "You can change this setting from this menu:"
@@ -11224,7 +11224,7 @@ msgid ""
 "style=\"width:26px;\"> / Document / Book metadata location"
 msgstr ""
 "頂部選單 / <img class=\"img_inline\" src=\"pictures/gear.svg\" "
-"style=\"width:26px;\"> / 文件相關 / 書籍元資料存放目錄"
+"style=\"width:26px;\"> / 文件相關 / 書籍中繼資料存放目錄"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:5522-6
 msgid ""
@@ -11239,7 +11239,7 @@ msgstr ""
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:5525-6
 msgid "1. Individual metadata folders next to the book files - DEFAULT SETTING"
-msgstr "1.書籍檔案旁邊的單個元資料資料夾-預設設定"
+msgstr "1.書籍檔案旁邊的單個中繼資料夾-預設設定"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:5527-6
 msgid ""
@@ -11247,7 +11247,7 @@ msgid ""
 "style=\"width:26px;\"> / Document / Book metadata location: book folder"
 msgstr ""
 "頂部選單 / <img class=\"img_inline\" src=\"pictures/gear.svg\" "
-"style=\"width:26px;\"> / 文件 / 書籍元資料存放目錄：書籍所在資料夾"
+"style=\"width:26px;\"> / 文件 / 書籍中繼資料存放目錄：書籍所在資料夾"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:5530-6
 msgid ""
@@ -11298,9 +11298,9 @@ msgid ""
 "accompanying .sdr folder outside of KOReader file browser, you will lose "
 "metadata of those books without any warning."
 msgstr ""
-"如果你在 KOReader 檔案瀏覽器之外透過其他方式移動/重新命名書籍檔案或其附帶"
-"的 .sdr 資料夾來重新組織你的庫，你將在沒有任何警告的情況下丟失這些書籍的元資"
-"料。"
+"如果你在 KOReader 檔案瀏覽器之外透過其他方式移動/重新命名書籍檔案或其附帶的 "
+".sdr 資料夾來重新組織你的庫，你將在沒有任何警告的情況下丟失這些書籍的中繼資料"
+"。"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ul.li:5546-7
 msgid ""
@@ -11313,7 +11313,7 @@ msgstr ""
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:5550-6
 msgid "2. Metadata directories under a single KOReader directory"
-msgstr "2.單個 KOReader 目錄下的元資料目錄"
+msgstr "2.單個 KOReader 目錄下的中繼資料目錄"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:5552-6
 msgid ""
@@ -11321,7 +11321,7 @@ msgid ""
 "style=\"width:26px;\"> / Document / Book metadata location: ./docsettings"
 msgstr ""
 "頂部選單 / <img class=\"img_inline\" src=\"pictures/gear.svg\" "
-"style=\"width:26px;\"> / 文件 / 書籍元資料資料夾：./docsettings"
+"style=\"width:26px;\"> / 文件 / 書籍中繼資料夾：./docsettings"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:5555-6
 msgid ""
@@ -11362,19 +11362,18 @@ msgid ""
 msgstr ""
 "如果你透過在 KOReader 檔案瀏覽器之外移動/重新命名移動/重新命名庫目錄、書籍檔"
 "案或其附帶的.sdr資料夾來重新組織你的庫，你將在沒有任何警告的情況下遺失這些書"
-"籍的元資料。"
+"籍的中繼資料。"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ul.li:5568-7
 msgid ""
 "Since your book metadata will not be in your library folders, any "
 "synchronization or backups of your library will not include them."
-msgstr ""
-"由於你的書籍元資料不在庫資料夾中，因此庫的任何同步或備份都不會包含它們。"
+msgstr "由於你的書籍中繼資料不在庫資料夾中，因此庫的任何同步或備份都不會包含它們。"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:5571-6
 msgid ""
 "3. Individual HASHED metadata directories under a single KOReader directory"
-msgstr "3.單個 KOReader 目錄下的單個 HASHED 元資料目錄"
+msgstr "3.單個 KOReader 目錄下的單個 HASHED 中繼資料目錄"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:5573-6
 msgid ""
@@ -11382,7 +11381,7 @@ msgid ""
 "style=\"width:26px;\"> / Document / Book metadata location: ./hashdocsettings"
 msgstr ""
 "頂部選單 / <img class=\"img_inline\" src=\"pictures/gear.svg\" "
-"style=\"width:26px;\"> / 文件 / 書籍元資料資料夾：./hashdocsettings"
+"style=\"width:26px;\"> / 文件 / 書籍中繼資料夾：./hashdocsettings"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:5576-6
 msgid ""
@@ -11398,8 +11397,8 @@ msgstr ""
 "此方法與前一種方法類似，因為 <b>.sdr</b> 資料夾將位於內部目錄下。但這種方法是"
 "為了解決以前方法的缺點而開發的。因為，通常如果你在 KOReader 之外重新命名一本"
 "書（使用裝置的本機檔案瀏覽器/閱讀器或從連線的計算機），其 <b>.sdr</b> 資料夾"
-"名稱將不再匹配，並且該書的元資料將丟失。<b>如果你只使用 KOReader 檔案瀏覽器進"
-"行檔案操作，則會自動處理，因此不會產生任何影響。</b>"
+"名稱將不再匹配，並且該書的中繼資料將丟失。<b>如果你只使用 KOReader 檔案瀏覽器"
+"進行檔案操作，則會自動處理，因此不會產生任何影響。</b>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:5580-6
 msgid ""
@@ -11468,8 +11467,8 @@ msgid ""
 msgstr ""
 "任何直接修改檔案的操作（如將劃線寫入 PDF 文件或從 <b>Calibre</b> 下載劃線）都"
 "會使檔案發生變化，導致檔案的<b> MD5 校驗值發生變化</b>（不過重新命名檔案或移"
-"動檔案對此沒有影響）。此時 KOReader 無法識別該書籍，因此該書籍的元資料將會丟"
-"失。"
+"動檔案對此沒有影響）。此時 KOReader 無法識別該書籍，因此該書籍的中繼資料將會"
+"丟失。"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ul.li:5602-7
 msgid ""
@@ -12461,7 +12460,7 @@ msgstr "循環劃線樣式"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:5969-8
 msgid "Save book metadata"
-msgstr "儲存書籍元資料"
+msgstr "儲存書籍中繼資料"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:5971-8
 msgid "Export annotations"
@@ -14125,7 +14124,7 @@ msgstr "與<b>裝置方向</b>條件組合"
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.table.tr.td.ul.li:6658-10
 msgctxt "user_guide/en.html+qmandprofiles.table.tr.td.ul.li:313-4"
 msgid "Combined with <b>book metadata</b>"
-msgstr "與<b>書籍元資料</b>條件組合"
+msgstr "與<b>書籍中繼資料</b>條件組合"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.table.tr.td.ul.li:6659-10
 msgctxt "user_guide/en.html+qmandprofiles.table.tr.td.ul.li:314-4"
@@ -14162,7 +14161,7 @@ msgstr "與<b>裝置方向</b>條件組合"
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.table.tr.td.ul.li:6672-10
 msgctxt "user_guide/en.html+qmandprofiles.table.tr.td.ul.li:327-4"
 msgid "Combined with <b>book metadata</b>"
-msgstr "與<b>書籍元資料</b>條件組合"
+msgstr "與<b>書籍中繼資料</b>條件組合"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.table.tr.td.ul.li:6673-10
 msgctxt "user_guide/en.html+qmandprofiles.table.tr.td.ul.li:328-4"
@@ -14297,7 +14296,7 @@ msgstr ""
 "在手勢管理員中呼出<span class=\"ui\">樣式微調</span>選單，可以建立一套設定檔"
 "以根據指定條件啟用或停用對應樣式。例如，可以建立一套<b>「禁用出版商樣式，並應"
 "用我的自訂樣式調整」</b>的設定檔，根據書籍檔案存放目錄、被編入的收藏清單或書"
-"籍元資料中包含的關鍵詞等條件自動套用。請查閱<a class=\"internalink\" "
+"籍中繼資料中包含的關鍵詞等條件自動套用。請查閱<a class=\"internalink\" "
 "href=\"#L2-styletweaks\">樣式微調</a>一節詳細瞭解。"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:6724-6
