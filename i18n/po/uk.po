@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-30 10:21+0000\n"
-"PO-Revision-Date: 2026-11-30 10:20+0000\n"
+"PO-Revision-Date: 2026-12-01 11:52+0000\n"
 "Last-Translator: Vitalii <stopchan@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Ukrainian <https://hosted.weblate.org/projects/koreader/user-"
 "guide/uk/>\n"
@@ -234,7 +234,7 @@ msgstr "9.7 Архів метаданих книги"
 
 #: user_guide/en.html%2Bhtml.body.div.nav.ul.li.ul.li:1082-7
 msgid "9.8 Book Metadata Storage"
-msgstr "9.8 Варіанти зберігання метаданих книги"
+msgstr "9.8 Зберігання метаданих книги"
 
 #: user_guide/en.html%2Bhtml.body.div.nav.ul.li:1086-6
 msgid "10 GESTURES AND KEYBOARD SHORTCUTS"
@@ -12040,7 +12040,7 @@ msgid ""
 msgstr ""
 "<span class=\"microns_info\" title=\"Контекстна інформація\"></span> "
 "Детальніші відомості про це можна прочитати у розділі <a href=\"#L2-"
-"metadatastorage\" class=\"internalink\">Сховище метаданих книги</a>."
+"metadatastorage\" class=\"internalink\">Зберігання метаданих книги</a>."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:5419-6
 msgid "Privacy and security of the synchronization process"
@@ -12274,7 +12274,7 @@ msgstr ""
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:5492-6
 msgid "Save metadata to archive on book closing"
-msgstr "Зберігати метадані до архіву при закритті книги"
+msgstr "Збереження метаданих до архіву при закритті книги"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:5493-6
 msgid ""
@@ -12298,6 +12298,11 @@ msgid ""
 "dialog, KOReader will delete the previously created settings archive file "
 "for this document."
 msgstr ""
+"<span class=\"microns_info\"></span> Якщо функція <span class=\"ui\">"
+"Зберігати метадані до архіву при закритті книги</span> увімкнена, але у "
+"діалоговому вікні видалення зняти позначку з функції <span class=\"ui\">"
+"зберегти метадані книги до архіву</span>, KOReader видалить попередньо "
+"створений архівний файл налаштувань для цього документа."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:5501-6
 msgid ""
@@ -12310,15 +12315,24 @@ msgid ""
 "different file. See the next section of the guide for more detailed info: <a "
 "class=\"internalink\" href=\"L2-metadatastorage\">Book Metadata Storage</a>"
 msgstr ""
+"<span class=\"microns_warning\" title=\"Попередження\"></span> KOReader "
+"розпізнає видалені файли за їхніми хешами файлів. Це означає, що "
+"скопійований назад на пристрій файл повинен бути ідентичним видаленому. Будь-"
+"які зміни, на зразок записаних програмою Calibre метаданих у файл або "
+"доданих у PDF виділень, змінять хеш файлу. В такому випадку KOReader не "
+"зможе виконати функцію <span class=\"ui\">Відновити</span>, бо він вважатиме "
+"змінений файл зовсім іншим. Докладніші відомості про це читайте у наступному "
+"розділі посібника: <a class=\"internalink\" href=\"#L2-metadatastorage\">"
+"Зберігання метаданих книги</a>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:5505-6
-#, fuzzy
-#| msgid "Book metadata storage options <span class=\"microns\"></span>"
 msgid ""
 "9.8 Book Metadata Storage<span class=\"microns_warning\" title=\"Advanced "
 "topic\"></span>"
 msgstr ""
-"9.8 Варіанти зберігання метаданих книги <span class=\"microns\"></span>"
+"9.8 Зберігання метаданих книги <span class=\"microns_warning\" title=\"Тема "
+"поглибленого рівня\">\n"
+"</span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:5507-6
 msgid ""
@@ -12367,22 +12381,17 @@ msgstr ""
 "style=\"width:26px;\"> / Документ / Розташування метаданих книги"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:5522-6
-#, fuzzy
-#| msgid ""
-#| "<span class=\"label_red\">WARNING</span> We strongly advise reading the "
-#| "section below to understand the differences and how each method works "
-#| "before making any changes. Otherwise there is a risk of losing your book "
-#| "settings, progress and annotations."
 msgid ""
 "<span class=\"microns_warning\" title=\"Warning\"></span> We strongly "
 "advise reading the section below to understand the differences and how each "
 "method works before making any changes. Otherwise there is a risk of losing "
 "your book settings, progress and annotations."
 msgstr ""
-"<span class=\"label_red\">ПОПЕРЕДЖЕННЯ</span> Перш ніж вносити будь-які "
-"зміни, ми наполегливо рекомендуємо прочитати нижченаведений розділ, щоб "
-"зрозуміти відмінності та принцип роботи кожного способу. В іншому випадку "
-"існує ризик втрати налаштувань книги, поступу читання та анотацій."
+"<span class=\"microns_warning\" title=\"Попередження\"></span> Перш ніж "
+"вносити будь-які зміни, ми наполегливо рекомендуємо прочитати нижченаведений "
+"розділ, щоб зрозуміти відмінності та принцип роботи кожного способу. В "
+"іншому випадку існує ризик втрати налаштувань книги, поступу читання та "
+"анотацій."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:5525-6
 msgid "1. Individual metadata folders next to the book files - DEFAULT SETTING"
@@ -12471,18 +12480,13 @@ msgid "2. Metadata directories under a single KOReader directory"
 msgstr "2. Теки метаданих всередині однієї теки KOReader"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:5552-6
-#, fuzzy
-#| msgid ""
-#| "TOP MENU / <img class=\"img_inline\" src=\"pictures/gear.svg\" "
-#| "style=\"width:26px;\"> / Document / Book metadata location: .../koreader/"
-#| "docsettings"
 msgid ""
 "TOP MENU / <img class=\"img_inline\" src=\"pictures/gear.svg\" "
 "style=\"width:26px;\"> / Document / Book metadata location: ./docsettings"
 msgstr ""
 "ВЕРХНЄ МЕНЮ / <img class=\"img_inline\" src=\"pictures/gear.svg\" "
-"style=\"width:26px;\"> / Документ / Розташування метаданих книги: .../"
-"koreader/docsettings"
+"style=\"width:26px;\"> / Документ / Розташування метаданих книги: ./"
+"docsettings"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:5555-6
 msgid ""
@@ -12542,18 +12546,13 @@ msgid ""
 msgstr "3. Окремі теки метаданих ХЕШОВАНІ у одній теці KOReader"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:5573-6
-#, fuzzy
-#| msgid ""
-#| "TOP MENU / <img class=\"img_inline\" src=\"pictures/gear.svg\" "
-#| "style=\"width:26px;\"> / Document / Book metadata location: .../koreader/"
-#| "hashdocsettings"
 msgid ""
 "TOP MENU / <img class=\"img_inline\" src=\"pictures/gear.svg\" "
 "style=\"width:26px;\"> / Document / Book metadata location: ./hashdocsettings"
 msgstr ""
 "ВЕРХНЄ МЕНЮ / <img class=\"img_inline\" src=\"pictures/gear.svg\" "
-"style=\"width:26px;\"> / Документ / Розташування метаданих книги: .../"
-"koreader/hashdocsettings"
+"style=\"width:26px;\"> / Документ / Розташування метаданих книги: ./"
+"hashdocsettings"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:5576-6
 msgid ""
@@ -12684,17 +12683,14 @@ msgid "10.1 Gesture Types"
 msgstr "10.1 Типи жестів"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:5620-6
-#, fuzzy
-#| msgid ""
-#| "<span class=\"label_blue\">INFO</span> Some devices support only single "
-#| "touch so multi-finger gestures <b>are not available</b> on them."
 msgid ""
 "<span class=\"microns_info\" title=\"Contextual information\"></span> Some "
 "devices support only single touch so multi-finger gestures <b>are not "
 "available</b> on them."
 msgstr ""
-"<span class=\"label_blue\">ІНФОРМАЦІЯ</span> Деякі пристрої підтримують "
-"тільки один дотик, тому жести кількома пальцями на них <b>недоступні</b>."
+"<span class=\"microns_info\" title=\"Контекстна інформація\"></span> Деякі "
+"пристрої підтримують тільки один дотик, тому жести кількома пальцями на них "
+"<b>недоступні</b>."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.table.tr.td.p:5629-12
 msgid "TAP / DOUBLE TAP"
@@ -12749,18 +12745,14 @@ msgid "<b>WORKS:</b> Anywhere on the screen"
 msgstr "<b>ПРАЦЮЄ:</b> будь-де на екрані"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.table.tr.td.div:5663-8
-#, fuzzy
-#| msgid ""
-#| "<span class=\"label_blue\">INFO</span> This gesture may work less "
-#| "reliably depending on your device. If that’s the case please choose "
-#| "another gesture type."
 msgid ""
 "<span class=\"microns_info\" title=\"Contextual information\"></span> This "
 "gesture may work less reliably depending on your device. If that’s the case "
 "please choose another gesture type."
 msgstr ""
-"<span class=\"label_blue\">ІНФОРМАЦІЯ</span> На деяких пристроях цей жест "
-"може працювати ненадійно. Якщо таке трапилося, оберіть інший тип жесту."
+"<span class=\"microns_info\" title=\"Контекстна інформація\"></span> На "
+"деяких пристроях цей жест може працювати ненадійно. Якщо таке трапилося, "
+"оберіть інший тип жесту."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.table.tr.td.p:5668-12
 msgctxt "user_guide/en.html+gestures.table.tr.td.p:58-6"
@@ -12841,20 +12833,16 @@ msgstr ""
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:5706-6
 msgctxt "user_guide/en.html+gestures.p:96-0"
 msgid "You can see an overview of your currently defined gestures here:"
-msgstr ""
+msgstr "Огляд чинних зараз у KOReader жестів доступний тут:"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:5707-6
-#, fuzzy
-#| msgid ""
-#| "TOP MENU / <img class=\"img_inline\" src=\"pictures/gear.svg\" "
-#| "style=\"width:22px;\"> / Taps and Gestures / Gesture Manager"
 msgctxt "user_guide/en.html+gestures.div:97-0"
 msgid ""
 "TOP MENU / <img class=\"img_inline\" src=\"pictures/gear.svg\" "
 "style=\"width:26px;\"> / Taps and gestures / Gesture overview"
 msgstr ""
 "ВЕРХНЄ МЕНЮ / <img class=\"img_inline\" src=\"pictures/gear.svg\" "
-"style=\"width:22px;\"> / Дотики та жести / Менеджер жестів"
+"style=\"width:26px;\"> / Дотики та жести / Огляд жестів"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.div:5714-7
 msgid "CORNER TAP"
@@ -12995,32 +12983,18 @@ msgstr ""
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:5781-6
 msgctxt "user_guide/en.html+gestures.p:171-0"
 msgid "You can see an overview of your currently defined gestures here:"
-msgstr ""
+msgstr "Огляд чинних зараз у KOReader жестів доступний тут:"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:5782-6
-#, fuzzy
-#| msgid ""
-#| "TOP MENU / <img class=\"img_inline\" src=\"pictures/gear.svg\" "
-#| "style=\"width:22px;\"> / Taps and Gestures / Gesture Manager"
 msgctxt "user_guide/en.html+gestures.div:172-0"
 msgid ""
 "TOP MENU / <img class=\"img_inline\" src=\"pictures/gear.svg\" "
 "style=\"width:26px;\"> / Taps and gestures / Gesture overview"
 msgstr ""
 "ВЕРХНЄ МЕНЮ / <img class=\"img_inline\" src=\"pictures/gear.svg\" "
-"style=\"width:22px;\"> / Дотики та жести / Менеджер жестів"
+"style=\"width:26px;\"> / Дотики та жести / Огляд жестів"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:5785-6
-#, fuzzy
-#| msgid ""
-#| "<span class=\"label_blue\">INFO</span> When chooosing an action for a "
-#| "gesture, you will see a special item in the list named <span "
-#| "class=\"ui\">pass through</span>. This action is used to keep the default "
-#| "behavior of that gesture, like text selection when long pressing near the "
-#| "corners. If you want to disable a gesture to avoid accidental actions, "
-#| "choose <span class=\"ui\">nothing</span> as the action. In other words "
-#| "<span class=\"ui\">pass through</span>=<b>another handler might act on "
-#| "it</b>, <span class=\"ui\">nothing</span>=<b>swallow the action</b>."
 msgid ""
 "<span class=\"microns_info\" title=\"Contextual information\"></span> When "
 "chooosing an action for a gesture, you will see a special item in the list "
@@ -13031,14 +13005,15 @@ msgid ""
 "words <span class=\"ui\">pass through</span>=<b>another handler might act on "
 "it</b>, <span class=\"ui\">nothing</span>=<b>swallow the action</b>."
 msgstr ""
-"<span class=\"label_blue\">ІНФОРМАЦІЯ</span> При виборі дії для жесту в "
-"списку буде відображатися спеціальний елемент під назвою <span "
-"class=\"ui\">Пропустити</span>. Ця дія використовується для збереження "
-"типової поведінки цього жесту, наприклад, виділення тексту під час "
-"затискання біля кутів. Якщо бажаєте вимкнути жест, щоб уникнути випадкових "
-"дій, виберіть в якості дії <span class=\"ui\">Нічого</span>. Іншими словами, "
-"<span class=\"ui\">Пропустити</span>=<b>інший обробник може вплинути на "
-"нього</b>, <span class=\"ui\">Нічого</span>=<b>проковтнути дію</b>."
+"<span class=\"microns_info\" title=\"Контекстна інформація\"></span> При "
+"виборі дії для жесту в списку буде відображатися спеціальний елемент під "
+"назвою <span class=\"ui\">Пропустити</span>. Ця дія використовується для "
+"збереження типової поведінки цього жесту, наприклад, виділення тексту під "
+"час затискання біля кутів. Якщо бажаєте вимкнути жест, щоб уникнути "
+"випадкових дій, виберіть в якості дії <span class=\"ui\">Нічого</span>. "
+"Іншими словами, <span class=\"ui\">Пропустити</span>=<b>інший обробник може "
+"вплинути на нього</b>, <span class=\"ui\">Нічого</span>=<b>проковтнути дію</"
+"b>."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.div:5791-7
 msgid "General"
@@ -13059,7 +13034,7 @@ msgstr "Відкрити попередній документ"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:5797-8
 msgid "History"
-msgstr "Сон"
+msgstr "Історія"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:5798-8
 msgid "History search"
@@ -13087,10 +13062,9 @@ msgid "Dictionary lookup"
 msgstr "Пошук у словнику"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:5804-8
-#, fuzzy
-#| msgid "<span style=\"font-family: microns;\"></span> - Back"
 msgid "Load dictionary preset <span style=\"font-family: microns;\"></span>"
-msgstr "<span style=\"font-family: microns;\"></span> – Назад"
+msgstr ""
+"Завантажити набір словників <span style=\"font-family: microns;\"></span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:5805-8
 msgid "Cycle through dictionary presets"
@@ -13134,10 +13108,8 @@ msgid "Show ephemeris"
 msgstr "Показувати ефемериди"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:5815-8
-#, fuzzy
-#| msgid "<span style=\"font-family: microns;\"></span> - Back"
 msgid "Reading statistics <span style=\"font-family: microns;\"></span>"
-msgstr "<span style=\"font-family: microns;\"></span> – Назад"
+msgstr "Статистика читання <span style=\"font-family: microns;\"></span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:5816-8
 msgid "Reading statistics: toggle"
@@ -13164,14 +13136,12 @@ msgid "Reading statistics: synchronize"
 msgstr "Статистика читання: синхронізувати"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:5822-8
-#, fuzzy
-#| msgid "Reader"
 msgid "Fast Reader"
-msgstr "Читалка"
+msgstr "Швидка читалка"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:5823-8
 msgid "RSVP Reading"
-msgstr ""
+msgstr "Читання RSVP"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.div:5826-7
 msgid "Device"
@@ -13183,7 +13153,7 @@ msgstr "Вийти з заставки сну"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:5829-8
 msgid "Start USB storage"
-msgstr "Статистика використання акумулятора"
+msgstr "Запустити USB-сховище"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:5830-8
 msgid "Sleep"
@@ -13231,11 +13201,11 @@ msgid "Invert page-turn buttons"
 msgstr "Інвертувати кнопки гортання сторінок"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:5842-8
-#, fuzzy
-#| msgid "<span style=\"font-family: microns;\"></span> - Back"
 msgid ""
 "Set page-turn button inversion <span style=\"font-family: microns;\"></span>"
-msgstr "<span style=\"font-family: microns;\"></span> – Назад"
+msgstr ""
+"Встановити інверсію кнопок гортання сторінок <span style=\"font-family: "
+"microns;\"></span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:5843-8
 msgid "Toggle key repeat"
@@ -13254,18 +13224,16 @@ msgid "Toggle lock auto rotation to current orientation"
 msgstr "Перемкнути блокування автообертання згідно з поточною орієнтацією"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:5847-8
-#, fuzzy
-#| msgid "<span style=\"font-family: microns;\"></span> - Back"
 msgid ""
 "Set lock auto rotation to current orientation <span style=\"font-family: "
 "microns;\"></span>"
-msgstr "<span style=\"font-family: microns;\"></span> – Назад"
+msgstr ""
+"Встановити блокування автообертання на поточній орієнтації <span "
+"style=\"font-family: microns;\"></span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:5848-8
-#, fuzzy
-#| msgid "<span style=\"font-family: microns;\"></span> - Back"
 msgid "Rotation <span style=\"font-family: microns;\"></span>"
-msgstr "<span style=\"font-family: microns;\"></span> – Назад"
+msgstr "Обертання <span style=\"font-family: microns;\"></span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:5850-8
 msgid "Toggle orientation"
@@ -13285,7 +13253,7 @@ msgstr "Обернути на 90° проти годинникової стрі�
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:5854-8
 msgid "Turn on Wi-Fi"
-msgstr "Повне оновлення екрана"
+msgstr "Увімкнути Wi-Fi"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:5855-8
 msgid "Turn off Wi-Fi"
@@ -13293,7 +13261,7 @@ msgstr "Вимкнути Wi-Fi"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:5856-8
 msgid "Toggle Wi-Fi"
-msgstr "Частота повного оновлення (не в нічному режимі)"
+msgstr "Перемкнути Wi-Fi"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:5857-8
 msgid "Show network info"
@@ -13341,21 +13309,19 @@ msgstr "Збільшити температуру підсвічування"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:5871-8
 msgid "Decrease frontlight warmth"
-msgstr "Вказати шрифт"
+msgstr "Зменшити температуру підсвічування"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:5872-8
 msgid "Toggle night mode"
 msgstr "Перемкнути нічний режим"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:5873-8
-#, fuzzy
-#| msgid "<span style=\"font-family: microns;\"></span> - Back"
 msgid "Set night mode <span style=\"font-family: microns;\"></span>"
-msgstr "<span style=\"font-family: microns;\"></span> – Назад"
+msgstr "Встановити нічний режим <span style=\"font-family: microns;\"></span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:5875-8
 msgid "Full screen refresh"
-msgstr "Вказати розмір шрифту"
+msgstr "Повне оновлення екрану"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:5876-8
 msgid "Full refresh rate (always)"
@@ -13370,36 +13336,36 @@ msgid "Full refresh rate (in night mode)"
 msgstr "Частота повного оновлення (нічний режим)"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:5879-8
-#, fuzzy
-#| msgid "<span style=\"font-family: microns;\"></span> - Back"
 msgid ""
 "Always flash on chapter boundaries <span style=\"font-family: microns;\"></"
 "span>"
-msgstr "<span style=\"font-family: microns;\"></span> – Назад"
+msgstr ""
+"Завжди оновлювати на межі розділів <span style=\"font-family: microns;\"></"
+"span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:5880-8
 msgid "Toggle flashing on chapter boundaries"
 msgstr "Перемкнути оновлення на межі розділів"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:5881-8
-#, fuzzy
-#| msgid "<span style=\"font-family: microns;\"></span> - Back"
 msgid ""
 "Never flash on chapter's 2nd page <span style=\"font-family: microns;\"></"
 "span>"
-msgstr "<span style=\"font-family: microns;\"></span> – Назад"
+msgstr ""
+"Ніколи не оновлювати на 2-й стор. розділу <span style=\"font-family: "
+"microns;\"></span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:5882-8
 msgid "Toggle flashing on chapter's 2nd page"
 msgstr "Перемкнути оновлення на 2-й сторінці розділу"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:5883-8
-#, fuzzy
-#| msgid "<span style=\"font-family: microns;\"></span> - Back"
 msgid ""
 "Always flash on pages with images <span style=\"font-family: microns;\"></"
 "span>"
-msgstr "<span style=\"font-family: microns;\"></span> – Назад"
+msgstr ""
+"Завжди оновлювати на сторінках з зображеннями <span style=\"font-family: "
+"microns;\"></span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:5884-8
 msgid "Toggle flashing on pages with images"
@@ -13415,7 +13381,7 @@ msgstr "Автозміна теплоти за положенням сонця"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:5888-8
 msgid "Auto warmth use schedule"
-msgstr "Автозміна теплоти барв за розкладом"
+msgstr "Автотеплота за розкладом"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:5889-8
 msgid "Auto warmth use closer midnight"
@@ -13435,28 +13401,20 @@ msgid "File browser"
 msgstr "Оглядач файлів"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:5896-8
-#, fuzzy
-#| msgid "<span style=\"font-family: microns;\"></span> - Back"
 msgid "Set display mode <span style=\"font-family: microns;\"></span>"
-msgstr "<span style=\"font-family: microns;\"></span> – Назад"
+msgstr "Вказати режим перегляду <span style=\"font-family: microns;\"></span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:5897-8
-#, fuzzy
-#| msgid "<span style=\"font-family: microns;\"></span> - Back"
 msgid "Sort by <span style=\"font-family: microns;\"></span>"
-msgstr "<span style=\"font-family: microns;\"></span> – Назад"
+msgstr "Сортувати за <span style=\"font-family: microns;\"></span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:5898-8
-#, fuzzy
-#| msgid "<span style=\"font-family: microns;\"></span> - Back"
 msgid "Reverse sorting <span style=\"font-family: microns;\"></span>"
-msgstr "<span style=\"font-family: microns;\"></span> – Назад"
+msgstr "Зворотне сортування <span style=\"font-family: microns;\"></span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:5899-8
-#, fuzzy
-#| msgid "<span style=\"font-family: microns;\"></span> - Back"
 msgid "Folders and files mixed <span style=\"font-family: microns;\"></span>"
-msgstr "<span style=\"font-family: microns;\"></span> – Назад"
+msgstr "Теки й файли перемішані <span style=\"font-family: microns;\"></span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:5900-8
 msgid "Show plus menu"
@@ -13572,7 +13530,7 @@ msgstr "Перейти до закріпленої сторінки"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:5931-8
 msgid "Previous bookmark"
-msgstr "Опис книги"
+msgstr "Попередня закладка"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:5932-8
 msgid "Next bookmark"
@@ -13580,7 +13538,7 @@ msgstr "Наступна закладка"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:5933-8
 msgid "First bookmark"
-msgstr "Перекласти поточну сторінку"
+msgstr "Перша закладка"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:5934-8
 msgid "Last bookmark"
@@ -13597,11 +13555,11 @@ msgstr "Назад"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:5938-8
 msgid "Back to previous location"
-msgstr "Назад до попереднього місця"
+msgstr "Повернутись до попереднього місця"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:5939-8
 msgid "Forward to next location"
-msgstr "Циклічна дія виділення"
+msgstr "Перейти до наступного місця"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:5940-8
 msgid "Follow nearest link"
@@ -13621,7 +13579,7 @@ msgstr "Додати поточне місце до історії"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:5944-8
 msgid "Clear location history"
-msgstr "Статистика книги"
+msgstr "Очистити історію розташувань"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:5945-8
 msgctxt "user_guide/en.html+gestures.div.ol.li:335-2"
@@ -13678,7 +13636,7 @@ msgstr "Відомості про книгу"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:5958-8
 msgid "Book description"
-msgstr "Режим масштабування"
+msgstr "Опис книги"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:5960-8
 msgid "Book cover"
@@ -13686,7 +13644,7 @@ msgstr "Обкладинка книги"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:5961-8
 msgid "Translate current page"
-msgstr "Змінити масштаб панелі"
+msgstr "Перекласти поточну сторінку"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:5962-8
 msgid "Invert page turn taps and swipes"
@@ -13764,20 +13722,17 @@ msgid "Reflowable documents"
 msgstr "Перекомпоновувані документи"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:5984-8
-#, fuzzy
-#| msgid "<span style=\"font-family: microns;\"></span> - Back"
 msgid "Set typography language <span style=\"font-family: microns;\"></span>"
-msgstr "<span style=\"font-family: microns;\"></span> – Назад"
+msgstr ""
+"Встановити мову типографіки <span style=\"font-family: microns;\"></span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:5985-8
 msgid "Toggle hanging punctuation"
 msgstr "Перемкнути висячу пунктуацію"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:5986-8
-#, fuzzy
-#| msgid "<span style=\"font-family: microns;\"></span> - Back"
 msgid "Font <span style=\"font-family: microns;\"></span>"
-msgstr "<span style=\"font-family: microns;\"></span> – Назад"
+msgstr "Шрифт <span style=\"font-family: microns;\"></span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:5987-8
 msgid "Increase font size"
@@ -13792,59 +13747,41 @@ msgid "Font size"
 msgstr "Розмір шрифту"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:5990-8
-#, fuzzy
-#| msgid "<span style=\"font-family: microns;\"></span> - Back"
 msgid "Word spacing <span style=\"font-family: microns;\"></span>"
-msgstr "<span style=\"font-family: microns;\"></span> – Назад"
+msgstr "Проміжки між словами <span style=\"font-family: microns;\"></span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:5991-8
-#, fuzzy
-#| msgid "<span style=\"font-family: microns;\"></span> - Back"
 msgid "Word expansion <span style=\"font-family: microns;\"></span>"
-msgstr "<span style=\"font-family: microns;\"></span> – Назад"
+msgstr "Розтягування слів <span style=\"font-family: microns;\"></span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:5992-8
-#, fuzzy
-#| msgid "<span style=\"font-family: microns;\"></span> - Back"
 msgctxt "user_guide/en.html+gestures.div.ol.li:382-2"
 msgid "Contrast <span style=\"font-family: microns;\"></span>"
-msgstr "<span style=\"font-family: microns;\"></span> – Назад"
+msgstr "Контраст <span style=\"font-family: microns;\"></span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:5993-8
-#, fuzzy
-#| msgid "<span style=\"font-family: microns;\"></span> - Back"
 msgid "Font weight <span style=\"font-family: microns;\"></span>"
-msgstr "<span style=\"font-family: microns;\"></span> – Назад"
+msgstr "Насиченість шрифту <span style=\"font-family: microns;\"></span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:5994-8
-#, fuzzy
-#| msgid "<span style=\"font-family: microns;\"></span> - Back"
 msgid "Font hinting <span style=\"font-family: microns;\"></span>"
-msgstr "<span style=\"font-family: microns;\"></span> – Назад"
+msgstr "Хінтинг шрифту <span style=\"font-family: microns;\"></span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:5996-8
-#, fuzzy
-#| msgid "<span style=\"font-family: microns;\"></span> - Back"
 msgid "Font kerning <span style=\"font-family: microns;\"></span>"
-msgstr "<span style=\"font-family: microns;\"></span> – Назад"
+msgstr "Кернінг шрифту <span style=\"font-family: microns;\"></span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:5997-8
-#, fuzzy
-#| msgid "<span style=\"font-family: microns;\"></span> - Back"
 msgid "Two columns <span style=\"font-family: microns;\"></span>"
-msgstr "<span style=\"font-family: microns;\"></span> – Назад"
+msgstr "Два стовпці <span style=\"font-family: microns;\"></span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:5998-8
-#, fuzzy
-#| msgid "<span style=\"font-family: microns;\"></span> - Back"
 msgid "L/R margins <span style=\"font-family: microns;\"></span>"
-msgstr "<span style=\"font-family: microns;\"></span> – Назад"
+msgstr "Ліве/праве поля <span style=\"font-family: microns;\"></span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:5999-8
-#, fuzzy
-#| msgid "<span style=\"font-family: microns;\"></span> - Back"
 msgid "Sync T/B margins <span style=\"font-family: microns;\"></span>"
-msgstr "<span style=\"font-family: microns;\"></span> – Назад"
+msgstr "Однакові В/Н поля <span style=\"font-family: microns;\"></span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:6000-8
 msgid "Top margin"
@@ -13855,57 +13792,42 @@ msgid "Bottom margin"
 msgstr "Нижнє поле"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:6002-8
-#, fuzzy
-#| msgid "<span style=\"font-family: microns;\"></span> - Back"
 msgctxt "user_guide/en.html+gestures.div.ol.li:392-2"
 msgid "View mode <span style=\"font-family: microns;\"></span>"
-msgstr "<span style=\"font-family: microns;\"></span> – Назад"
+msgstr "Режим перегляду <span style=\"font-family: microns;\"></span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:6003-8
-#, fuzzy
-#| msgid "<span style=\"font-family: microns;\"></span> - Back"
 msgid "Render mode <span style=\"font-family: microns;\"></span>"
-msgstr "<span style=\"font-family: microns;\"></span> – Назад"
+msgstr "Режим візуалізації <span style=\"font-family: microns;\"></span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:6004-8
-#, fuzzy
-#| msgid "<span style=\"font-family: microns;\"></span> - Back"
 msgid "Zoom <span style=\"font-family: microns;\"></span>"
-msgstr "<span style=\"font-family: microns;\"></span> – Назад"
+msgstr "Масштаб <span style=\"font-family: microns;\"></span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:6005-8
 msgid "Line spacing"
 msgstr "Міжрядкові проміжки"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:6007-8
-#, fuzzy
-#| msgid "<span style=\"font-family: microns;\"></span> - Back"
 msgid "Alt status bar <span style=\"font-family: microns;\"></span>"
-msgstr "<span style=\"font-family: microns;\"></span> – Назад"
+msgstr ""
+"Альтернативна панель стану <span style=\"font-family: microns;\"></span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:6008-8
-#, fuzzy
-#| msgid "<span style=\"font-family: microns;\"></span> - Back"
 msgid "Embedded style <span style=\"font-family: microns;\"></span>"
-msgstr "<span style=\"font-family: microns;\"></span> – Назад"
+msgstr "Вбудований стиль <span style=\"font-family: microns;\"></span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:6009-8
-#, fuzzy
-#| msgid "<span style=\"font-family: microns;\"></span> - Back"
 msgid "Embedded fonts <span style=\"font-family: microns;\"></span>"
-msgstr "<span style=\"font-family: microns;\"></span> – Назад"
+msgstr "Вбудовані шрифти <span style=\"font-family: microns;\"></span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:6010-8
-#, fuzzy
-#| msgid "<span style=\"font-family: microns;\"></span> - Back"
 msgid "Image scaling <span style=\"font-family: microns;\"></span>"
-msgstr "<span style=\"font-family: microns;\"></span> – Назад"
+msgstr "Масштабування зображень <span style=\"font-family: microns;\"></span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:6011-8
-#, fuzzy
-#| msgid "<span style=\"font-family: microns;\"></span> - Back"
 msgid "Invert images <span style=\"font-family: microns;\"></span>"
-msgstr "<span style=\"font-family: microns;\"></span> – Назад"
+msgstr "Інвертувати зображення <span style=\"font-family: microns;\"></span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:6012-8
 msgid "Toggle style tweaks"
@@ -13925,7 +13847,7 @@ msgstr "Документи з фіксованим макетом"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:6019-8
 msgid "Toggle page flipping"
-msgstr "Перекомпонувати"
+msgstr "Перемкнути гортання сторінок"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:6020-8
 msgid "Toggle bookmark flipping"
@@ -13936,10 +13858,8 @@ msgid "Toggle reflow"
 msgstr "Перемкнути перекомпонування"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:6022-8
-#, fuzzy
-#| msgid "<span style=\"font-family: microns;\"></span> - Back"
 msgid "Zoom mode <span style=\"font-family: microns;\"></span>"
-msgstr "<span style=\"font-family: microns;\"></span> – Назад"
+msgstr "Режим масштабування <span style=\"font-family: microns;\"></span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:6023-8
 msgid "Change zoom factor"
@@ -13950,16 +13870,12 @@ msgid "Toggle panel zoom"
 msgstr "Перемкнути масштаб панелі"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:6025-8
-#, fuzzy
-#| msgid "<span style=\"font-family: microns;\"></span> - Back"
 msgid "Page crop <span style=\"font-family: microns;\"></span>"
-msgstr "<span style=\"font-family: microns;\"></span> – Назад"
+msgstr "Обтинання сторінки <span style=\"font-family: microns;\"></span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:6026-8
-#, fuzzy
-#| msgid "<span style=\"font-family: microns;\"></span> - Back"
 msgid "Margin <span style=\"font-family: microns;\"></span>"
-msgstr "<span style=\"font-family: microns;\"></span> – Назад"
+msgstr "Поле <span style=\"font-family: microns;\"></span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:6027-8
 msgid "Horizontal overlap"
@@ -13970,134 +13886,94 @@ msgid "Vertical overlap"
 msgstr "Вертикальне перекриття"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:6030-8
-#, fuzzy
-#| msgid "<span style=\"font-family: microns;\"></span> - Back"
 msgid "Fit <span style=\"font-family: microns;\"></span>"
-msgstr "<span style=\"font-family: microns;\"></span> – Назад"
+msgstr "Допасування <span style=\"font-family: microns;\"></span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:6031-8
-#, fuzzy
-#| msgid "<span style=\"font-family: microns;\"></span> - Back"
 msgid "Zoom to <span style=\"font-family: microns;\"></span>"
-msgstr "<span style=\"font-family: microns;\"></span> – Назад"
+msgstr "Масштабувати до <span style=\"font-family: microns;\"></span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:6032-8
-#, fuzzy
-#| msgid "<span style=\"font-family: microns;\"></span> - Back"
 msgid ""
 "Number of columns/rows to split page <span style=\"font-family: microns;"
 "\"></span>"
-msgstr "<span style=\"font-family: microns;\"></span> – Назад"
+msgstr ""
+"К-сть стовпців/рядків, на яку поділити сторінку <span style=\"font-family: "
+"microns;\"></span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:6033-8
-#, fuzzy
-#| msgid "<span style=\"font-family: microns;\"></span> - Back"
 msgid "Zoom factor <span style=\"font-family: microns;\"></span>"
-msgstr "<span style=\"font-family: microns;\"></span> – Назад"
+msgstr "Коефіцієнт масштабування <span style=\"font-family: microns;\"></span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:6034-8
-#, fuzzy
-#| msgid "<span style=\"font-family: microns;\"></span> - Back"
 msgid "Direction <span style=\"font-family: microns;\"></span>"
-msgstr "<span style=\"font-family: microns;\"></span> – Назад"
+msgstr "Напрямок <span style=\"font-family: microns;\"></span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:6035-8
-#, fuzzy
-#| msgid "<span style=\"font-family: microns;\"></span> - Back"
 msgctxt "user_guide/en.html+gestures.div.ol.li:425-2"
 msgid "View mode <span style=\"font-family: microns;\"></span>"
-msgstr "<span style=\"font-family: microns;\"></span> – Назад"
+msgstr "Режим перегляду <span style=\"font-family: microns;\"></span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:6036-8
-#, fuzzy
-#| msgid "<span style=\"font-family: microns;\"></span> - Back"
 msgid "Page gap <span style=\"font-family: microns;\"></span>"
-msgstr "<span style=\"font-family: microns;\"></span> – Назад"
+msgstr "Розрив сторінки <span style=\"font-family: microns;\"></span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:6037-8
-#, fuzzy
-#| msgid "<span style=\"font-family: microns;\"></span> - Back"
 msgid "Line spacing <span style=\"font-family: microns;\"></span>"
-msgstr "<span style=\"font-family: microns;\"></span> – Назад"
+msgstr "Міжрядкові проміжки <span style=\"font-family: microns;\"></span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:6038-8
-#, fuzzy
-#| msgid "<span style=\"font-family: microns;\"></span> - Back"
 msgid "Alignment <span style=\"font-family: microns;\"></span>"
-msgstr "<span style=\"font-family: microns;\"></span> – Назад"
+msgstr "Вирівнювання <span style=\"font-family: microns;\"></span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:6039-8
-#, fuzzy
-#| msgid "<span style=\"font-family: microns;\"></span> - Back"
 msgid "Font size <span style=\"font-family: microns;\"></span>"
-msgstr "<span style=\"font-family: microns;\"></span> – Назад"
+msgstr "Розмір шрифту <span style=\"font-family: microns;\"></span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:6041-8
-#, fuzzy
-#| msgid "<span style=\"font-family: microns;\"></span> - Back"
 msgid "Change font size <span style=\"font-family: microns;\"></span>"
-msgstr "<span style=\"font-family: microns;\"></span> – Назад"
+msgstr "Змінити розмір шрифту <span style=\"font-family: microns;\"></span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:6042-8
-#, fuzzy
-#| msgid "<span style=\"font-family: microns;\"></span> - Back"
 msgid "Word gap <span style=\"font-family: microns;\"></span>"
-msgstr "<span style=\"font-family: microns;\"></span> – Назад"
+msgstr "Проміжки між словами <span style=\"font-family: microns;\"></span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:6043-8
-#, fuzzy
-#| msgid "<span style=\"font-family: microns;\"></span> - Back"
 msgid "Reflow <span style=\"font-family: microns;\"></span>"
-msgstr "<span style=\"font-family: microns;\"></span> – Назад"
+msgstr "Перекомпонування <span style=\"font-family: microns;\"></span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:6044-8
-#, fuzzy
-#| msgid "<span style=\"font-family: microns;\"></span> - Back"
 msgctxt "user_guide/en.html+gestures.div.ol.li:434-2"
 msgid "Contrast <span style=\"font-family: microns;\"></span>"
-msgstr "<span style=\"font-family: microns;\"></span> – Назад"
+msgstr "Контраст <span style=\"font-family: microns;\"></span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:6045-8
-#, fuzzy
-#| msgid "<span style=\"font-family: microns;\"></span> - Back"
 msgid "Dewatermark <span style=\"font-family: microns;\"></span>"
-msgstr "<span style=\"font-family: microns;\"></span> – Назад"
+msgstr "Вилучити водяні знаки <span style=\"font-family: microns;\"></span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:6046-8
-#, fuzzy
-#| msgid "<span style=\"font-family: microns;\"></span> - Back"
 msgid "Render quality <span style=\"font-family: microns;\"></span>"
-msgstr "<span style=\"font-family: microns;\"></span> – Назад"
+msgstr "Якість візуалізації <span style=\"font-family: microns;\"></span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:6047-8
-#, fuzzy
-#| msgid "<span style=\"font-family: microns;\"></span> - Back"
 msgid "Document language <span style=\"font-family: microns;\"></span>"
-msgstr "<span style=\"font-family: microns;\"></span> – Назад"
+msgstr "Мова документу <span style=\"font-family: microns;\"></span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:6048-8
-#, fuzzy
-#| msgid "<span style=\"font-family: microns;\"></span> - Back"
 msgid "Forced OCR <span style=\"font-family: microns;\"></span>"
-msgstr "<span style=\"font-family: microns;\"></span> – Назад"
+msgstr "Примусове OCR <span style=\"font-family: microns;\"></span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:6049-8
-#, fuzzy
-#| msgid "<span style=\"font-family: microns;\"></span> - Back"
 msgid "Writing direction <span style=\"font-family: microns;\"></span>"
-msgstr "<span style=\"font-family: microns;\"></span> – Назад"
+msgstr "Напрямок письма <span style=\"font-family: microns;\"></span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:6051-8
-#, fuzzy
-#| msgid "<span style=\"font-family: microns;\"></span> - Back"
 msgid "Invert document <span style=\"font-family: microns;\"></span>"
-msgstr "<span style=\"font-family: microns;\"></span> – Назад"
+msgstr "Інвертувати документ <span style=\"font-family: microns;\"></span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:6052-8
-#, fuzzy
-#| msgid "<span style=\"font-family: microns;\"></span> - Back"
 msgid "Document columns <span style=\"font-family: microns;\"></span>"
-msgstr "<span style=\"font-family: microns;\"></span> – Назад"
+msgstr "Стовпці документа <span style=\"font-family: microns;\"></span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:6053-8
 msgid "Auto straighten"
@@ -14173,41 +14049,30 @@ msgstr ""
 "комбінацій клавіш:"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:6080-6
-#, fuzzy
-#| msgid ""
-#| "<span class=\"label_blue\">INFO</span> Universal <span "
-#| "class=\"ui\">screenshot</span> key is <b>Alt + Shift + G</b>. It is "
-#| "available on all screens, modes and platforms. On Kindle 4, it is "
-#| "<b>Keyboard + Menu</b>."
 msgid ""
 "<span class=\"microns_info\" title=\"Contextual information\"></span> "
 "Universal <span class=\"ui\">screenshot</span> key is <b>Alt + Shift + G</"
 "b>. It is available on all screens, modes and platforms. On Kindle 4, it is "
 "<b>Keyboard + Menu</b>."
 msgstr ""
-"<span class=\"label_blue\">ІНФОРМАЦІЯ</span> Універсальна комбінація клавіш, "
-"щоб зробити <span class=\"ui\">знімок екрану</span> – це <b>Alt + Shift + G</"
-"b>. Вона доступна на усіх екранах, у всіх режимах та на всіх платформах. На "
-"Kindle 4 – це кнопки <b>Клавіатура + Меню</b>."
+"<span class=\"microns_info\" title=\"Контекстна інформація\"></span> "
+"Універсальна комбінація клавіш, щоб зробити <span class=\"ui\">знімок "
+"екрану</span> – це <b>Alt + Shift + G</b>. Вона доступна на усіх екранах, у "
+"всіх режимах та на всіх платформах. На Kindle 4 – це кнопки <b>Клавіатура + "
+"Меню</b>."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:6084-6
-#, fuzzy
-#| msgid ""
-#| "<span class=\"label_blue\">INFO</span> If you have a Kindle 4, <b>SHIFT</"
-#| "b> key in the table below is mapped to your <b>KEYBOARD</b> button. So "
-#| "<b>Shift + (UP/DOWN/LEFT/RIGHT)</b> shortcuts are mapped to <b>Keyboard "
-#| "button + (UP/DOWN/LEFT/RIGHT)</b> on your Kindle 4."
 msgid ""
 "<span class=\"microns_info\" title=\"Contextual information\"></span> If "
 "you have a Kindle 4, <b>SHIFT</b> key in the table below is mapped to your "
 "<b>KEYBOARD</b> button. So <b>Shift + (UP/DOWN/LEFT/RIGHT)</b> shortcuts are "
 "mapped to <b>Keyboard button + (UP/DOWN/LEFT/RIGHT)</b> on your Kindle 4."
 msgstr ""
-"<span class=\"label_blue\">ІНФОРМАЦІЯ</span> На Kindle 4 клавіша <b>Shift</"
-"b> у нижченаведеній таблиці відповідає кнопці <b>Клавіатура (Keyboard)</b>. "
-"Отже, комбінації клавіш <b>Shift + Вгору/Вниз/Вліво/Вправо</b> відповідають "
-"комбінаціям клавіш <b>кнопка Клавіатура + Вгору/Вниз/Вліво/Вправо</b> на "
-"Kindle 4."
+"<span class=\"microns_info\" title=\"Контекстна інформація\"></span> На "
+"Kindle 4 клавіша <b>Shift</b> у нижченаведеній таблиці відповідає кнопці <b>"
+"Клавіатура (Keyboard)</b>. Отже, комбінації клавіш <b>Shift + Вгору/Вниз/"
+"Вліво/Вправо</b> відповідають комбінаціям клавіш <b>кнопка Клавіатура + "
+"Вгору/Вниз/Вліво/Вправо</b> на Kindle 4."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.table.tr.td.div:6095-13
 msgid "File browser mode"
@@ -14831,16 +14696,13 @@ msgstr ""
 "на другій сторінці меню, <b>як це показано на картинці нижче</b>."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ol.li:6384-7
-#, fuzzy
-#| msgid ""
-#| "You can sort your menu items with the <span class=\"ui\">Sort</span> "
-#| "option just below it."
 msgid ""
 "You can sort your menu items with the <span class=\"ui\">Arrange actions and "
 "QuickMenu separators</span> option from the same menu."
 msgstr ""
 "Пункти швидкого меню можна впорядкувати за допомогою функції <span "
-"class=\"ui\">Сортувати</span>, яка розміщена трохи нижче."
+"class=\"ui\">Впорядкувати дії й розділювачі швидкого меню</span>, яка "
+"розміщена у тому ж меню."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:6387-6
 msgid ""
@@ -14856,19 +14718,14 @@ msgid "Advanced method"
 msgstr "Розширений спосіб"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:6393-6
-#, fuzzy
-#| msgid ""
-#| "<span class=\"label_blue\">INFO</span> As we said above, if you are not "
-#| "planning to add more than one <span class=\"ui\">Quick Menu</span> you "
-#| "don’t need this section."
 msgid ""
 "<span class=\"microns_info\" title=\"Contextual information\"></span> As we "
 "said above, if you are not planning to add more than one <span "
 "class=\"ui\">Quick Menu</span> you don’t need this section."
 msgstr ""
-"<span class=\"label_blue\">ІНФОРМАЦІЯ</span> Як було сказано вище, якщо ви "
-"не плануєте створювати більше одного <span class=\"ui\">Швидкого меню</"
-"span>, цей розділ вас не стосується."
+"<span class=\"microns_info\" title=\"Контекстна інформація\"></span> Як "
+"було сказано вище, якщо ви не плануєте створювати більше одного <span "
+"class=\"ui\">Швидкого меню</span>, цей розділ вас не стосується."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:6397-6
 msgid ""
@@ -15064,18 +14921,14 @@ msgstr ""
 "швидкого меню» / Прив'язати швидке меню до позиції жесту"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:6469-6
-#, fuzzy
-#| msgid ""
-#| "<span class=\"label_blue\">INFO</span> This is available only in a Quick "
-#| "Menu which is created via Gesture Manager (Easy method above)."
 msgid ""
 "<span class=\"microns_info\" title=\"Contextual information\"></span> This "
 "is available only in a Quick Menu which is created via Gesture Manager (Easy "
 "method above)."
 msgstr ""
-"<span class=\"label_blue\">ІНФОРМАЦІЯ</span> Ця функція доступна лише для "
-"швидкого меню, створеного за допомогою Менеджера жестів (простий спосіб, "
-"який описаний вище)."
+"<span class=\"microns_info\" title=\"Контекстна інформація\"></span> Ця "
+"функція доступна лише для швидкого меню, створеного за допомогою Менеджера "
+"жестів (простий спосіб, який описаний вище)."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:6472-6
 msgid "Adding profiles as menu items to a Quick Menu"
