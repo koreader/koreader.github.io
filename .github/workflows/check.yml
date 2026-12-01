@@ -19,7 +19,7 @@ jobs:
         pip install translate-toolkit
 
     - name: Install gettext (cached)
-      uses: awalsh128/cache-apt-pkgs-action@v1
+      uses: awalsh128/cache-apt-pkgs-action@v2
       with:
         packages: gettext
         version: 1.0
