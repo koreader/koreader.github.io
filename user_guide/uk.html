@@ -1079,7 +1079,7 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 						<li><a href="#L2-opdscatalogs">9.5 Використання каталогів OPDS<span class="microns_highlight"></span></a></li>
 						<li><a href="#L2-synchronizingprogress">9.6 Синхронізація поступу <span class="microns_highlight"></span></a></li>
 						<li><a href="#L2-metadataarchive">9.7 Архів метаданих книги</a></li>
-						<li><a href="#L2-metadatastorage">9.8 Варіанти зберігання метаданих книги</a></li>
+						<li><a href="#L2-metadatastorage">9.8 Зберігання метаданих книги</a></li>
 					</ul></li>
 
 
@@ -4209,7 +4209,7 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 
 					<p>У цьому методі KOReader перевіряє й зіставляє тільки чи <b>назви файлів (включаючи розширення) двох документів</b> є ідентичними. Тож якщо ви використовуєте <span class="external">Calibre</span> або інше програмне забезпечення для керування власною бібліотекою на різних пристроях, метод можна змінити на <span class="ui">Зіставлення назв файлів</span>.</p>
 
-					<div class="info"><span class="microns_info" title="Контекстна інформація"></span> Детальніші відомості про це можна прочитати у розділі <a href="#L2-metadatastorage" class="internalink">Сховище метаданих книги</a>.</div>
+					<div class="info"><span class="microns_info" title="Контекстна інформація"></span> Детальніші відомості про це можна прочитати у розділі <a href="#L2-metadatastorage" class="internalink">Зберігання метаданих книги</a>.</div>
 
 					<div class="L3-Smaller-heading">Приватність і безпека процесу синхронізації</div>
 
@@ -4269,14 +4269,15 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 
 					<br>
 
-					<p><b>Зберігати метадані до архіву при закритті книги</b></p>
+					<p><b>Збереження метаданих до архіву при закритті книги</b></p>
 					<p>Якщо увімкнути цю функцію з вищезгаданого меню, KOReader буде зберігати копію <b>файлу налаштувань</b> кожного документа під час його закриття. Навіть якщо видалити документ і його теку .sdr з-поза KOReader (з файлового менеджера Android, при підключенні до ПК...), резервна копія налаштування документа все одно збережеться.</p>
 
-					<p><span class="microns_info"></span> If <span class="ui">Save metadata to archive on book closing</span> option is enabled, but you uncheck the <span class="ui">save book to metadata archive</span> option in the file delete dialog, KOReader will delete the previously created settings archive file for this document.</p>
+					<p><span class="microns_info"></span> Якщо функція <span class="ui">Зберігати метадані до архіву при закритті книги</span> увімкнена, але у діалоговому вікні видалення зняти позначку з функції <span class="ui">зберегти метадані книги до архіву</span>, KOReader видалить попередньо створений архівний файл налаштувань для цього документа.</p>
 
-					<div class="warning"><span class="microns_warning" title="Warning"></span> KOReader recognizes deleted files from their file hashes. This means the file you copied back to your device should be identical to the deleted file. Any changes like Calibre metadata written into the file or PDF highlights added, will change the hash of a file. In this case KOReader can't offer you the <span class="ui">Restore</span> option because it will see this as a different file. See the next section of the guide for more detailed info: <a class="internalink" href="L2-metadatastorage">Book Metadata Storage</a></div>
+					<div class="warning"><span class="microns_warning" title="Попередження"></span> KOReader розпізнає видалені файли за їхніми хешами файлів. Це означає, що скопійований назад на пристрій файл повинен бути ідентичним видаленому. Будь-які зміни, на зразок записаних програмою Calibre метаданих у файл або доданих у PDF виділень, змінять хеш файлу. В такому випадку KOReader не зможе виконати функцію <span class="ui">Відновити</span>, бо він вважатиме змінений файл зовсім іншим. Докладніші відомості про це читайте у наступному розділі посібника: <a class="internalink" href="#L2-metadatastorage">Зберігання метаданих книги</a></div>
 
-					<div class="L2-Sub-heading" id="L2-metadatastorage">9.8 Book Metadata Storage<span class="microns_warning" title="Advanced topic"></span></div>
+					<div class="L2-Sub-heading" id="L2-metadatastorage">9.8 Зберігання метаданих книги <span class="microns_warning" title="Тема поглибленого рівня">
+</span></div>
 
 					<p>KOReader зберігає налаштування та додаткову пов'язану з кожною книгою інформацію у одній теці з файлом цієї книги. Ми називаємо це <b>метаданими</b> і вони включають:</p>
 					<ul>
@@ -4291,7 +4292,7 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 
 					<div class="menu-breadcrumbs">ВЕРХНЄ МЕНЮ / <img class="img_inline" src="pictures/gear.svg" style="width:26px;"> / Документ / Розташування метаданих книги</div>
 
-					<div class="warning"><span class="microns_warning" title="Warning"></span> We strongly advise reading the section below to understand the differences and how each method works before making any changes. Otherwise there is a risk of losing your book settings, progress and annotations.</div>
+					<div class="warning"><span class="microns_warning" title="Попередження"></span> Перш ніж вносити будь-які зміни, ми наполегливо рекомендуємо прочитати нижченаведений розділ, щоб зрозуміти відмінності та принцип роботи кожного способу. В іншому випадку існує ризик втрати налаштувань книги, поступу читання та анотацій.</div>
 
 					<div class="L3-Smaller-heading">1. Окремі теки метаданих поруч з файлами книги – ТИПОВІ НАЛАШТУВАННЯ</div>
 
@@ -4314,7 +4315,7 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 
 					<div class="L3-Smaller-heading">2. Теки метаданих всередині однієї теки KOReader</div>
 
-					<div class="menu-breadcrumbs">TOP MENU / <img class="img_inline" src="pictures/gear.svg" style="width:26px;"> / Document / Book metadata location: ./docsettings</div>
+					<div class="menu-breadcrumbs">ВЕРХНЄ МЕНЮ / <img class="img_inline" src="pictures/gear.svg" style="width:26px;"> / Документ / Розташування метаданих книги: ./docsettings</div>
 
 					<p>Цей спосіб по своїй суті такий самий, як і вищеописаний типовий. Різниця полягає в тому, що в цьому способі усі теки <b>.sdr</b> замість тек поруч з файлами книг будуть знаходитися у єдиній теці, <b>яка розташована всередині основної теки KOReader</b>.</p>
 
@@ -4332,7 +4333,7 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 
 					<div class="L3-Smaller-heading">3. Окремі теки метаданих ХЕШОВАНІ у одній теці KOReader</div>
 
-					<div class="menu-breadcrumbs">TOP MENU / <img class="img_inline" src="pictures/gear.svg" style="width:26px;"> / Document / Book metadata location: ./hashdocsettings</div>
+					<div class="menu-breadcrumbs">ВЕРХНЄ МЕНЮ / <img class="img_inline" src="pictures/gear.svg" style="width:26px;"> / Документ / Розташування метаданих книги: ./hashdocsettings</div>
 
 					<p>Цей спосіб схожий на попередній, оскільки теки <b>.sdr</b> будуть знаходитися у внутрішній теці. Але цей спосіб розроблений для усунення недоліків попереднього. Зазвичай, якщо при перейменуванні файлу книги поза KOReader (за допомогою вбудованого файлового оглядачі чи з підключеного комп’ютера), назва пов'язаної з нею теки <b>.sdr</b> більше не збігатиметься і метадані для цієї книги будуть втрачені. <b>Якщо для операцій з файлами використовувати лише Оглядач файлів KOReader для операцій з файлами, тоді такої проблеми не виникає, що KOReader автоматично перейменовує пов'язану теку з метаданими одночасно з перейменуванням файлу книги.</b></p>
 
@@ -4368,7 +4369,7 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 
 					<div class="L2-Sub-heading" id="L2-gesturetypes">10.1 Типи жестів</div>
 
-					<div class="info"><span class="microns_info" title="Contextual information"></span> Some devices support only single touch so multi-finger gestures <b>are not available</b> on them.</div>
+					<div class="info"><span class="microns_info" title="Контекстна інформація"></span> Деякі пристрої підтримують тільки один дотик, тому жести кількома пальцями на них <b>недоступні</b>.</div>
 
 					<table style="border-collapse: collapse; width: 70%;  margin-left: auto; margin-right: auto; table-layout: fixed; border: none;">
 						<tr style="border-bottom: 1px solid #ff8a46 !important; ">
@@ -4402,7 +4403,7 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 							<td><p class="ui">РОЗВЕДЕННЯ І СТЯГУВАННЯ</p>
 							<p>Так само, як збільшення та зменшення на телефоні чи планшеті.</p>
 							<p><b>ПРАЦЮЄ:</b> будь-де на екрані</p>
-							<div class="info"><span class="microns_info" title="Contextual information"></span> This gesture may work less reliably depending on your device. If that’s the case please choose another gesture type.</div></td>
+							<div class="info"><span class="microns_info" title="Контекстна інформація"></span> На деяких пристроях цей жест може працювати ненадійно. Якщо таке трапилося, оберіть інший тип жесту.</div></td>
 						</tr>
 						<tr style="border-bottom: 1px solid #ff8a46 !important; ">
 							<td><img loading="lazy" src="pictures/gesture_swipe.png" style="width:100px;"></td>
@@ -4435,8 +4436,8 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 
 					<div class="menu-breadcrumbs">ВЕРХНЄ МЕНЮ / <img class="img_inline" src="pictures/gear.svg" style="width:22px;"> / Менеджер жестів</div>
 
-					<p>You can see an overview of your currently defined gestures here:</p>
-					<div class="menu-breadcrumbs" data-jump>TOP MENU / <img class="img_inline" src="pictures/gear.svg" style="width:26px;"> / Taps and gestures / Gesture overview</div>
+					<p>Огляд чинних зараз у KOReader жестів доступний тут:</p>
+					<div class="menu-breadcrumbs" data-jump>ВЕРХНЄ МЕНЮ / <img class="img_inline" src="pictures/gear.svg" style="width:26px;"> / Дотики та жести / Огляд жестів</div>
 
 					<div class="centering-div">
 
@@ -4486,10 +4487,10 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 
 					<p>Це список усіх дій, виконання яких можна призначити на жест за допомогою меню <span class="ui">Менеджер жестів</span>. Щоб швидко знайти в цьому списку певну дію, можна скористатися функцією пошуку вебоглядача (зазвичай <b>Ctrl+F</b>). Ці дії також можна використовувати у власному <span class="ui">Швидкому меню</span>. Додаткова інформація про це наведена у відповідному розділі цього посібника.</p>
 
-					<p>You can see an overview of your currently defined gestures here:</p>
-					<div class="menu-breadcrumbs" data-jump>TOP MENU / <img class="img_inline" src="pictures/gear.svg" style="width:26px;"> / Taps and gestures / Gesture overview</div>
+					<p>Огляд чинних зараз у KOReader жестів доступний тут:</p>
+					<div class="menu-breadcrumbs" data-jump>ВЕРХНЄ МЕНЮ / <img class="img_inline" src="pictures/gear.svg" style="width:26px;"> / Дотики та жести / Огляд жестів</div>
 
-					<div class="info"><span class="microns_info" title="Contextual information"></span> When chooosing an action for a gesture, you will see a special item in the list named <span class="ui">pass through</span>. This action is used to keep the default behavior of that gesture, like text selection when long pressing near the corners. If you want to disable a gesture to avoid accidental actions, choose <span class="ui">nothing</span> as the action. In other words <span class="ui">pass through</span>=<b>another handler might act on it</b>, <span class="ui">nothing</span>=<b>swallow the action</b>.</div>
+					<div class="info"><span class="microns_info" title="Контекстна інформація"></span> При виборі дії для жесту в списку буде відображатися спеціальний елемент під назвою <span class="ui">Пропустити</span>. Ця дія використовується для збереження типової поведінки цього жесту, наприклад, виділення тексту під час затискання біля кутів. Якщо бажаєте вимкнути жест, щоб уникнути випадкових дій, виберіть в якості дії <span class="ui">Нічого</span>. Іншими словами, <span class="ui">Пропустити</span>=<b>інший обробник може вплинути на нього</b>, <span class="ui">Нічого</span>=<b>проковтнути дію</b>.</div>
 
 					<div class="centering-div">
 
@@ -4499,14 +4500,14 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 							<li>Огляд жестів</li>
 							<li>Оглядач файлів</li>
 							<li>Відкрити попередній документ</li>
-							<li>Сон</li>
+							<li>Історія</li>
 							<li>Пошук в історії</li>
 							<li>Обране</li>
 							<li>Добірки</li>
 							<li>Пошук добірок</li>
 							<li>Оглядач закладок</li>
 							<li>Пошук у словнику</li>
-							<li>Load dictionary preset <span style="font-family: microns;"></span></li>
+							<li>Завантажити набір словників <span style="font-family: microns;"></span></li>
 							<li>Перемикати набори словників по черзі</li>
 							<li>Пошук у Вікіпедії</li>
 							<li>Показати меню</li>
@@ -4517,21 +4518,21 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 							<li>Знімок екрану</li>
 							<li>Перемкнути сервер SSH</li>
 							<li>Показувати ефемериди</li>
-							<li>Reading statistics <span style="font-family: microns;"></span></li>
+							<li>Статистика читання <span style="font-family: microns;"></span></li>
 							<li>Статистика читання: перемкнути</li>
 							<li>Статистика читання: показати поступ</li>
 							<li>Статистика читання: показати проміжок часу</li>
 							<li>Статистика читання: показати календар</li>
 							<li>Статистика читання: показати хронологію за сьогодні</li>
 							<li>Статистика читання: синхронізувати</li>
-							<li>Fast Reader</li>
-							<li>RSVP Reading</li>
+							<li>Швидка читалка</li>
+							<li>Читання RSVP</li>
 						</ol>
 
 						<div class="L3-Smaller-heading">Пристрій</div>
 						<ol>
 							<li>Вийти з заставки сну</li>
-							<li>Статистика використання акумулятора</li>
+							<li>Запустити USB-сховище</li>
 							<li>Сон</li>
 							<li>Перезапустити KOReader</li>
 							<li>Перезавантажити пристрій</li>
@@ -4544,21 +4545,21 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 							<li>Вимкнути сенсорний ввід</li>
 							<li>Перемкнути сенсорний ввід</li>
 							<li>Інвертувати кнопки гортання сторінок</li>
-							<li>Set page-turn button inversion <span style="font-family: microns;"></span></li>
+							<li>Встановити інверсію кнопок гортання сторінок <span style="font-family: microns;"></span></li>
 							<li>Перемкнути повтор натиснення кнопок</li>
 							<li>Перемкнути акселерометр</li>
 							<li>Увімкнути акселерометр на 5 секунд</li>
 							<li>Перемкнути блокування автообертання згідно з поточною орієнтацією</li>
-							<li>Set lock auto rotation to current orientation <span style="font-family: microns;"></span></li>
-							<li>Rotation <span style="font-family: microns;"></span></li>
+							<li>Встановити блокування автообертання на поточній орієнтації <span style="font-family: microns;"></span></li>
+							<li>Обертання <span style="font-family: microns;"></span></li>
 
 							<li>Перемкнути орієнтацію</li>
 							<li>Зворотне обертання</li>
 							<li>Обернути на 90° за годинниковою стрілкою</li>
 							<li>Обернути на 90° проти годинникової стрілки</li>
-							<li>Повне оновлення екрана</li>
+							<li>Увімкнути Wi-Fi</li>
 							<li>Вимкнути Wi-Fi</li>
-							<li>Частота повного оновлення (не в нічному режимі)</li>
+							<li>Перемкнути Wi-Fi</li>
 							<li>Показати відомості про мережу</li>
 							<li>Статистика акумулятора</li>
 							<li>Статистика системи</li>
@@ -4573,24 +4574,24 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 							<li>Зменшити яскравість підсвічування</li>
 							<li>Вказати температуру підсвічування</li>
 							<li>Збільшити температуру підсвічування</li>
-							<li>Вказати шрифт</li>
+							<li>Зменшити температуру підсвічування</li>
 							<li>Перемкнути нічний режим</li>
-							<li>Set night mode <span style="font-family: microns;"></span></li>
+							<li>Встановити нічний режим <span style="font-family: microns;"></span></li>
 
-							<li>Вказати розмір шрифту</li>
+							<li>Повне оновлення екрану</li>
 							<li>Частота повного оновлення (завжди)</li>
 							<li>Частота повного оновлення (не нічний режим)</li>
 							<li>Частота повного оновлення (нічний режим)</li>
-							<li>Always flash on chapter boundaries <span style="font-family: microns;"></span></li>
+							<li>Завжди оновлювати на межі розділів <span style="font-family: microns;"></span></li>
 							<li>Перемкнути оновлення на межі розділів</li>
-							<li>Never flash on chapter's 2nd page <span style="font-family: microns;"></span></li>
+							<li>Ніколи не оновлювати на 2-й стор. розділу <span style="font-family: microns;"></span></li>
 							<li>Перемкнути оновлення на 2-й сторінці розділу</li>
-							<li>Always flash on pages with images <span style="font-family: microns;"></span></li>
+							<li>Завжди оновлювати на сторінках з зображеннями <span style="font-family: microns;"></span></li>
 							<li>Перемкнути оновлення на сторінках з зображеннями</li>
 
 							<li>Автотеплоту підсвічування вимкнено</li>
 							<li>Автозміна теплоти за положенням сонця</li>
-							<li>Автозміна теплоти барв за розкладом</li>
+							<li>Автотеплота за розкладом</li>
 							<li>Автозміна теплоти ближче до півночі</li>
 							<li>Автозміна теплоти ближче до полудня</li>
 							<li>Циклічна зміна автотеплоти у різних режимах</li>
@@ -4598,10 +4599,10 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 
 						<div class="L3-Smaller-heading">Оглядач файлів</div>
 						<ol>
-							<li>Set display mode <span style="font-family: microns;"></span></li>
-							<li>Sort by <span style="font-family: microns;"></span></li>
-							<li>Reverse sorting <span style="font-family: microns;"></span></li>
-							<li>Folders and files mixed <span style="font-family: microns;"></span></li>
+							<li>Вказати режим перегляду <span style="font-family: microns;"></span></li>
+							<li>Сортувати за <span style="font-family: microns;"></span></li>
+							<li>Зворотне сортування <span style="font-family: microns;"></span></li>
+							<li>Теки й файли перемішані <span style="font-family: microns;"></span></li>
 							<li>Показати меню плюс</li>
 							<li>Перемкнути режим вибору</li>
 							<li>Оновити вміст</li>
@@ -4633,20 +4634,20 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 							<li>Проглянути документ</li>
 							<li>Закріпити поточну сторінку</li>
 							<li>Перейти до закріпленої сторінки</li>
-							<li>Опис книги</li>
+							<li>Попередня закладка</li>
 							<li>Наступна закладка</li>
-							<li>Перекласти поточну сторінку</li>
+							<li>Перша закладка</li>
 							<li>Остання закладка</li>
 							<li>Найпізніша закладка</li>
 							<li>Назад</li>
 
-							<li>Назад до попереднього місця</li>
-							<li>Циклічна дія виділення</li>
+							<li>Повернутись до попереднього місця</li>
+							<li>Перейти до наступного місця</li>
 							<li>Перейти за найближчим посиланням</li>
 							<li>Перейти за найближчим внутрішнім посиланням</li>
 							<li>Перемкнути відкриття посилання дотиком</li>
 							<li>Додати поточне місце до історії</li>
-							<li>Статистика книги</li>
+							<li>Очистити історію розташувань</li>
 							<li>Пошук по всьому тексту</li>
 							<li>Результати останнього пошуку по всьому тексту</li>
 							<li>Повнотекстовий пошук: назад до початкової сторінки</li>
@@ -4660,10 +4661,10 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 							<li>Додати/зняти закладку</li>
 							<li>Стан книги</li>
 							<li>Відомості про книгу</li>
-							<li>Режим масштабування</li>
+							<li>Опис книги</li>
 
 							<li>Обкладинка книги</li>
-							<li>Змінити масштаб панелі</li>
+							<li>Перекласти поточну сторінку</li>
 							<li>Інвертувати гортання сторінок дотиком і протягуванням</li>
 							<li>Змінити напрямок гортання сторінок</li>
 							<li>Перемкнути власний зміст</li>
@@ -4686,34 +4687,34 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 
 						<div class="L3-Smaller-heading">Перекомпоновувані документи</div>
 						<ol>
-							<li>Set typography language <span style="font-family: microns;"></span></li>
+							<li>Встановити мову типографіки <span style="font-family: microns;"></span></li>
 							<li>Перемкнути висячу пунктуацію</li>
-							<li>Font <span style="font-family: microns;"></span></li>
+							<li>Шрифт <span style="font-family: microns;"></span></li>
 							<li>Збільшити розмір шрифту</li>
 							<li>Зменшити розмір шрифту</li>
 							<li>Розмір шрифту</li>
-							<li>Word spacing <span style="font-family: microns;"></span></li>
-							<li>Word expansion <span style="font-family: microns;"></span></li>
-							<li>Contrast <span style="font-family: microns;"></span></li>
-							<li>Font weight <span style="font-family: microns;"></span></li>
-							<li>Font hinting <span style="font-family: microns;"></span></li>
+							<li>Проміжки між словами <span style="font-family: microns;"></span></li>
+							<li>Розтягування слів <span style="font-family: microns;"></span></li>
+							<li>Контраст <span style="font-family: microns;"></span></li>
+							<li>Насиченість шрифту <span style="font-family: microns;"></span></li>
+							<li>Хінтинг шрифту <span style="font-family: microns;"></span></li>
 
-							<li>Font kerning <span style="font-family: microns;"></span></li>
-							<li>Two columns <span style="font-family: microns;"></span></li>
-							<li>L/R margins <span style="font-family: microns;"></span></li>
-							<li>Sync T/B margins <span style="font-family: microns;"></span></li>
+							<li>Кернінг шрифту <span style="font-family: microns;"></span></li>
+							<li>Два стовпці <span style="font-family: microns;"></span></li>
+							<li>Ліве/праве поля <span style="font-family: microns;"></span></li>
+							<li>Однакові В/Н поля <span style="font-family: microns;"></span></li>
 							<li>Верхнє поле</li>
 							<li>Нижнє поле</li>
-							<li>View mode <span style="font-family: microns;"></span></li>
-							<li>Render mode <span style="font-family: microns;"></span></li>
-							<li>Zoom <span style="font-family: microns;"></span></li>
+							<li>Режим перегляду <span style="font-family: microns;"></span></li>
+							<li>Режим візуалізації <span style="font-family: microns;"></span></li>
+							<li>Масштаб <span style="font-family: microns;"></span></li>
 							<li>Міжрядкові проміжки</li>
 
-							<li>Alt status bar <span style="font-family: microns;"></span></li>
-							<li>Embedded style <span style="font-family: microns;"></span></li>
-							<li>Embedded fonts <span style="font-family: microns;"></span></li>
-							<li>Image scaling <span style="font-family: microns;"></span></li>
-							<li>Invert images <span style="font-family: microns;"></span></li>
+							<li>Альтернативна панель стану <span style="font-family: microns;"></span></li>
+							<li>Вбудований стиль <span style="font-family: microns;"></span></li>
+							<li>Вбудовані шрифти <span style="font-family: microns;"></span></li>
+							<li>Масштабування зображень <span style="font-family: microns;"></span></li>
+							<li>Інвертувати зображення <span style="font-family: microns;"></span></li>
 							<li>Перемкнути підлаштування стилю</li>
 							<li>Підлаштувати стиль окремої книги</li>
 							<li>Перемкнути підлаштування стилю окремої книги</li>
@@ -4721,40 +4722,40 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 
 						<div class="L3-Smaller-heading" style="text-align: left;">Документи з фіксованим макетом</div>
 						<ol>
-							<li>Перекомпонувати</li>
+							<li>Перемкнути гортання сторінок</li>
 							<li>Перемкнути гортання закладок</li>
 							<li>Перемкнути перекомпонування</li>
-							<li>Zoom mode <span style="font-family: microns;"></span></li>
+							<li>Режим масштабування <span style="font-family: microns;"></span></li>
 							<li>Змінити коефіцієнт масштабування</li>
 							<li>Перемкнути масштаб панелі</li>
-							<li>Page crop <span style="font-family: microns;"></span></li>
-							<li>Margin <span style="font-family: microns;"></span></li>
+							<li>Обтинання сторінки <span style="font-family: microns;"></span></li>
+							<li>Поле <span style="font-family: microns;"></span></li>
 							<li>Горизонтальне перекриття</li>
 							<li>Вертикальне перекриття</li>
 
-							<li>Fit <span style="font-family: microns;"></span></li>
-							<li>Zoom to <span style="font-family: microns;"></span></li>
-							<li>Number of columns/rows to split page <span style="font-family: microns;"></span></li>
-							<li>Zoom factor <span style="font-family: microns;"></span></li>
-							<li>Direction <span style="font-family: microns;"></span></li>
-							<li>View mode <span style="font-family: microns;"></span></li>
-							<li>Page gap <span style="font-family: microns;"></span></li>
-							<li>Line spacing <span style="font-family: microns;"></span></li>
-							<li>Alignment <span style="font-family: microns;"></span></li>
-							<li>Font size <span style="font-family: microns;"></span></li>
+							<li>Допасування <span style="font-family: microns;"></span></li>
+							<li>Масштабувати до <span style="font-family: microns;"></span></li>
+							<li>К-сть стовпців/рядків, на яку поділити сторінку <span style="font-family: microns;"></span></li>
+							<li>Коефіцієнт масштабування <span style="font-family: microns;"></span></li>
+							<li>Напрямок <span style="font-family: microns;"></span></li>
+							<li>Режим перегляду <span style="font-family: microns;"></span></li>
+							<li>Розрив сторінки <span style="font-family: microns;"></span></li>
+							<li>Міжрядкові проміжки <span style="font-family: microns;"></span></li>
+							<li>Вирівнювання <span style="font-family: microns;"></span></li>
+							<li>Розмір шрифту <span style="font-family: microns;"></span></li>
 
-							<li>Change font size <span style="font-family: microns;"></span></li>
-							<li>Word gap <span style="font-family: microns;"></span></li>
-							<li>Reflow <span style="font-family: microns;"></span></li>
-							<li>Contrast <span style="font-family: microns;"></span></li>
-							<li>Dewatermark <span style="font-family: microns;"></span></li>
-							<li>Render quality <span style="font-family: microns;"></span></li>
-							<li>Document language <span style="font-family: microns;"></span></li>
-							<li>Forced OCR <span style="font-family: microns;"></span></li>
-							<li>Writing direction <span style="font-family: microns;"></span></li>
+							<li>Змінити розмір шрифту <span style="font-family: microns;"></span></li>
+							<li>Проміжки між словами <span style="font-family: microns;"></span></li>
+							<li>Перекомпонування <span style="font-family: microns;"></span></li>
+							<li>Контраст <span style="font-family: microns;"></span></li>
+							<li>Вилучити водяні знаки <span style="font-family: microns;"></span></li>
+							<li>Якість візуалізації <span style="font-family: microns;"></span></li>
+							<li>Мова документу <span style="font-family: microns;"></span></li>
+							<li>Примусове OCR <span style="font-family: microns;"></span></li>
+							<li>Напрямок письма <span style="font-family: microns;"></span></li>
 
-							<li>Invert document <span style="font-family: microns;"></span></li>
-							<li>Document columns <span style="font-family: microns;"></span></li>
+							<li>Інвертувати документ <span style="font-family: microns;"></span></li>
+							<li>Стовпці документа <span style="font-family: microns;"></span></li>
 							<li>Корекція нахилу</li>
 						</ol>
 					</div>
@@ -4776,9 +4777,9 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 
 					<p>У нижченаведеній таблиці можна побачити призначення клавіш та типові комбінацій клавіш:</p>
 
-					<div class="info"><span class="microns_info" title="Contextual information"></span> Universal <span class="ui">screenshot</span> key is <b>Alt + Shift + G</b>. It is available on all screens, modes and platforms. On Kindle 4, it is <b>Keyboard + Menu</b>.</div>
+					<div class="info"><span class="microns_info" title="Контекстна інформація"></span> Універсальна комбінація клавіш, щоб зробити <span class="ui">знімок екрану</span> – це <b>Alt + Shift + G</b>. Вона доступна на усіх екранах, у всіх режимах та на всіх платформах. На Kindle 4 – це кнопки <b>Клавіатура + Меню</b>.</div>
 
-					<div class="info"><span class="microns_info" title="Contextual information"></span> If you have a Kindle 4, <b>SHIFT</b> key in the table below is mapped to your <b>KEYBOARD</b> button. So <b>Shift + (UP/DOWN/LEFT/RIGHT)</b> shortcuts are mapped to <b>Keyboard button + (UP/DOWN/LEFT/RIGHT)</b> on your Kindle 4.</div>
+					<div class="info"><span class="microns_info" title="Контекстна інформація"></span> На Kindle 4 клавіша <b>Shift</b> у нижченаведеній таблиці відповідає кнопці <b>Клавіатура (Keyboard)</b>. Отже, комбінації клавіш <b>Shift + Вгору/Вниз/Вліво/Вправо</b> відповідають комбінаціям клавіш <b>кнопка Клавіатура + Вгору/Вниз/Вліво/Вправо</b> на Kindle 4.</div>
 
 					<div class="centering-div">
 
@@ -5065,7 +5066,7 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 						<li>Визначтесь який жест повинен відкривати швидке меню і натисніть на нього.</li>
 						<li>Оберіть дії (пункти меню), які повинні бути присутніми у швидкому меню з меню налаштування жестів. Звичайно, можна одразу вибрати декілька дій.</li>
 						<li>Після того, як оберете усі дії для відображення у швидкому меню, позначте пункт <span class="ui">Показувати як швидке меню</span>, який знаходиться на другій сторінці меню, <b>як це показано на картинці нижче</b>.</li>
-						<li>You can sort your menu items with the <span class="ui">Arrange actions and QuickMenu separators</span> option from the same menu.</li>
+						<li>Пункти швидкого меню можна впорядкувати за допомогою функції <span class="ui">Впорядкувати дії й розділювачі швидкого меню</span>, яка розміщена у тому ж меню.</li>
 					</ol>
 					<p>Тепер можна відкрити швидке меню раніше вибраним жестом. Якщо бажаєте змінити пункти цього меню, відкрийте сторінку жестів і додайте/вилучіть пункти.</p>
 
@@ -5073,7 +5074,7 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 
 					<div class="L3-Smaller-heading">Розширений спосіб</div>
 
-					<div class="info"><span class="microns_info" title="Contextual information"></span> As we said above, if you are not planning to add more than one <span class="ui">Quick Menu</span> you don’t need this section.</div>
+					<div class="info"><span class="microns_info" title="Контекстна інформація"></span> Як було сказано вище, якщо ви не плануєте створювати більше одного <span class="ui">Швидкого меню</span>, цей розділ вас не стосується.</div>
 
 					<p><span class="ui">Швидке меню</span> по своїй суті є <span class="ui">профілем</span>, який відображається як меню. Тож спершу варто прочитати про <span class="ui">профілі</span>. Якщо вам вже відомо як використовувати <span class="ui">профілі</span>, можете продовжувати читання цього розділу, інакше перейдіть до розділу <span class="ui">Профілі</span> (наступний після цього), створіть <span class="ui">профіль</span> з якимись елементами і поверніться суди.</p>
 
@@ -5123,7 +5124,7 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 
 					<div class="menu-breadcrumbs">ВЕРХНЄ МЕНЮ / <img class="img_inline" src="pictures/gear.svg" style="width:22px;">/ Дотики та жести / Менеджер жестів / «ваш жест швидкого меню» / Прив'язати швидке меню до позиції жесту</div>
 
-					<div class="info"><span class="microns_info" title="Contextual information"></span> This is available only in a Quick Menu which is created via Gesture Manager (Easy method above).</div>
+					<div class="info"><span class="microns_info" title="Контекстна інформація"></span> Ця функція доступна лише для швидкого меню, створеного за допомогою Менеджера жестів (простий спосіб, який описаний вище).</div>
 
 					<div class="L3-Smaller-heading" data-jump>Adding profiles as menu items to a Quick Menu</div>
 
