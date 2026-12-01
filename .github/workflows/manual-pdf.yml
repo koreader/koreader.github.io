@@ -35,7 +35,7 @@ jobs:
         uses: actions/checkout@v7
 
       - name: Install WeasyPrint (cached)
-        uses: awalsh128/cache-apt-pkgs-action@v1
+        uses: awalsh128/cache-apt-pkgs-action@v2
         with:
           packages: weasyprint
           version: 1.0
