@@ -6,30 +6,13 @@ jobs:
     permissions:
       pull-requests: write
     steps:
-      - name: Manual HTML Preview English
-        id: html_preview_en
-        uses: pavi2410/html-preview-action@v5
-        with:
-          html_file: en.html
-          site_root: user_guide
-          upload: auto
-          job_summary: true
-      - name: Manual HTML Preview Persian (RTL)
-        id: html_preview_fa
-        uses: pavi2410/html-preview-action@v5
-        with:
-          html_file: user_guide/fa.html
-          site_root: dist
-          upload: auto
-          job_summary: true
-      - name: Create comment
+      - name: Link to the English and Persian previews
         uses: actions/github-script@v9
         with:
-          github-token: ${{secrets.GITHUB_TOKEN}}
           script: |
-            github.rest.issues.createComment({
-              issue_number: context.issue.number,
-              owner: context.repo.owner,
-              repo: context.repo.repo,
-              body: '${{ format('[Click here to preview HTML page in browser]({0})', steps.html_preview_en.outputs.url) }}, ${{ format('[RTL]({0})', steps.html_preview_fa.outputs.url) }}'
-            })
+            const { number, head } = context.payload.pull_request;
+            const guide = `https://htmlpreview.github.io/?${head.repo.html_url}/blob/${head.sha}/user_guide`;
+            const body = `Preview the user guide: [English](${guide}/en.html) · [Persian (RTL)](${guide}/fa.html)`;
+
+            await github.rest.issues.createComment({ ...context.repo, issue_number: number, body });
+            await core.summary.addRaw(body).write();
