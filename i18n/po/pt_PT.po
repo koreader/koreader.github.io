@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-02 12:52+0000\n"
-"PO-Revision-Date: 2026-12-01 11:53+0000\n"
+"PO-Revision-Date: 2026-12-02 17:48+0000\n"
 "Last-Translator: António Oliveira <antonio.oliveira5487@gmail.com>\n"
 "Language-Team: Portuguese (Portugal) <https://hosted.weblate.org/projects/"
 "koreader/user-guide/pt_PT/>\n"
@@ -12,7 +12,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 2026.12.dev0\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
 
 #: user_guide/en.html%2Bhtml[lang]:2-1
 msgid "en"
@@ -5918,12 +5918,16 @@ msgid ""
 "KOReader settings like font size, line spacing etc. have <b>default values</"
 "b>."
 msgstr ""
+"Definições do KOReader como tamanho de fonte, espaçamento de linha etc. têm "
+"<b>valores predefinidos</b>."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ol.li:3208-7
 msgid ""
 "If you open a new book, KOReader refers to these <b>default values</b> to "
 "set the appearance of your book."
 msgstr ""
+"Se abrir um novo livro, o KOReader refere-se a estes <b>valores "
+"predefinidos</b> para definir a aparência do seu livro."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ol.li:3210-7
 msgid ""
@@ -5931,16 +5935,23 @@ msgid ""
 "affect only this specific book. Because your changes won't modify the "
 "<b>default values</b>, so newly opened books won't be affected."
 msgstr ""
+"Quando faz alterações em um livro, tal como ajustar o <b>tamanho do texto</b>"
+", elas afetam apenas este livro em específico. Isto porque as suas "
+"alterações não modificarão os <b>valores predefinidos</b>, e por isso novos "
+"livros abertos não serão afetados."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ol.li:3211-7
 msgid ""
 "But you have the ability to save your changes as <b>defaults</b> and when "
 "you do this, they will be used for the newly opened books too."
 msgstr ""
+"Mas tem a possibilidade de guardar as suas alterações enquanto <b>"
+"predefinições</b> e quando faz isto, serão usadas para os novos livros "
+"abertos também."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:3217-6
 msgid "Let's see on an example:"
-msgstr ""
+msgstr "Vejamos um exemplo:"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:3219-6
 msgid ""
@@ -5953,36 +5964,43 @@ msgid ""
 "another book, its font weight will still be <b>0 (Default value)</b>, "
 "instead of <b>+1</b> as we have set before."
 msgstr ""
+"Durante este exercício, aumentámos o <span class=\"ui\">Peso da fonte</span> "
+"do nosso livro para <span class=\"ui\">+1.00</span>. Agora abra o menu do "
+"<span class=\"ui\">Peso da fonte</span> e pressione os <span class=\"ui\">"
+"três pontos</span> no fim da linha de definição do <span class=\"ui\">Peso "
+"da fonte</span>. Uma janela de diálogo abrirá e verá isto: <span "
+"class=\"ui\">Valor predefinido: +0.00</span>. Isto significa que quando "
+"abrir outro livro, o seu peso da fonte ainda será <b>0 (Valor predefinido</b>"
+", em vez de <b>+1</b> conforme definimos anteriormente."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:3226-6
 msgid ""
 "So to make a setting permanent, you have to set it as <b>default</b>. There "
 "are two methods in KOReader for setting these <b>default</b> values:"
 msgstr ""
+"Para tornar uma definição permanente, tem que defini-la enquanto <b>"
+"predefinida</b>. Existem dois métodos no KOReader para definir valores <b>"
+"predefinidos</b>:"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ol.li:3230-7
-#, fuzzy
-#| msgid "Saving current book settings as defaults"
 msgid "Setting individual settings as defaults"
-msgstr "A gravar as definições atuais do livro como padrão"
+msgstr "Definir definições individuais enquanto predefinições"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ol.li:3231-7
-#, fuzzy
-#| msgid "Saving current book settings as defaults"
 msgid "Setting \"all of the settings\" as defaults at once"
-msgstr "A gravar as definições atuais do livro como padrão"
+msgstr "Definir \"todas as definições\" enquanto predefinidas de uma só vez"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:3234-6
-#, fuzzy
-#| msgid "Saving current book settings as defaults"
 msgid "1. Setting individual settings as defaults"
-msgstr "A gravar as definições atuais do livro como padrão"
+msgstr "1. Configurar definições individuais enquanto predefinições"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:3236-6
 msgid ""
 "Settings in KOReader generally can be set as default with a long-press. Have "
 "a look at the screenshot below:"
 msgstr ""
+"Definições no KOReader geralmente podem ser definidas enquanto predefinições "
+"com um toque longo. Veja a captura de ecrã abaixo:"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:3240-6
 msgid ""
@@ -5991,44 +6009,44 @@ msgid ""
 "<span class=\"ui\">+1</span> normally, it will change only for this book. "
 "But if you long-press on it, you will see this dialog:"
 msgstr ""
+"Valores no lado direito marcados a azul podem ser definidos enquanto <b>"
+"predefinidos</b> com um toque longo. Digamos que quer tornar o texto "
+"negrito. Se pressionar em <span class=\"ui\">+1</span> normalmente, alterará "
+"apenas para este livro. Mas se fizer um toque longo no mesmo, verá este "
+"diálogo:"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:3245-6
-#, fuzzy
-#| msgid ""
-#| "Add a folder by pressing the <span class=\"ui\">PLUS icon</span> at the "
-#| "top left corner of that screen, which will open the <span "
-#| "class=\"ui\">Folder chooser screen</span>."
 msgid ""
 "If you press the <span class=\"ui\">Set as default</span> button, this book "
 "and the books that you will open in the future will have <span "
 "class=\"ui\">+1 font weight</span>."
 msgstr ""
-"Adicione uma pasta ao pressionar o <span class=\"ui\">ícone MAIS</span> no "
-"canto superior esquerdo desse ecrã, que irá abrir o <span class=\"ui\">Ecrã "
-"de escolher pasta</span>."
+"Se pressionar o botão <span class=\"ui\">Definir como predefinido</span>, "
+"este livro e os livros que abrirá no futuro terão o <span class=\"ui\">peso "
+"da fonte +1</span>."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:3248-6
 msgid ""
 "This \"long-press to set as default\" rule works in menus too. For example "
 "when changing the font from the top menu:"
 msgstr ""
+"A regra de \"toque longo para definir como predefinição\" também funciona em "
+"menus. Por exemplo ao alterar a fonte a partir do menu de topo:"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ul.li:3251-7
-#, fuzzy
-#| msgid ""
-#| "<span class=\"ui\">Chapter levels:</span> Change the depth of chapter/sub "
-#| "chapter levels."
 msgid ""
 "<span class=\"ui\">short press</span> = change the font only for this book"
 msgstr ""
-"<span class=\"ui\">Níveis de capítulo:</span> Altere a profundidade dos "
-"níveis de capítulo/subcapítulo."
+"<span class=\"ui\">toque curto</span> = alterar a fonte apenas para este "
+"livro"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ul.li:3253-7
 msgid ""
 "<span class=\"ui\">long-press</span> = change the font for this book and all "
 "the future books"
 msgstr ""
+"<span class=\"ui\">toque longo</span> = alterar a fonte para este livro e "
+"para todos os futuros livros"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:3257-6
 msgid ""
