@@ -3,8 +3,8 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-02 12:52+0000\n"
-"PO-Revision-Date: 2026-11-30 10:20+0000\n"
-"Last-Translator: PPV <ppv@users.noreply.hosted.weblate.org>\n"
+"PO-Revision-Date: 2026-12-02 17:48+0000\n"
+"Last-Translator: Сергей <ser82@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Russian <https://hosted.weblate.org/projects/koreader/user-"
 "guide/ru/>\n"
 "Language: ru\n"
@@ -13,7 +13,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.12.dev0\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
 
 #: user_guide/en.html%2Bhtml[lang]:2-1
 msgid "en"
@@ -108,10 +108,8 @@ msgid "4.4 Page Browser"
 msgstr "4.4 Обозреватель страниц"
 
 #: user_guide/en.html%2Bhtml.body.div.nav.ul.li.ul.li:1031-7
-#, fuzzy
-#| msgid "Skim Widget <span class=\"microns\"></span>"
 msgid "4.5 Page Numbering<span class=\"microns_highlight\"></span>"
-msgstr "4.5 Виджет Skim <span class=\"microns\"></span>"
+msgstr "4.5 Нумерация страниц<span class=\"microns_highlight\"></span>"
 
 #: user_guide/en.html%2Bhtml.body.div.nav.ul.li.ul.li:1032-7
 msgid "4.6 Table of Contents Tools"
@@ -175,16 +173,14 @@ msgid "7.3 Saving PDF Highlights"
 msgstr "2. Использование KoHighlights"
 
 #: user_guide/en.html%2Bhtml.body.div.nav.ul.li.ul.li:1058-7
-#, fuzzy
-#| msgid "Editing highlights <span class=\"microns\"></span>"
 msgid "7.4 Importing PDF Highlights<span class=\"microns_highlight\"></span>"
-msgstr "7.4 Редактирование выделений <span class=\"microns\"></span>"
+msgstr ""
+"7.4 Импорт выделенных фрагментов в PDF<span class=\"microns_highlight\"></"
+"span>"
 
 #: user_guide/en.html%2Bhtml.body.div.nav.ul.li.ul.li:1059-7
-#, fuzzy
-#| msgid "3. Using Calibre"
 msgid "7.5 Using OCR"
-msgstr "3. Использование Calibre"
+msgstr "7.5 Использование OCR"
 
 #: user_guide/en.html%2Bhtml.body.div.nav.ul.li:1063-6
 msgid "8 READING COMICS AND MANGA"
@@ -341,10 +337,8 @@ msgid "REACH US"
 msgstr "НАШИ КОНТАКТЫ"
 
 #: user_guide/en.html%2Bhtml.body.div.main.button:1153-5
-#, fuzzy
-#| msgid ""
 msgid ""
-msgstr ""
+msgstr ""
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.div.button[title]:1165-7
 msgctxt "user_guide/en.html:prev-btn[title]"
@@ -621,24 +615,27 @@ msgid ""
 "<span class=\"microns_warning\" title=\"Warning\"></span> I am a warning "
 "box. I explain things when you need to be extra careful."
 msgstr ""
-"<span class=\"label_red\">ПРЕДУПРЕЖДЕНИЕ</span> Я блок с предупреждениями. Я "
-"объясняю детали, когда вам необходимо быть особенно осторожными."
+"<span class=\"microns_warning\" title=\"Предупреждение\"></span> Я – блок с "
+"предупреждениями. Я объясняю детали, когда вам необходимо быть особенно "
+"осторожными."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.div:1296-6
 msgid ""
 "<span class=\"microns_info\" title=\"Contextual information\"></span> I am "
 "an info box. I give contextual information or extra explanations."
 msgstr ""
-"<span class=\"label_blue\">ИНФО</span> Я информационный блок. Я предоставляю "
-"контекстную информацию или дополнительные объяснения."
+"<span class=\"microns_info\" title=\"Контекстная информация\"></span> Я – "
+"информационный блок. Я предоставляю контекстную информацию или "
+"дополнительные объяснения."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.div:1299-6
 msgid ""
 "<span class=\"microns_tip\" title=\"Useful tip\"></span> I am a tip box. I "
 "contain tips that makes your life easier when using KOReader."
 msgstr ""
-"<span class=\"label_green\">СОВЕТ</span> Я блок с советами. Я содержу "
-"советы, которые облегчают вашу жизнь при использовании KOReader."
+"<span class=\"microns_tip\" title=\"Полезный совет\"></span> Я – блок с "
+"советами. Я содержу советы, которые облегчают вашу жизнь при использовании "
+"KOReader."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.p:1302-6
 #, fuzzy
@@ -1884,7 +1881,7 @@ msgstr ""
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.table.tr.td:1673-9
 msgid "Change the font*"
-msgstr "<b>Изменение шрифта*</b>:"
+msgstr "Изменение шрифта*"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.table.tr.td.div:1674-13
 msgctxt "user_guide/en.html+basicusage.div.table.tr.td.div:139-12"
@@ -6200,6 +6197,8 @@ msgstr ""
 msgid ""
 "These fonts look good on an e-ink screen due to their increased contrast:"
 msgstr ""
+"Благодаря повышенной контрастности эти шрифты хорошо смотрятся на экране с "
+"электронными чернилами:"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.table.tr.td.p:3416-41
 msgid "Serif suggestions"
@@ -6225,7 +6224,7 @@ msgstr "Без засечек (Sans Serif):"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.table.tr.td.ul.li:3425-9
 msgid "Geologica (Current user guide font)"
-msgstr ""
+msgstr "Geologica (шрифт текущего руководства пользователя)"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.table.tr.td.ul.li:3426-9
 msgid "Varela Round"
@@ -6237,7 +6236,7 @@ msgstr "Wix Madefor Text"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.table.tr.td.ul.li:3428-9
 msgid "Google Sans Flex"
-msgstr ""
+msgstr "Google Sans Flex"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:3433-6
 msgid ""
@@ -7187,10 +7186,8 @@ msgstr ""
 "style=\"width:22px;\"> / Стиль выделения / Метка примечания"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:3861-6
-#, fuzzy
-#| msgid "Tap on the highlight"
 msgid "What you can do with your highlight?"
-msgstr "Нажмите на выделенный фрагмент"
+msgstr "Что можно сделать с выделенным фрагментом?"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:3863-6
 msgid ""
@@ -12300,19 +12297,19 @@ msgstr "Переключить стилевую подстройку для ко
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.div:6017-7
 msgid "Fixed layout documents"
-msgstr ""
+msgstr "Документы с фиксированной компоновкой"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:6019-8
 msgid "Toggle page flipping"
-msgstr "Reflow"
+msgstr "Переключить перелистывание страниц"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:6020-8
 msgid "Toggle bookmark flipping"
-msgstr "Contrast"
+msgstr "Переключить отображение закладок"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:6021-8
 msgid "Toggle reflow"
-msgstr "Dewatermark"
+msgstr "Переключить преобразование"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:6022-8
 #, fuzzy
@@ -12322,11 +12319,11 @@ msgstr "Виджет Skim <span class=\"microns\"></span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:6023-8
 msgid "Change zoom factor"
-msgstr "Render quality"
+msgstr "Изменить коэффициент масштабирования"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:6024-8
 msgid "Toggle panel zoom"
-msgstr "Document language"
+msgstr "Переключить масштаб панели"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:6025-8
 #, fuzzy
@@ -12342,11 +12339,11 @@ msgstr "Индикаторные значки <span class=\"microns\"></span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:6027-8
 msgid "Horizontal overlap"
-msgstr "Auto straighten"
+msgstr "Горизонтальное перекрытие"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:6028-8
 msgid "Vertical overlap"
-msgstr "Document columns"
+msgstr "Вертикальное перекрытие"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:6030-8
 #, fuzzy
@@ -12404,10 +12401,8 @@ msgid "Alignment <span style=\"font-family: microns;\"></span>"
 msgstr "Виджет Skim <span class=\"microns\"></span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:6039-8
-#, fuzzy
-#| msgid "Skim Widget <span class=\"microns\"></span>"
 msgid "Font size <span style=\"font-family: microns;\"></span>"
-msgstr "Виджет Skim <span class=\"microns\"></span>"
+msgstr "Размер шрифта <span style=\"font-family: microns;\"></span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.ol.li:6041-8
 #, fuzzy
@@ -13564,10 +13559,8 @@ msgstr ""
 "Общее / Профиль «Название вашего профиля»"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ol.li:6577-7
-#, fuzzy
-#| msgid "You can add it to your <span class=\"ui\">Quick Menu</span>"
 msgid "From your <span class=\"ui\">Quick Menu</span>."
-msgstr "Его можно добавить в <span class=\"ui\">Быстрое меню</span>"
+msgstr "Из вашего <span class=\"ui\">Быстрое меню</span>."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ol.li:6578-7
 msgid ""
@@ -13833,10 +13826,8 @@ msgid ""
 msgstr ""
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.table.tr.td:6687-80
-#, fuzzy
-#| msgid ""
 msgid ""
-msgstr ""
+msgstr ""
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.table.tr.td.p:6688-8
 msgid ""
