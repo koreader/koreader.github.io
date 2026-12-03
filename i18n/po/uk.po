@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-02 17:56+0000\n"
-"PO-Revision-Date: 2026-12-01 11:52+0000\n"
+"PO-Revision-Date: 2026-12-03 18:51+0000\n"
 "Last-Translator: Vitalii <stopchan@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Ukrainian <https://hosted.weblate.org/projects/koreader/user-"
 "guide/uk/>\n"
@@ -13,7 +13,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.12.dev0\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
 
 #: user_guide/en.html%2Bhtml[lang]:2-1
 msgid "en"
@@ -427,7 +427,7 @@ msgstr "Српски (сербська)"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.ul.li:1214-7
 msgid "Українська (Ukrainian)"
-msgstr "Українська (Ukrainian)"
+msgstr "Українська (ця сторінка)"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.ul.li:1215-7
 msgid "العربية (Arabic)"
@@ -629,7 +629,7 @@ msgid ""
 "the procedure."
 msgstr ""
 "<span class=\"microns_warning\" title=\"Тема поглибленого рівня\"></span> Я "
-"позначений як <b>ДЛЯ ДОСВІДЧЕНИХ</b> користувачів. Якщо ви бачите мене – це "
+"позначений як <b>ТЕМА ПОГЛИБЛЕНОГО РІВНЯ</b>. Якщо ви бачите мене – це "
 "означає, що для виконання описаних у цьому блоці дій потрібно мати певний "
 "рівень технічних знань, як от робота з файловою системою, знання CSS, "
 "встановлення зовнішніх файлів тощо, залежно від дії."
@@ -680,8 +680,8 @@ msgid ""
 "Check <a href=\"#L1-reachus\" class=\"internalink\">REACH US</a> section for "
 "the links."
 msgstr ""
-"Відповідні посилання є у розділі «<a href=\"#L1-reachus\">Зв'язок з нами</"
-"a>»."
+"Відповідні посилання є у розділі <a href=\"#L1-reachus\" "
+"class=\"internalink\">Зв'язок з нами</a>."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.div:1326-6
 msgid ""
@@ -738,10 +738,10 @@ msgid ""
 "the links."
 msgstr ""
 "Незважаючи на мінімалістичний вигляд, KOReader є дуже потужною програмою, "
-"яку можна гнучко налаштувати під власні <b>. Цей розділ – щось на зразок "
-"змісту <b>для орієнтування</b>. Тож якщо ви є новим користувачем, найкраще "
-"почати звідси. Тут можна дізнатися, що вміє робити KOReader, а також "
-"дізнатися як цього досягти, переходячи за посиланнями."
+"яку можна гнучко налаштувати під власні побажання. Цей розділ – щось на "
+"зразок змісту <b>для орієнтування</b>. Тож якщо ви є новим користувачем, "
+"найкраще почати звідси. Тут можна дізнатися, що вміє робити KOReader, а "
+"також дізнатися як цього досягти, переходячи за посиланнями."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:1350-6
 msgid ""
@@ -859,8 +859,8 @@ msgid ""
 "(RSVP)</b> for faster reading <a href=\"#L1-readingimprovements\" "
 "class=\"internalink\">READING IMPROVEMENTS</a>"
 msgstr ""
-"Використання модулів швидкого читання на зразок «<b>Розширення сприйняття</"
-"b> та «<b>FastReader (RSVP)</b>» для швидшого читання <a href=\"#L1-"
+"Використання модулів швидкого читання на зразок «<b>Розширення сприйняття</b>"
+"» та «<b>FastReader (RSVP)</b>» для швидшого читання <a href=\"#L1-"
 "readingimprovements\" class=\"internalink\">ПОКРАЩЕННЯ ЧИТАННЯ</a>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ul.li:1385-7
@@ -1490,7 +1490,8 @@ msgid ""
 "class=\"internalink\" href=\"#L2-filebrowser\">File Browser usage</a>"
 msgstr ""
 "<span class=\"ui\">Оглядач файлів</span> – присвячений йому розділ є тут: <a "
-"href=\"#L2-filebrowser\">Використання Оглядача файлів</a>"
+"class=\"internalink\" href=\"#L2-filebrowser\">Використання Оглядача файлів</"
+"a>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ul.li:1591-7
 msgid ""
@@ -1511,7 +1512,8 @@ msgid ""
 "collections\">Collections</a>"
 msgstr ""
 "<span class=\"ui\">Добірки</span> – створені вами персоналізовані списки "
-"книг. Присвячений цьому розділ є тут: <a href=\"#L2-collections\">Добірки</a>"
+"книг. Присвячений цьому розділ є тут: <a class=\"internalink\" href=\"#L2-"
+"collections\">Добірки</a>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:1599-6
 msgid "You can change how these screens look from:"
@@ -1666,10 +1668,11 @@ msgid ""
 "b>. If all items are visible, tapping will show and hide the <span "
 "class=\"ui\">status bar</span>."
 msgstr ""
-"Якщо у <span class=\"ui\">панелі стану</span> показується лише один елемент, "
-"тоді при дотику до цієї ділянки будуть почергово показуватися усі елементи "
-"<span class=\"ui\">панелі стану</span>. Якщо ж показуються усі елементи, "
-"дотик буде приховувати та показувати <span class=\"ui\">панель стану</span>."
+"Якщо у <span class=\"ui\">панелі стану</span> показується <b>лише один "
+"елемент</b>, тоді при дотику до цієї ділянки будуть почергово показуватися "
+"усі елементи <span class=\"ui\">панелі стану</span>. Якщо ж показуються усі "
+"елементи, дотик буде приховувати та показувати <span class=\"ui\">панель "
+"стану</span>."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:1660-6
 msgctxt "user_guide/en.html:L2-textappearance"
@@ -1694,7 +1697,7 @@ msgstr ""
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.table.tr.td:1673-9
 msgid "Change the font*"
-msgstr "<b>Зміна шрифту*</b>:"
+msgstr "Зміна шрифту*"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.table.tr.td.div:1674-13
 msgctxt "user_guide/en.html+basicusage.div.table.tr.td.div:139-12"
@@ -1844,9 +1847,9 @@ msgid ""
 "the keyboard usage."
 msgstr ""
 "Якщо ви шукаєте інформацію про <span class=\"ui\">комбінації клавіш</span>, "
-"натисніть <a href=\"#L2-keyboardshortcuts\">сюди</a>, щоб перейти до "
-"відповідного розділу. Даний розділ пояснює тільки як можна використовувати "
-"клавіатуру."
+"натисніть <a class=\"internalink\" href=\"#L2-keyboardshortcuts\">сюди</a>, "
+"щоб перейти до відповідного розділу. Даний розділ пояснює тільки як можна "
+"використовувати клавіатуру."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ul.li:1735-7
 msgid ""
@@ -2325,8 +2328,8 @@ msgid ""
 msgstr ""
 "KOReader має два основні режими (інтерфейси): <span class=\"ui\">екран "
 "читання</span> та <span class=\"ui\">Оглядач файлів</span>. Тут ми "
-"розглянемо <span class=\"ui\">екран читання</span>. <span "
-"class=\"ui\">Оглядачу файлів</span> присвячений <a href=\"#L2-"
+"розглянемо <span class=\"ui\">екран читання</span>. <span class=\"ui\">"
+"Оглядачу файлів</span> присвячений <a class=\"internalink\" href=\"#L2-"
 "filebrowser\">цей розділ</a> посібника."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:1911-6
@@ -2380,7 +2383,7 @@ msgstr ""
 "стани. Вони відображаються у верхньому лівому куті екрану під час певних "
 "операцій. Зазвичай вони менші, але тут вони збільшені для наглядності. "
 "Значення цих значків індикаторів детально пояснюються у наступному розділі: "
-"<a href=\"#L2-indicators\">Значки індикаторів</a>"
+"<a class=\"internalink\" href=\"#L2-indicators\">Значки індикаторів</a>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ol.li:1932-7
 msgid ""
@@ -2390,7 +2393,7 @@ msgid ""
 msgstr ""
 "<b>Панель стану.</b> Це область, яку можна детально налаштовувати та у якій "
 "відображається інформація про книгу та KOReader. Натисніть тут, щоб перейти "
-"до розділу: <a href=\"#L2-statusbar\">Панель стану</a>"
+"до розділу: <a class=\"internalink\" href=\"#L2-statusbar\">Панель стану</a>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ol.li:1933-7
 msgid ""
@@ -2399,11 +2402,11 @@ msgid ""
 "bar</span> which appears at the top of the page if you enable it. Click here "
 "for details: <a class=\"internalink\" href=\"#L2-statusbar\">Status bar</a>"
 msgstr ""
-"<b>Альтернативна панель стану.</b> На додачу до типової <span "
-"class=\"ui\">панелі стану</span>, KOReader має <span "
-"class=\"ui\">альтернативну панель стану</span>, яка, якщо вона увімкнена, "
-"відображається вгорі сторінки відкритої книги. Детальніше читайте тут: <a "
-"href=\"#L2-statusbar\">Панель стану</a>"
+"<b>Альтернативна панель стану.</b> На додачу до типової <span class=\"ui\">"
+"панелі стану</span>, KOReader має <span class=\"ui\">альтернативну панель "
+"стану</span>, яка, якщо вона увімкнена, відображається вгорі сторінки "
+"відкритої книги. Детальніше читайте тут: <a class=\"internalink\" href=\"#L2-"
+"statusbar\">Панель стану</a>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ol.li:1936-7
 msgid ""
@@ -2428,7 +2431,8 @@ msgstr ""
 "<b>Типи виділення.</b> Тут можна побачити різні типи виділення тексту. На "
 "пристрої з кольоровим екраном також можна робити виділення тексту "
 "кольоровим. Щоб перейти до присвяченого цьому розділу натисніть тут: <a "
-"href=\"#L1-bookmarks\">Закладки, виділення і нотатки</a>"
+"class=\"internalink\" href=\"#L1-annotating\">Закладки, виділення і нотатки</"
+"a>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ol.li:1940-7
 msgid ""
@@ -2439,7 +2443,8 @@ msgid ""
 msgstr ""
 "<b>Позначка нотатки.</b> Позначка нотатки показує коли до виділення тексту "
 "додано нотатку. Існують різні типи позначок нотатки. Більше інформації див. "
-"тут: <a href=\"#L1-bookmarks\">Закладки, виділення і нотатки</a>"
+"тут: <a class=\"internalink\" href=\"#L1-annotating\">Закладки, виділення і "
+"нотатки</a>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:1944-6
 msgctxt "user_guide/en.html:L2-indicators"
@@ -2574,17 +2579,18 @@ msgid ""
 "beginning of your highlight or on this <span class=\"ui\">highlighting icon</"
 "span>)."
 msgstr ""
-"<span class=\"label_orange\">Значок виділення</span> Цей значок показує коли "
+"<span class=\"label_red\">Значок виділення</span> Цей значок показує коли "
 "програма знаходиться у <span class=\"ui\">режимі вибору і виділення</span>. "
 "KOReader має додатковий режим виділення, який дозволяє починати виділення та "
 "перегортати сторінки, щоб зробити велике виділення тексту, який може "
 "знаходитися на кількох сторінках. Про це можна прочитати у розділі «<a "
-"href=\"#bookmarks\">Закладки, виділення і нотатки</a>» цього посібника. Коли "
-"ви розпочинаєте виділення у цьому режимі, у куті відображається цей значок, "
-"щоб нагадувати вам, що програма все ще знаходиться у режимі виділення. Він "
-"зникає коли ви завершуєте робити виділення <b>вибравши закінчення уривка</b> "
-"або коли <b>скасовуєте виділення</b> (натискаючи на початок виділеного або "
-"цього <span class=\"ui\">значка виділення</span>)."
+"class=\"internalink\" href=\"#bookmarks\">Закладки, виділення і нотатки</a>» "
+"цього посібника. Коли ви розпочинаєте виділення у цьому режимі, у куті "
+"відображається цей значок, щоб нагадувати вам, що програма все ще "
+"знаходиться у режимі виділення. Він зникає коли ви завершуєте робити "
+"виділення <b>вибравши закінчення уривка</b> або коли <b>скасовуєте "
+"виділення</b> (натискаючи на початок виділеного або цього <span class=\"ui\">"
+"значка виділення</span>)."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.table.tr.td.p:2006-12
 msgid ""
@@ -3196,12 +3202,13 @@ msgid ""
 "word counts of lines are not equal all the time, in justified alignment, "
 "text has to be compressed or expanded to fill the line."
 msgstr ""
-"<span class=\"ui\">Проміжки між словами і розтягування слів</span> – ці два "
-"параметри пов'язані між собою і визначають, як виглядатиме ваш текст після "
-"верстання. Під час вирівнювання тексту між словами додаються пробіли, щоб "
-"обидва краї кожного рядка були вирівняні з полями обох країв екрану. "
-"Оскільки кількість слів у рядках не завжди однакова, текст доводиться "
-"стискати або розтягувати, щоб рівномірно заповнити рядок."
+"<span class=\"ui\">Проміжки між словами</span> та <span class=\"ui\">"
+"розтягування слів</span> – ці два параметри пов'язані між собою і "
+"визначають, як виглядатиме ваш текст після верстання. Під час вирівнювання "
+"тексту між словами додаються пробіли, щоб обидва краї кожного рядка були "
+"вирівняні з полями обох країв екрану. Оскільки кількість слів у рядках не "
+"завжди однакова, текст доводиться стискати або розтягувати, щоб рівномірно "
+"заповнити рядок."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:2235-6
 msgid ""
@@ -3520,7 +3527,8 @@ msgid ""
 "access."
 msgstr ""
 "Для швидкого доступу цю функцію також можна призначити на жест чи додати "
-"його до вашого <a href=\"#L2-quickmenu\">Швидкого меню</a>."
+"його до вашого <a href=\"#L2-quickmenu\" class=\"internalink\">Швидкого "
+"меню</a>."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.table.tr.td.p:2382-12
 msgid ""
@@ -4245,8 +4253,8 @@ msgid ""
 "href=\"#toctools\">Table Of Contents Tools</a>"
 msgstr ""
 "Більше інформації про доступні в KOReader інструменти <b>змісту</b> можна "
-"прочитати у відповідному розділі посібника: <a "
-"href=\"#toctools\">ІНСТРУМЕНТИ ЗМІСТУ</a>"
+"прочитати у відповідному розділі посібника: <a class=\"internalink\" "
+"href=\"#toctools\">Інструменти змісту</a>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:2653-6
 msgid "4.2 Marking Pages"
@@ -5891,7 +5899,7 @@ msgid ""
 "b> or <b>double column</b> mode."
 msgstr ""
 "KOReader має інший підхід до цього моменту. Програма зберігає параметри "
-"відображення окремо для кожної книги. Це забезпечує гнучкість у зміні "
+"відображення окремо <b>для кожної книги</b>. Це забезпечує гнучкість у зміні "
 "налаштувань для поточної книги, що не впливає на інші книги. Наприклад, якщо "
 "ви читаєте книгу фентезі, шрифт для неї можна змінити на подібний до "
 "середньовічного і він буде використовуватися лише для цієї книги. Або ж "
@@ -6639,8 +6647,8 @@ msgid ""
 "Check the <a class=\"internalink\" href=\"#qmandprofiles\">QUICK MENU AND "
 "PROFILES</a> section of this guide to learn how to do this."
 msgstr ""
-"Як це зробити описано у розділі <a href=\"#qmandprofiles\">ШВИДКЕ МЕНЮ ТА "
-"ПРОФІЛІ</a> даного посібника."
+"Як це зробити описано у розділі <a class=\"internalink\" "
+"href=\"#qmandprofiles\">ШВИДКЕ МЕНЮ ТА ПРОФІЛІ</a> даного посібника."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:3476-6
 msgid "Monospace font scale"
@@ -7469,8 +7477,8 @@ msgid ""
 msgstr ""
 "Щоб додати підлаштування у <span class=\"ui\">Швидке меню</span>, спершу "
 "його потрібно додати до списку дій, як описано у підрозділі вище. Далі "
-"слідуйте інструкціям у розділі цього посібника про <a "
-"href=\"#quickmenu\">Швидке меню</a>."
+"слідуйте інструкціям у розділі цього посібника про <a href=\"#L2-quickmenu\" "
+"class=\"internalink\">Швидке меню</a>."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:3760-6
 msgid ""
@@ -8081,7 +8089,7 @@ msgid ""
 "extend or shrink a highlight on PDFs, you have to delete it and highlight "
 "again due to the limitations of the PDF format."
 msgstr ""
-"<span class=\"microns_info\" title=\"Контекстна інформація\"></span>  Це "
+"<span class=\"microns_info\" title=\"Контекстна інформація\"></span> Це "
 "пристосування працює тільки у документах, які можна перекомпоновувати "
 "(наприклад, EPUB). Якщо бажаєте розширити або звузити виділення у PDF, "
 "доведеться видалити його та знову додати виділення необхідного обсягу. Це "
@@ -8575,7 +8583,7 @@ msgstr ""
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:4189-6
 msgid "<b>1. You can enable</b><span class=\"ui\">Reflow</span>"
-msgstr "<b>1. Можна увімкнути </b><span class=\"ui\">перекомпонування</span>"
+msgstr "<b>1. Можна увімкнути</b> <span class=\"ui\">перекомпонування</span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:4191-6
 msgid ""
@@ -8628,8 +8636,8 @@ msgid ""
 "<b>3. You can try to use your device in</b><span class=\"ui\">Landscape "
 "orientation</span>"
 msgstr ""
-"<b>3. Можна спробувати користуватися пристроєм у </b><span "
-"class=\"ui\">альбомній орієнтації</span>"
+"<b>3. Можна спробувати користуватися пристроєм у</b> <span class=\"ui\">"
+"альбомній орієнтації</span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:4215-6
 msgid ""
@@ -9229,12 +9237,12 @@ msgid ""
 "href=\"https://github.com/koreader/koreader/wiki/Dictionary-"
 "support#dictionary-lookups-in-scanned-pages\">related wiki page</a>."
 msgstr ""
-"<span class=\"label_blue\">INFOmicrons_info\" title=\"Контекстна "
-"інформація\"></span> Кнопки в меню OCR <b>не працюють</b> доки не "
-"встановлені необхідні файли для Tesseract. Подробиці щодо виконання цього "
-"процесу можна знайти <a href=\"https://github.com/koreader/koreader/wiki/"
-"Dictionary-support#dictionary-lookups-in-scanned-pages\">на відповідній "
-"сторінці вікі</a>."
+"<span class=\"microns_info\" title=\"Контекстна інформація\"></span> Кнопки "
+"в меню OCR <b>не працюють</b> доки не встановлені необхідні файли для "
+"Tesseract. Подробиці щодо виконання цього процесу можна знайти <a "
+"href=\"https://github.com/koreader/koreader/wiki/Dictionary-"
+"support#dictionary-lookups-in-scanned-pages\">на відповідній сторінці вікі</"
+"a>."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:4434-6
 msgctxt "user_guide/en.html:L1-manga"
@@ -9543,11 +9551,10 @@ msgid ""
 "though the file was created with right-to-left reading. Users can switch "
 "this via:"
 msgstr ""
-"<span class=\"label_blue\">INFOmicrons_info\" title=\"Контекстна "
-"інформація\"></span> KOReader не обробляє атрибут книги <b>spine page-"
-"progression-direction=\"rtl\"</b>. Тому він не змінює орієнтацію сторінки "
-"навіть у файлах, які були створені для читання справа наліво. Це можна "
-"змінити тут:"
+"<span class=\"microns_info\" title=\"Контекстна інформація\"></span> "
+"KOReader не обробляє атрибут книги <b>spine page-progression-"
+"direction=\"rtl\"</b>. Тому він не змінює орієнтацію сторінки навіть у "
+"файлах, які були створені для читання справа наліво. Це можна змінити тут:"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div.div:4537-6
 msgid ""
@@ -11146,7 +11153,8 @@ msgid ""
 msgstr ""
 "Добірки можна використовувати з функцією <span class=\"ui\">профілів</span> "
 "KOReader. Якщо ви ще не знаєте про <span class=\"ui\">профілі</span>, ось "
-"опис з нашого розділу <a href=\"#L2-profiles\">Профілі</a>:"
+"опис з нашого розділу <a class=\"internalink\" href=\"#L2-profiles\">"
+"Профілі</a>:"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:5123-6
 msgid ""
@@ -11196,9 +11204,9 @@ msgstr ""
 "Профіль можна запускати власноруч, але справжню силу профілів можна розкрити "
 "завдяки функції <span class=\"ui\">автоматичного виконання</span>. За "
 "допомогою цієї функції можна запускати профіль залежно від певних умов. Ось "
-"посилання на відповідний розділ посібника: <a href=\"#L2-"
-"profileautoexec\">Автоматичне виконання профілю</a>. Тут буде пояснено лише "
-"одну умову запуску: <span class=\"ui\">Добірки</span>."
+"посилання на відповідний розділ посібника: <a class=\"internalink\" "
+"href=\"#L2-profileautoexec\">Автоматичне виконання профілю</a>. Тут буде "
+"пояснено лише одну умову запуску: <span class=\"ui\">Добірки</span>."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:5140-6
 msgid ""
@@ -12331,8 +12339,7 @@ msgid ""
 "topic\"></span>"
 msgstr ""
 "9.8 Зберігання метаданих книги <span class=\"microns_warning\" title=\"Тема "
-"поглибленого рівня\">\n"
-"</span>"
+"поглибленого рівня\"></span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:5507-6
 msgid ""
@@ -14933,7 +14940,7 @@ msgstr ""
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:6472-6
 msgid "Adding profiles as menu items to a Quick Menu"
-msgstr ""
+msgstr "Додавання профілів як пунктів до Швидкого меню"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:6474-6
 msgid ""
@@ -14941,6 +14948,9 @@ msgid ""
 "your <b>profiles</b> as a menu item. This way, you can execute many actions "
 "at once with this single menu item."
 msgstr ""
+"На додачу до додавання дій до <b>швидкого меню</b>, можна також додати <b>"
+"профілі</b> як елементи меню. В цей спосіб, за допомогою єдиного пункту меню "
+"можна виконати багато дій одночасно."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:6477-6
 msgid ""
@@ -14948,39 +14958,33 @@ msgid ""
 "which you want to add to this menu. With these ready, follow these "
 "instructions:"
 msgstr ""
+"Ми припускаємо, що на пристрої вже є робоче <b>швидке меню</b> та <b>"
+"профіль</b>, який буде додаватися до цього меню. Щоб це зробити, виконайте "
+"такі дії:"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ol.li:6481-7
-#, fuzzy
-#| msgid ""
-#| "From the <span class=\"ui\">Top menu</span> press on the <span "
-#| "class=\"ui\">Search tab</span> (with the magnifier icon) and choose <span "
-#| "class=\"ui\">File search</span>."
 msgid ""
 "Go to the <span class=\"ui\">Settings</span> of the profile that you want to "
 "use as the \"menu item\" and enable <span class=\"ui\">Show in action list</"
 "span>. This will make your profile visible in the <span class=\"ui\">Gesture "
 "manager</span>."
 msgstr ""
-"У <span class=\"ui\">Верхньому меню</span> натисніть на <span "
-"class=\"ui\">вкладку Пошук</span> (зі значком лупи), а потім виберіть <span "
-"class=\"ui\">Пошук файлів</span>."
+"Перейдіть у <span class=\"ui\">налаштування</span> профілю, який бажаєте "
+"використовувати, як «пункт меню» і увімкніть <span class=\"ui\">Показувати у "
+"списку дій</span>. Це зробить профіль видимим у <span class=\"ui\">Менеджері "
+"жестів</span>."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ol.li:6484-7
-#, fuzzy
-#| msgid ""
-#| "<span class=\"label_green\">TIP</span> You can assign export actions to "
-#| "gestures for quicker access. You can find these under the <span "
-#| "class=\"ui\">Reader</span> category of the <span class=\"ui\">Gesture "
-#| "Manager</span>."
 msgid ""
 "Now you can add this profile to your <span class=\"ui\">quick menu</span> as "
 "a regular action from the <span class=\"ui\">Gesture Manager</span>. You can "
 "find this profile at the last page of <span class=\"ui\">General</span> sub-"
 "menu of <span class=\"ui\">Gesture manager</span>."
 msgstr ""
-"<span class=\"label_green\">ПОРАДА</span> Для швидкого доступу можна "
-"призначити дії експорту на жест. Їх можна знайти у категорії <span "
-"class=\"ui\">Читання</span> у <span class=\"ui\">Менеджері жестів</span>."
+"Тепер можна додати цей профіль до <span class=\"ui\">швидкого меню</span> за "
+"допомогою <span class=\"ui\">Менеджера жестів</span>. Цей профіль можна "
+"знайти на останній сторінці підменю <span class=\"ui\">Загальне</span> у "
+"<span class=\"ui\">Менеджері жестів</span>."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:6489-6
 msgid ""
@@ -14989,10 +14993,14 @@ msgid ""
 "a profile as a sub-menu which allows you to have a nested menu. This method "
 "is explained in the next heading."
 msgstr ""
+"Після додавання профілю в якості пункту меню, можна відкрити швидке меню і "
+"натиснути цей пункт, щоб виконати усі дії, які є в профілі. Профіль також "
+"можна додати як підменю, що дозволяє отримати вкладене меню. Цей метод "
+"описаний далі."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:6491-6
 msgid "Creating nested quick menus"
-msgstr ""
+msgstr "Створення вкладених швидких меню"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:6493-6
 msgid ""
@@ -15001,6 +15009,10 @@ msgid ""
 "you have many quick menus but you don't want to assign different gestures to "
 "each one."
 msgstr ""
+"<b>Швидке меню</b> можна також додати як пункт меню в іншому <b>швидкому "
+"меню</b>. Це дасть можливість отримати структуру меню з вкладеними підменю. "
+"Таке може бути корисним коли є багато швидких меню, але немає бажання "
+"призначати окремі жести на кожне з них."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ol.li:6497-7
 msgid ""
@@ -15009,6 +15021,10 @@ msgid ""
 "span>. This will make your profile visible in the <span class=\"ui\">Gesture "
 "manager</span>."
 msgstr ""
+"Перейдіть до <span class=\"ui\">налаштувань</span> профілю, який бажаєте "
+"використати як «дочірнє меню» і увімкніть <span class=\"ui\">Показати у "
+"списку дій</span>. Це зробить профіль видимим у <span class=\"ui\">Менеджері "
+"жестів</span>."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ol.li:6500-7
 msgid ""
@@ -15018,6 +15034,12 @@ msgid ""
 "second page. This will tell KOReader to treat this profile as another menu "
 "which you can enter, instead of executing all its actions when you tap on it."
 msgstr ""
+"Потім увійдіть до меню <span class=\"ui\">Редагувати дії</span> у тих самих "
+"<span class=\"ui\">налаштуваннях</span> профілю <b>дочірнього меню</b>. "
+"Тепер увімкніть функцію <span class=\"ui\">Показати як швидке меню</span>, "
+"яка є на другій сторінці. Після цього KOReader буде розглядати цей профіль "
+"як інше меню, у яке можна увійти, замість виконання усіх його дій при "
+"натисненні на нього."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ol.li:6506-7
 msgid ""
@@ -15026,6 +15048,10 @@ msgid ""
 "You can find your <b>child menu</b> profile under the <span "
 "class=\"ui\">General</span> tab, last page."
 msgstr ""
+"Тепер цей профіль можна додати до батьківського <span class=\"ui\">швидкого "
+"меню</span>, як інші дії у <span class=\"ui\">Менеджері жестів</span>. "
+"Профіль <b>дочірнього меню</b> можна знайти під вкладкою <span class=\"ui\">"
+"Загальне</span> на останній сторінці."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:6512-6
 msgid ""
@@ -15035,6 +15061,12 @@ msgid ""
 "on the child menu's name in the parent menu. This will also give you an "
 "<span class=\"ui\">Execute all</span> item at the top of the child menu."
 msgstr ""
+"<span class=\"microns_tip\" title=\"Корисна порада\"></span> Якщо у "
+"наведеному вище другому кроці для дочірнього меню не увімкнути <span "
+"class=\"ui\">Показати як швидке меню</span>, до його пунктів меню все ще "
+"можна буде отримати доступ затиснувши назву дочірнього меню в батьківському "
+"меню. В такому випадку вгорі дочірнього меню буде також пункт <span "
+"class=\"ui\">Виконати все</span>."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:6517-6
 msgctxt "user_guide/en.html:L2-profiles"
@@ -15078,15 +15110,6 @@ msgstr ""
 "За допомогою модуля профілів все це можна робити одночасно єдиним дотиком."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:6531-6
-#, fuzzy
-#| msgid ""
-#| "<span class=\"label_blue\">INFO</span> When you activate another profile, "
-#| "changes made in the first profile <b>will not be reversed</b>. For "
-#| "example, you activate a profile which sets your font size from <b>20</b> "
-#| "to <b>24</b>. Then you activate another profile that adjusts your "
-#| "<b>frontlight</b>. Your font size <b>stays at 24</b> after activating the "
-#| "second profile. Because profiles in KOReader doesn’t have an exit or "
-#| "reverse action."
 msgid ""
 "<span class=\"microns_info\" title=\"Contextual information\"></span> When "
 "you activate another profile, changes made in the first profile <b>will not "
@@ -15096,13 +15119,13 @@ msgid ""
 "activating the second profile. Because profiles in KOReader doesn’t have an "
 "exit or reverse action."
 msgstr ""
-"<span class=\"label_blue\">ІНФОРМАЦІЯ</span> Після активації іншого профілю, "
-"зроблені в активному до цього профілі <b>не буде скасовано</b>. Наприклад, "
-"ви активуєте профіль, який збільшує розмір шрифту з <b>20</b> до <b>24</b>. "
-"Після цього ви активуєте інший профіль, який підлаштовує <b>підсвічування</"
-"b> екрана. У результаті активації другого профілю розмір шрифту "
-"<b>залишиться 24</b>. Так відбувається через те, що з профілів у KOReader не "
-"можна вийти або скасувати внесені ними зміни."
+"<span class=\"microns_info\" title=\"Контекстна інформація\"></span> Після "
+"активації іншого профілю, зроблені в активному до цього профілі <b>не буде "
+"скасовано</b>. Наприклад, ви активуєте профіль, який збільшує розмір шрифту "
+"з <b>20</b> до <b>24</b>. Після цього ви активуєте інший профіль, який "
+"підлаштовує <b>підсвічування</b> екрана. У результаті активації другого "
+"профілю розмір шрифту <b>залишиться 24</b>. Так відбувається через те, що з "
+"профілів у KOReader не можна вийти або скасувати внесені ними зміни."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:6536-6
 msgid ""
@@ -15182,10 +15205,8 @@ msgid "There are many ways to activate a profile:"
 msgstr "Існує багато способів активації профілю:"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ol.li:6570-7
-#, fuzzy
-#| msgid "Press <span class=\"ui\">Edit text</span> in the menu"
 msgid "With the <span class=\"ui\">Execute</span> action in its menu."
-msgstr "Натисніть <span class=\"ui\">Редагувати текст</span> у меню"
+msgstr "Дією <span class=\"ui\">Виконати</span> у його меню."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ol.li:6572-7
 msgid ""
@@ -15207,10 +15228,8 @@ msgstr ""
 "ЖЕСТ» / Загальне / Профіль «назва вашого профілю»"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ol.li:6577-7
-#, fuzzy
-#| msgid "You can add it to your <span class=\"ui\">Quick Menu</span>"
 msgid "From your <span class=\"ui\">Quick Menu</span>."
-msgstr "Його можна додати до <span class=\"ui\">Швидкого меню</span>"
+msgstr "З вашого <span class=\"ui\">Швидкого меню</span>."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ol.li:6578-7
 msgid ""
@@ -15256,6 +15275,10 @@ msgid ""
 "the font bigger when I open a book from a certain collection <b>but only if "
 "it is evening time</b>\"."
 msgstr ""
+"Ця функція – <b>не ініціююча, а обмежувальна</b>. Цю функцію можна, щоб "
+"визначити проміжок часу для виконання профілю. Наприклад, «зробити шрифт "
+"більшим при відкритті книги з певної добірки, <b>але тільки у вечірній час</"
+"b>»."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.table.tr.td:6596-8
 msgctxt "user_guide/en.html+qmandprofiles.table.tr.td:251-2"
@@ -15299,10 +15322,8 @@ msgid "On exiting sleep screen"
 msgstr "Вийти з заставки сну"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.table.tr.td.p:6611-8
-#, fuzzy
-#| msgid "Run this profile every time device wakes up"
 msgid "Run this profile every time device exits the sleep screen"
-msgstr "Запускати цей профіль щоразу при пробудженні пристрою"
+msgstr "Запускати цей профіль щоразу при виході з екрану сну"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.table.tr.td:6611-77
 msgctxt "user_guide/en.html+qmandprofiles.table.tr.td:266-71"
@@ -15369,17 +15390,13 @@ msgid ""
 msgstr "<span class=\"ui\">Якщо шлях до теки не містить</span> певного тексту"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.table.tr.td.ul.li:6643-9
-#, fuzzy
-#| msgid "<span class=\"ui\">If folder path contains</span> a certain text"
 msgid "<span class=\"ui\">If folder path is equal</span> to a certain folder"
-msgstr "<span class=\"ui\">Якщо шлях до теки містить</span> певний текст"
+msgstr "<span class=\"ui\">Якщо шлях до теки дорівнює</span> певній теці"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.table.tr.td.ul.li:6645-9
-#, fuzzy
-#| msgid "<span class=\"ui\">If folder path contains</span> a certain text"
 msgid ""
 "<span class=\"ui\">If folder path is not equal</span> to a certain folder"
-msgstr "<span class=\"ui\">Якщо шлях до теки містить</span> певний текст"
+msgstr "<span class=\"ui\">Якщо шлях до теки не дорівнює</span> певній теці"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.table.tr.td:6651-8
 msgid "On book opening"
@@ -15462,13 +15479,11 @@ msgstr "У поєднанні з <b>добірками, до яких включ
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.table.tr.td:6680-8
 msgid "On read timer expiry"
-msgstr ""
+msgstr "Коли сплив час таймеру читання"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.table.tr.td.p:6681-8
-#, fuzzy
-#| msgid "Run this profile every time device wakes up"
 msgid "Run this profile every time the read timer finishes"
-msgstr "Запускати цей профіль щоразу при пробудженні пристрою"
+msgstr "Запускати цей профіль щоразу при спливі часу таймера читання"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.table.tr.td:6681-71
 msgctxt "user_guide/en.html+qmandprofiles.table.tr.td:336-65"
@@ -15477,31 +15492,32 @@ msgstr "-"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.table.tr.td:6685-8
 msgid "On auto night mode activation"
-msgstr ""
+msgstr "При автоувімкненні нічного режиму"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.table.tr.td.p:6686-8
 msgid ""
 "Run this profile every time the <b>Night Mode</b> (inverted screen color) is "
 "toggled or screen warmth is changed"
 msgstr ""
+"Запускати цей профіль щоразу при перемиканні <b>нічного режиму</b> "
+"(інвертовані кольори на екрані) або зміні теплоти підсвічування"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.table.tr.td:6687-80
-#, fuzzy
-#| msgid ""
 msgid ""
-msgstr ""
+msgstr ""
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.table.tr.td.p:6688-8
 msgid ""
 "This trigger will activate on <b>every warmth change</b>. You can limit this "
 "by enabling the <span class=\"ui\">Only within time interval</span> option."
 msgstr ""
+"Цей перемикач буде активуватися при <b>кожній зміні теплоти підсвічування</b>"
+". Це можна обмежити увімкнувши функцію <span class=\"ui\">Тільки в проміжку "
+"часу</span>."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:6695-6
-#, fuzzy
-#| msgid "Profile auto-execution"
 msgid "Profile auto-execution examples:"
-msgstr "Автоматичне виконання профілю"
+msgstr "Приклади автоматичного виконання профілю:"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:6697-6
 msgid ""
@@ -15597,12 +15613,12 @@ msgstr ""
 "залежно від певних умов. Наприклад, можна активувати профіль <b>«вимкнути "
 "стилі видавця ТА застосувати мої налаштування стилю користувача»</b> на "
 "основі розташування/добірки книги або за ключовим словом у метаданих книги. "
-"Докладну інформацію див. у розділі <a href=\"#L2-styletweaks\">Налаштування "
-"стилю</a> посібника."
+"Докладну інформацію див. у розділі <a class=\"internalink\" href=\"#L2-"
+"styletweaks\">Налаштування стилю</a> посібника."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:6724-6
 msgid "Execute profile actions one by one"
-msgstr ""
+msgstr "Почергове виконання дій профілю"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:6726-6
 msgid ""
@@ -15610,6 +15626,8 @@ msgid ""
 "profile are executed following the order that you have chosen in the <span "
 "class=\"ui\">Arrange actions</span> menu."
 msgstr ""
+"Зазвичай, коли виконується профіль, <b>усі дії</b> в профілі виконуються в "
+"порядку, який був обраний у меню <span class=\"ui\">Впорядкувати дії</span>."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:6730-6
 msgid ""
@@ -15643,16 +15661,12 @@ msgid ""
 msgstr ""
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ol.li:6744-7
-#, fuzzy
-#| msgid ""
-#| "Tap <span class=\"ui\">Activate</span> menu item and then tap <span "
-#| "class=\"ui\">According to the sun's position</span>"
 msgid ""
 "Enable <span class=\"ui\">Execute one by one</span> option from the "
 "profile's <span class=\"ui\">Edit actions</span> menu"
 msgstr ""
-"Натисніть пункт меню <span class=\"ui\">Активувати</span>, а потім натисніть "
-"<span class=\"ui\">Згідно з положенням Сонця</span>"
+"Увімкніть функцію <span class=\"ui\">Виконати по черзі</span> з меню профілю "
+"<span class=\"ui\">Редагувати дії</span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:6749-6
 msgid ""
@@ -15662,10 +15676,8 @@ msgid ""
 msgstr ""
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:6753-6
-#, fuzzy
-#| msgid "Profile auto-execution"
 msgid "Profile troubleshooting"
-msgstr "Автоматичне виконання профілю"
+msgstr "Усунення несправностей профілю"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:6755-6
 msgid ""
@@ -15680,17 +15692,14 @@ msgid "You can enable this instant execution option from:"
 msgstr "Цю функцію можна увімкнути тут:"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:6759-6
-#, fuzzy
-#| msgid ""
-#| "TOP MENU / <img class=\"img_inline\" src=\"pictures/top_tools.svg\" "
-#| "style=\"width:22px;\"> / Profiles / New with current document settings"
 msgid ""
 "TOP MENU / <img class=\"img_inline\" src=\"pictures/top_tools.svg\" "
 "style=\"width:26px;\"> / Profiles / \"Your profile name\" / Auto-execute / "
 "Execute promptly"
 msgstr ""
 "ВЕРХНЄ МЕНЮ / <img class=\"img_inline\" src=\"pictures/top_tools.svg\" "
-"style=\"width:22px;\"> / Профілі / Новий з параметрами поточної книги"
+"style=\"width:26px;\"> / Профілі / «Назва вашого профілю» / Виконувати "
+"автоматично / Виконати негайно"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:6762-6
 msgid ""
@@ -15717,14 +15726,12 @@ msgid ""
 msgstr ""
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:6772-6
-#, fuzzy
-#| msgid ""
-#| "Technical details of Profiles and Quick Menu<span class=\"warning\"><span "
-#| "class=\"label_red\">!!! ADVANCED</span></span>"
 msgid ""
 "Technical details of Profiles and Quick Menu <span class=\"microns_warning\" "
 "title=\"Advanced topic\"></span>"
-msgstr "МОДУЛІ ТА ЛАТКИ"
+msgstr ""
+"Технічні деталі Профілів та Швидкого меню <span class=\"microns_warning\" "
+"title=\"Тема поглибленого рівня\"></span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:6774-6
 msgid ""
@@ -15786,20 +15793,16 @@ msgstr ""
 "class=\"ui\">Сортувати</span> розміщено на другій сторінці."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:6796-6
-#, fuzzy
-#| msgid ""
-#| "<span class=\"label_blue\">INFO</span> You can backup and transfer your "
-#| "profiles to another device. Please see <a href=\"#backup\">Backup your "
-#| "KOReader settings</a> section."
 msgid ""
 "<span class=\"microns_info\" title=\"Contextual information\"></span> You "
 "can backup and transfer your profiles to another device. Please see <a "
 "class=\"internalink\" href=\"#ts-backupsettings\">Backup your KOReader "
 "settings</a> heading."
 msgstr ""
-"<span class=\"label_blue\">ІНФОРМАЦІЯ</span> Можна створити резервну копію "
-"та перенести свої профілі на інший пристрій. Див. розділ <a "
-"href=\"#backup\">Резервне копіювання налаштувань KOReader</a>."
+"<span class=\"microns_info\" title=\"Контекстна інформація\"></span> Можна "
+"створити резервну копію та перенести свої профілі на інший пристрій. Див. "
+"розділ <a class=\"internalink\" href=\"#ts-backupsettings\">Резервне "
+"копіювання налаштувань KOReader</a>."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:6806-6
 msgctxt "user_guide/en.html:L1-plugins"
@@ -15860,11 +15863,11 @@ msgstr ""
 "style=\"width:22px;\"> / Більше інструментів / Керування модулями"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:6832-6
-#, fuzzy
-#| msgid "Collections <span class=\"microns\"></span>"
 msgid ""
 "Contrib <span class=\"microns_warning\" title=\"Advanced topic\"></span>"
-msgstr "Добірки <span class=\"microns\"></span>"
+msgstr ""
+"Внески <span class=\"microns_warning\" title=\"Тема поглибленого рівня\"></"
+"span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:6834-6
 msgid ""
@@ -15969,11 +15972,6 @@ msgid ""
 msgstr ""
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ul.li.ol.li:6871-9
-#, fuzzy
-#| msgid ""
-#| "<a href=\"https://github.com/omer-faruq/assistant.koplugin\">Assistant: "
-#| "AI Helper plugin:</a> A fork of the plugin above with more advanced "
-#| "features like multiple AI providers and built-in/custom prompts."
 msgid ""
 "<a href=\"https://github.com/omer-faruq/assistant.koplugin\">Assistant: AI "
 "Helper plugin:</a> You can use this plugin to simplify, explain, discuss or "
@@ -15981,9 +15979,9 @@ msgid ""
 "in/custom prompts."
 msgstr ""
 "<a href=\"https://github.com/omer-faruq/assistant.koplugin\">Assistant: AI "
-"Helper</a> – відгалуження (fork) вищезгаданого модуля з розширеними "
-"функціями на зразок кількох постачальників ШІ та вбудованими/користувацькими "
-"запити."
+"Helper</a> – цей модуль можна використовувати, щоб спростити, пояснити, "
+"обговорити або перекласти іншими мовами. Він підтримує різні моделі ШІ та "
+"вбудовані/власні запити до них."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ul.li:6876-7
 msgid ""
@@ -16033,36 +16031,19 @@ msgid ""
 msgstr ""
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:6895-6
-#, fuzzy
-#| msgid ""
-#| "You can find a current list of <span class=\"ui\">User patches</span> in "
-#| "the related <b>GitHub</b> wiki page:"
 msgid ""
 "You can find more plugins on <span class=\"external\">Github</span> with "
 "these links:"
 msgstr ""
-"Черговість виконання латки визначається першою цифрою номера у назві файлу "
-"латки. Наприклад: <span class=\"ui\">2-TOC-title-patch.lua</span>. Якщо "
-"наявні кілька латок, імена файлів яких починаються з однакової цифри, "
-"порядок їх виконання буде звичайним <b>(1 &lt; 10 &lt; 11 &lt; 12 &lt; 13 "
-"&lt; … &lt; 109 &lt; … &lt; 10010)</b>. Якщо ви просто завантажили вже "
-"готову латку, змінювати назву файлу непотрібно."
+"Більше модулів на <span class=\"external\">GitHub</span> за цими посиланнями:"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ul.li:6897-7
-#, fuzzy
-#| msgid ""
-#| "Also you can click <a href=\"https://github.com/search?"
-#| "q=koplugin&type=repositories\">this link</a> to open a search page on "
-#| "<span class=\"external\">Github</span> to discover more KOReader plugin "
-#| "projects."
 msgid ""
 "<a href=\"https://github.com/search?q=koplugin&type=repositories\">This "
 "link</a> opens search results for KOReader plugin projects."
 msgstr ""
-"За <a href=\"https://github.com/search?q=koplugin&type=repositories\">цим "
-"посиланням</a> можна перейти на сторінку пошуку на <span "
-"class=\"external\">Github</span> і там знайти більше проєктів модулів "
-"KOReader."
+"<a href=\"https://github.com/search?q=koplugin&type=repositories\">Це "
+"посилання</a> відкриває результати пошуку проєктів модулів KOReader."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ul.li:6900-7
 msgid ""
@@ -16139,16 +16120,12 @@ msgstr ""
 "проміжку часу"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:6946-6
-#, fuzzy
-#| msgid ""
-#| "<b> Battery statistics </b> - Collects and displays battery usage "
-#| "statistics of your device"
 msgid ""
 "<b> Battery statistics </b> - Collects and displays battery usage statistics "
 "of your device (only available on some devices)"
 msgstr ""
 "<b> Статистика акумулятора </b> – збирає та показує статистику про "
-"використання акумулятора вашого пристрою"
+"використання акумулятора вашого пристрою (доступний лише на деяких пристроях)"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:6952-6
 msgid "<b> Book shortcuts </b> - Allows adding a book shortcut to a gesture"
@@ -16181,16 +16158,12 @@ msgstr ""
 "(доступно на пристроях Android, PocketBook, reMarkable)"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:6977-6
-#, fuzzy
-#| msgid ""
-#| "<b> Export highlights </b> - Export highlights and notes to local files "
-#| "or to Joplin (a note taking application)"
 msgid ""
 "<b> Export highlights </b> - Exports highlights and notes to local files or "
 "online services"
 msgstr ""
 "<b> Експорт виділеного </b> – експортує виділені уривки і нотатки до "
-"локального файлу або до Joplin (додаток для нотаток)"
+"локального файлу або до інтернет-сервісів"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:6983-6
 msgid "<b> Gestures </b> - Provide gesture support for KOReader"
@@ -16226,11 +16199,6 @@ msgstr ""
 "<b> Перемістити до архіву </b> – переміщує поточний документ до архівної теки"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:7009-6
-#, fuzzy
-#| msgid ""
-#| "<b> News Downloader </b> - Retrieves RSS and Atom news entries and saves "
-#| "them as HTML files. Check our <a href=\"https://github.com/koreader/"
-#| "koreader/wiki/News-downloader\">wiki page</a> for how-to."
 msgid ""
 "<b> News Downloader </b> - Retrieves RSS and Atom news entries and saves "
 "them as HTML files. Check our <a href=\"https://github.com/koreader/koreader/"
@@ -16239,7 +16207,8 @@ msgid ""
 msgstr ""
 "<b> Завантажувач новин </b> – отримує через RSS та Atom записи новин і "
 "зберігає їх як файли HTML. Докладніше читайте на <a href=\"https://"
-"github.com/koreader/koreader/wiki/News-downloader\">сторінці вікі</a>."
+"github.com/koreader/koreader/wiki/News-downloader\">сторінці вікі</a>. "
+"(Доступний тільки на деяких пристроях)"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:7016-6
 msgid "<b> OPDS </b> - Allows you to download books from online catalogs"
@@ -16345,10 +16314,6 @@ msgstr ""
 "часу (NTP)"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:7092-6
-#, fuzzy
-#| msgid ""
-#| "<b> Tweak document settings </b> - Allows tweaking settings of a document "
-#| "before it is loaded based on external factors"
 msgid ""
 "<b> Tweak document settings </b> - Allows tweaking settings of a document "
 "before it is loaded based on external factors (only available on some "
@@ -16356,7 +16321,7 @@ msgid ""
 msgstr ""
 "<b> Точні підлаштування документа </b> – дозволяє виконати детальні "
 "підлаштування документа перед завантаженням документа на основі зовнішніх "
-"чинників"
+"чинників (доступний лише на деяких пристроях)"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:7098-6
 msgid ""
@@ -16369,21 +16334,14 @@ msgstr ""
 "koreader/wiki/Wallabag\">сторінці вікі</a>."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:7106-6
-#, fuzzy
-#| msgid "Controlling your reader from another device - HTTP Inspector Plugin"
 msgid ""
 "Controlling your reader from another device - HTTP Inspector Plugin <span "
 "class=\"microns_warning\" title=\"Advanced topic\"></span>"
-msgstr "Керування е-читалкою з іншого пристрою – модуль HTTP Inspector"
+msgstr ""
+"Керування е-читалкою з іншого пристрою – модуль HTTP Inspector <span "
+"class=\"microns_warning\" title=\"Тема поглибленого рівня\"></span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:7108-6
-#, fuzzy
-#| msgid ""
-#| "This plugin allows you to control your device from another device over "
-#| "wifi. It works by running a simple HTTP server on your device which "
-#| "serves a page containing KOReader controls. You can access this page over "
-#| "your network and control your reader device. But be aware of these points "
-#| "when using this plugin:"
 msgid ""
 "This plugin allows you to control your device from another device over wifi. "
 "It works by running a simple HTTP server on your device which serves a page "
@@ -16395,8 +16353,10 @@ msgstr ""
 "Цей модуль дозволяє керувати своїм пристроєм з іншого пристрою через Wi-Fi. "
 "Він працює, запускаючи на пристрої простий HTTP-сервер, який обслуговує "
 "сторінку з елементами керування KOReader. До цієї сторінки можна отримати "
-"доступ через мережу Wi-Fi та керувати своїм пристроєм для читання. Але під "
-"час використання цього модуля майте на увазі такі моменти:"
+"доступ через мережу Wi-Fi та керувати своїм пристроєм для читання. Приклад "
+"використання цього модуля можна прочитати на<a href=\"https://"
+"www.mobileread.com/forums/showthread.php?t=359837\">форумі MobileRead</a> "
+"(англійською мовою)."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:7110-6
 msgid "But be aware of these points when using this plugin:"
@@ -16429,23 +16389,20 @@ msgid ""
 msgstr ""
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ol.li:7125-7
-#, fuzzy
-#| msgid "Go to <span class=\"ui\">Gesture Manager</span> menu via:"
 msgid "Start <span class=\"ui\">HTTP Inspector server</span> on your device:"
-msgstr "Перейдіть до <span class=\"ui\">Менеджера жестів</span> таким чином:"
+msgstr ""
+"Запустіть на своєму пристрої <span class=\"ui\">сервер HTTP-інспектора</span>"
+":"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ol.li.div:7127-8
-#, fuzzy
-#| msgid ""
-#| "TOP MENU / <img class=\"img_inline\" src=\"pictures/top_tools.svg\" "
-#| "style=\"width:22px;\"> / More Tools / Battery Statistics"
 msgid ""
 "TOP MENU / <img class=\"img_inline\" src=\"pictures/top_tools.svg\" "
 "style=\"width:26px;\"> / More tools / KOReader HTTP Inspector / Start HTTP "
 "server"
 msgstr ""
 "ВЕРХНЄ МЕНЮ / <img class=\"img_inline\" src=\"pictures/top_tools.svg\" "
-"style=\"width:22px;\"> / Більше інструментів / Статистика батареї"
+"style=\"width:26px;\"> / Більше інструментів / HTTP-інспектор KOReader / "
+"Запустити HTTP-сервер"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ol.li:7130-7
 msgid ""
@@ -16478,13 +16435,12 @@ msgid ""
 msgstr ""
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:7143-6
-#, fuzzy
-#| msgid "User Interface Tips <span class=\"microns\"></span>"
 msgid ""
 "12.3 User Patches <span class=\"microns_warning\" title=\"Advanced "
 "topic\"></span>"
 msgstr ""
-"12.3 Поради щодо інтерфейсу користувача <span class=\"microns\"></span>"
+"12.3 Користувацькі латки <span class=\"microns_warning\" title=\"Тема "
+"поглибленого рівня\"></span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:7145-6
 msgid ""
@@ -16689,17 +16645,13 @@ msgid "To use this plugin, you have to first enable it by going to:"
 msgstr ""
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:7234-6
-#, fuzzy
-#| msgctxt "user_guide/en.html+html.body.div.div:4451-9"
-#| msgid ""
-#| "TOP MENU / <img class=\"img_inline\" src=\"pictures/top_tools.svg\" "
-#| "style=\"width:22px;\"> / More tools / Plugin management"
 msgid ""
 "TOP MENU / <img class=\"img_inline\" src=\"pictures/top_tools.svg\" "
 "style=\"width:26px;\"> / More tools / Plugin management / Perception expander"
 msgstr ""
 "ВЕРХНЄ МЕНЮ / <img class=\"img_inline\" src=\"pictures/top_tools.svg\" "
-"style=\"width:22px;\"> / Більше інструментів / Керування модулями"
+"style=\"width:22px;\"> / Більше інструментів / Керування модулями / "
+"Розширення сприйняття"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:7237-6
 msgctxt "user_guide/en.html+readingimprovements.p:28-0"
@@ -16707,16 +16659,12 @@ msgid "After enabling the plugin, you will have a new menu item here:"
 msgstr ""
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:7239-6
-#, fuzzy
-#| msgid ""
-#| "TOP MENU / <img class=\"img_inline\" src=\"pictures/top_document.svg\" "
-#| "style=\"width:26px;\"> / Style tweaks"
 msgid ""
 "TOP MENU / <img class=\"img_inline\" src=\"pictures/top_document.svg\" "
 "style=\"width:26px;\"> / Speed reading module - perception expander"
 msgstr ""
 "ВЕРХНЄ МЕНЮ / <img class=\"img_inline\" src=\"pictures/top_document.svg\" "
-"style=\"width:26px;\"> / Підлаштування стилів"
+"style=\"width:26px;\"> / Модуль швидкого читання"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:7242-6
 msgid ""
@@ -16728,7 +16676,7 @@ msgstr ""
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:7246-6
 msgid "2. FastReader Plugin"
-msgstr ""
+msgstr "2. Модуль FastReader"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:7248-6
 msgid ""
@@ -16745,17 +16693,13 @@ msgid "To use this plugin, you have to first enable it by going to:"
 msgstr ""
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:7253-6
-#, fuzzy
-#| msgctxt "user_guide/en.html+html.body.div.div:4451-9"
-#| msgid ""
-#| "TOP MENU / <img class=\"img_inline\" src=\"pictures/top_tools.svg\" "
-#| "style=\"width:22px;\"> / More tools / Plugin management"
 msgid ""
 "TOP MENU / <img class=\"img_inline\" src=\"pictures/top_tools.svg\" "
 "style=\"width:26px;\"> / More tools / Plugin management / FastReader"
 msgstr ""
 "ВЕРХНЄ МЕНЮ / <img class=\"img_inline\" src=\"pictures/top_tools.svg\" "
-"style=\"width:22px;\"> / Більше інструментів / Керування модулями"
+"style=\"width:26px;\"> / Більше інструментів / Керування модулями / "
+"FastReader"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:7256-6
 msgctxt "user_guide/en.html+readingimprovements.p:47-0"
@@ -16763,17 +16707,12 @@ msgid "After enabling the plugin, you will have a new menu item here:"
 msgstr ""
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:7258-6
-#, fuzzy
-#| msgctxt "user_guide/en.html+html.body.div.div:4451-9"
-#| msgid ""
-#| "TOP MENU / <img class=\"img_inline\" src=\"pictures/top_tools.svg\" "
-#| "style=\"width:22px;\"> / More tools / Plugin management"
 msgid ""
 "TOP MENU / <img class=\"img_inline\" src=\"pictures/top_tools.svg\" "
 "style=\"width:26px;\"> / More tools / FastReader"
 msgstr ""
 "ВЕРХНЄ МЕНЮ / <img class=\"img_inline\" src=\"pictures/top_tools.svg\" "
-"style=\"width:22px;\"> / Більше інструментів / Керування модулями"
+"style=\"width:26px;\"> / Більше інструментів / FastReader"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:7261-6
 msgid ""
@@ -17108,16 +17047,12 @@ msgid ""
 msgstr ""
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:7375-6
-#, fuzzy
-#| msgid ""
-#| "As we said above, you can toggle <span class=\"ui\">user style tweaks</"
-#| "span> from this menu location:"
 msgid ""
 "After taking your screenshot you can select <span class=\"ui\">Set as book "
 "cover</span> from the dialog."
 msgstr ""
-"Як сказано вище, перемкнути <span class=\"ui\">підлаштування стилів "
-"користувача</span> можна з цього меню:"
+"Після отримання знімка екрану в діалоговому вікні можна вибрати <span "
+"class=\"ui\">Зберегти як обкладинку книги</span>."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:7378-6
 msgid "You can remove the custom book cover from this menu:"
@@ -17152,22 +17087,17 @@ msgstr ""
 "class=\"ui\">Оглядачі файлів</span>."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:7389-6
-#, fuzzy
-#| msgid ""
-#| "<span class=\"label_red\">WARNING</span> Be very careful when using this "
-#| "<span class=\"ui\">Reset</span> dialog and be sure that only <span "
-#| "class=\"ui\">Custom cover image</span> item is checked otherwise you can "
-#| "reset everything related to your book accidentally."
 msgid ""
 "<span class=\"microns_warning\" title=\"Warning\"></span> Be very careful "
 "when using this <span class=\"ui\">Reset</span> dialog and be sure that only "
 "<span class=\"ui\">Custom cover image</span> item is checked otherwise you "
 "can reset everything related to your book accidentally."
 msgstr ""
-"<span class=\"label_red\">ПОПЕРЕДЖЕННЯ</span> Будьте дуже обережні "
-"використовуючи діалог <span class=\"ui\">Скинути</span> і переконайтеся, що "
-"позначений лише пункт <span class=\"ui\">Власна обкладинка</span>, інакше "
-"можете випадково скинути все пов'язане з цією книгою."
+"<span class=\"microns_warning\" title=\"Попередження\"></span> Будьте дуже "
+"обережні використовуючи діалог <span class=\"ui\">Скинути</span> і "
+"переконайтеся, що позначений лише пункт <span class=\"ui\">Власна "
+"обкладинка</span>, інакше можете випадково скинути все пов'язане з цією "
+"книгою."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:7394-6
 msgctxt "user_guide/en.html:tip-disablelinks"
@@ -17582,12 +17512,6 @@ msgid "15 TROUBLESHOOTING"
 msgstr "15 УСУНЕННЯ НЕСПРАВНОСТЕЙ"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:7512-6
-#, fuzzy
-#| msgid ""
-#| "If you can't find a solution to your problem in this guide, you can open "
-#| "an issue about it on the project's <b>GitHub</b> page or make a post in "
-#| "the KOReader section of the <b>Mobileread</b> forum. Please see the <a "
-#| "href=\"#L1-reachus\">last section</a> of this guide for details."
 msgid ""
 "If you can't find a solution to your problem in this guide, you can open an "
 "issue about it on the project's <b>GitHub</b> page or make a post in the "
@@ -17598,7 +17522,8 @@ msgstr ""
 "Якщо ви не знайшли вирішення своєї проблеми в цьому посібнику, можна "
 "відкрити запит на її вирішення на сторінці проєкту на <b>GitHub</b> або "
 "створити допис у розділі KOReader на форумі <b>Mobileread</b>. Деталі "
-"читайте в <a href=\"#L1-reachus\">останньому розділі</a> цього посібника."
+"читайте в розділі «<a class=\"internalink\" href=\"#L1-reachus\">Зв'язок з "
+"нами</a>» цього посібника."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ul.li:7519-1
 #, fuzzy
@@ -17776,16 +17701,11 @@ msgid ""
 msgstr ""
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:7572-6
-#, fuzzy
-#| msgid ""
-#| "Reasons mentioned above is generally valid if only some of your books are "
-#| "slow. If all of your books are slow, your problem might be device related:"
 msgid ""
 "If <b>all of your books are slow</b>, your problem might be device related:"
 msgstr ""
-"Описані вище причини зазвичай актуальні, якщо повільні тільки деякі книги. "
-"Якщо робота з усіма книгами повільна, проблема може бути пов'язана з "
-"пристроєм:"
+"Якщо <b>усі ваші книги працюють повільно</b>, проблема може бути пов'язаною "
+"з пристроєм:"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ul.li:7575-7
 msgid "Very slow CPU or low RAM."
