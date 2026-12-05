@@ -5339,17 +5339,17 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 
 					<div class="L3-Smaller-heading" data-jump>Усунення несправностей профілю</div>
 
-					<p>Profiles are auto-executed with a tiny delay to avoid interference with other operations/events of KOReader. But in some cases like <b>closing a document</b>, profile has to be executed instantly to be able to perform its actions.</p>
+					<p>Профілі автоматично виконуються з незначною затримкою, щоб уникнути перешкоджання іншим операціям/подіям KOReader'а. Однак, у певних випадках (на зразок <b>закриття документа</b>) профілі повинні бути виконані негайно, щоб виконати свої дії.</p>
 
 					<p>Цю функцію можна увімкнути тут:</p>
 
 					<div class="menu-breadcrumbs">ВЕРХНЄ МЕНЮ / <img class="img_inline" src="pictures/top_tools.svg" style="width:26px;"> / Профілі / «Назва вашого профілю» / Виконувати автоматично / Виконати негайно</div>
 
-					<p>When you enable this option, for example on a profile with the trigger <span class="ui">on book closing</span>, your profile will be executed <b>before</b> the document is closed. This running order is necessary for proper execution in this case.</p>
+					<p>При увімкненні цієї функції, наприклад, у профілі з перемикачем <span class="ui">при закритті книги</span>, профіль буде виконаний <b>перед</b> закриттям документа. Цей порядок виконання є необхідним для правильного виконання у саме таких випадках.</p>
 
-					<p>Whenever you enable <span class="ui">Auto-execute</span> for a profile, we suggest enabling this <span class="ui">Execute promptly</span> option too. If you observe that your profile is not working correctly, then you can try disabling this option.</p>
+					<p>Щоразу при увімкненні <span class="ui">автовиконання</span> для профілю, ми радимо увімкнути також функцію <span class="ui">Виконати негайно</span>. Якщо профіль не працює коректно, тоді цю функцію можна вимкнути.</p>
 
-					<div class="warning"><span class="microns_warning" title="Warning"></span> This setting may also cause (unknown) issues, because the number of action combinations in a profile is almost infinite and we don't know how they might interact. This is why it doesn't come enabled by <b>default</b>.</div>
+					<div class="warning"><span class="microns_warning" title="Попередження"></span> Це налаштування також може призвести до (невідомих) проблем, оскільки кількість комбінацій дій у профілі є майже необмеженою і ми не знаємо як вони можуть взаємодіяти. Ось чому функція <b>типово</b> не увімкнена.</div>
 
 					<div class="L3-Smaller-heading">Технічні деталі Профілів та Швидкого меню <span class="microns_warning" title="Тема поглибленого рівня"></span></div>
 
@@ -5415,7 +5415,7 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 						Їх можна завантажити <a href="https://github.com/koreader/contrib">з цієї сторінки</a>. Зазвичай, щоб встановити такий модуль, потрібно завантажити його теку з файлами і скопіювати до теки <span class="ui">/koreader/plugins</span> на своєму пристрої. Проте, спершу ознайомтеся з сторінкою модуля, бо там можуть бути додаткові інструкції.
 					</p>
 
-					<div class="L3-Smaller-heading">External <span class="microns_warning" title="Advanced topic"></span></div>
+					<div class="L3-Smaller-heading">Зовнішні <span class="microns_warning" title="Тема поглибленого рівня"></span></div>
 					<p>Це модулі, які розробляються повністю незалежно від команди розробників KOReader.</p>
 
 					<ul>
@@ -5427,9 +5427,9 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 					<p>Кілька відомих прикладів зовнішніх модулів та посилання на їхні сторінки на GitHub:</p>
 					<ul>
 						<li>
-							AI plugins that allow you to use cloud or local models to interact with the text you are reading:
+							Модулі ШІ, які дозволяють використовувати хмарні та локальні моделі для взаємодії з текстом, який ви читаєте:
 							<ol>
-								<li><a href="https://github.com/zeeyado/koassistant.koplugin" data-jump>KOAssistant plugin:</a> A very powerful and customizable AI plugin. You can translate/explain text, compare books/articles etc. by creating custom actions with additional contexts and instructions. Supports local models running on your computer via <b>Ollama</b> compatibility. Very detailed instructions are in the linked GitHub page of the plugin.</li>
+								<li><a href="https://github.com/zeeyado/koassistant.koplugin" data-jump>Модуль KOAssistant.</a> Дуже потужний модуль ШІ, який гнучко налаштовується. Дозволяє перекладати і пояснювати текст, порівнювати книги, статті тощо шляхом створення власних дій з додатковими контекстами та інструкціями. Підтримує локальні моделі, які працюють на вашому комп'ютері за допомогою сумісності <b>Ollama</b>. Дуже детальні інструкції наявні на сторінці модуля на GitHub.</li>
 
 								<li><a href="https://github.com/omer-faruq/assistant.koplugin">Assistant: AI Helper</a> – цей модуль можна використовувати, щоб спростити, пояснити, обговорити або перекласти іншими мовами. Він підтримує різні моделі ШІ та вбудовані/власні запити до них.</li>
 							</ol>
@@ -5443,23 +5443,23 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 					</ul>
 
 
-					<div class="L3-Smaller-heading">Finding more plugins</div>
+					<div class="L3-Smaller-heading">Знаходження інших модулів</div>
 
-										<p><span class="microns_warning"></span> We need to repeat that these external plugins are <b>not a part of</b> the KOReader project. So be careful when installing and using them.</p>
+										<p><span class="microns_warning"></span> Ми повторюємо, що зовнішні модулі <b>не є частиною</b> проєкту KOReader. Тож будьте обережні при їх встановленні й використанні.</p>
 
 					<p>Більше модулів на <span class="external">GitHub</span> за цими посиланнями:</p>
 					<ul>
 						<li><a href="https://github.com/search?q=koplugin&type=repositories">Це посилання</a> відкриває результати пошуку проєктів модулів KOReader.</li>
 
-						<li><a href="https://github.com/topics/koreader-plugin">This page</a> shows a list of repos with the <b>koreaderplugin</b> tag.</li>
+						<li><a href="https://github.com/topics/koreader-plugin">Ця сторінка</a> показує список репозиторіїв з теґом <b>koreaderplugin</b>.</li>
 					</ul>
 
-					<p>With the AI coding, number of KOReader plugin projects increased considerably, so it became much harder to decide which plugin to use. These curated lists of KOReader resources come handy when finding useful plugins:</p>
+					<p>З ШІ-кодингом кількість проєктів модулів KOReader постійно збільшується, тож стає все важче вирішити який модуль використовувати. При пошуку потрібних модулів стануть в нагоді ці відібрані списки ресурсів для KOReader:</p>
 					<ul>
-						<li><a href="https://github.com/jannick-holm/awesome-koreader">Awesome KOReader</a> repo
+						<li>Репозиторій <a href="https://github.com/jannick-holm/awesome-koreader">Awesome KOReader</a>
 						</li>
 
-						<li>Another <a href="https://github.com/ruiribeiro04/awesome-koreader">Awesome KOReader</a> repo
+						<li>Ще один репозиторій <a href="https://github.com/ruiribeiro04/awesome-koreader">Awesome KOReader</a>
 						</li>
 					</ul>
 
@@ -5519,7 +5519,7 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 						<b> OPDS </b> – дозволяє завантажувати книги з каталогів сайтів
 					</p>
 					<p>
-						<b> Perception expander </b> - Helps with using your peripheral vision to read faster. Explained in this section of the guide: <a class="internalink" href="#L2-fastreadingplugins">Plugins for Faster Reading</a>
+						<b> Розширення сприйняття </b> – допомагає з використанням вашого периферійного зору для швидшого читання. Роз'яснений у цьому розділі посібника: <a class="internalink" href="#L2-fastreadingplugins">Модулі для швидшого читання</a>
 					</p>
 					<p>
 						<b> Профілі </b> – дозволяє комбінувати декілька налаштувань, щоб створити профілі між якими можна перемикатися
@@ -5561,9 +5561,9 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 
 					<div class="L3-Smaller-heading">Керування е-читалкою з іншого пристрою – модуль HTTP Inspector <span class="microns_warning" title="Тема поглибленого рівня"></span></div>
 
-					<p>Цей модуль дозволяє керувати своїм пристроєм з іншого пристрою через Wi-Fi. Він працює, запускаючи на пристрої простий HTTP-сервер, який обслуговує сторінку з елементами керування KOReader. До цієї сторінки можна отримати доступ через мережу Wi-Fi та керувати своїм пристроєм для читання. Приклад використання цього модуля можна прочитати на<a href="https://www.mobileread.com/forums/showthread.php?t=359837">форумі MobileRead</a> (англійською мовою).</p>
+					<p>Цей модуль дозволяє керувати своїм пристроєм з іншого пристрою через Wi-Fi. Він працює, запускаючи на пристрої простий HTTP-сервер, який обслуговує сторінку з елементами керування KOReader. До цієї сторінки можна отримати доступ через мережу Wi-Fi та керувати своїм пристроєм для читання. Приклад використання цього модуля можна прочитати на <a href="https://www.mobileread.com/forums/showthread.php?t=359837">форумі MobileRead</a> (англійською мовою).</p>
 
-					<p>But be aware of these points when using this plugin:</p>
+					<p>При використанні даного модуля майте на увазі такі моменти:</p>
 
 					<ul>
 						<li>Це експериментальний модуль, тож <b>використовуйте його на власний ризик</b></li>
@@ -5573,22 +5573,22 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 
 					<p></p>
 
-					<p>To see what you can control remotely using the <b>HTTP Inspector</b> plugin:</p>
+					<p>Щоб побачити, чим можна віддалено керувати за допомогою модуля <b>HTTP-інспектор</b>:</p>
 
 					<ol>
 						<li>Запустіть на своєму пристрої <span class="ui">сервер HTTP-інспектора</span>:
 							<div class="menu-breadcrumbs">ВЕРХНЄ МЕНЮ / <img class="img_inline" src="pictures/top_tools.svg" style="width:26px;"> / Більше інструментів / HTTP-інспектор KOReader / Запустити HTTP-сервер</div></li>
 
-						<li>Open this page <b>http://your-ereader-IP:8080/koreader/event</b> on a device that is connected to the same network as your e-reader</li>
+						<li>Відкрийте сторінку <b>http://IP-адреса_вашої_е-читалки:8080/koreader/event</b> на пристрої, під'єднаному до тієї ж мережі, що й е-читалка</li>
 					</ol>
 
-					<p>Your list will populate depending on the installed plugins and user patches.</p>
+					<p>Список заповниться залежно від встановлених модулів і користувацьких латок.</p>
 
-					<div class="L3-Smaller-heading" data-jump>Kompanion - KOReader Companion App</div>
+					<div class="L3-Smaller-heading" data-jump>Kompanion – додаток-компаньйон для KOReader</div>
 
-					<p>This is an Android application that allows you to control your KOReader from an Android OS device on the same network. It uses the <span class="ui">KOReader HTTP Inspector</span> plugin to communicate with KOReader. You can remotely perform many actions like turning pages, entering text, adjusting screen light, activating profiles.</p>
+					<p>Це додаток для Android, який дозволяє контролювати KOReader з пристроїв з ОС Android, що знаходяться в тій же мережі. Для зв'язку з KOReader він використовує модуль <span class="ui">KOReader HTTP-інспектор</span>. За допомогою нього можна віддалено виконувати багато дій, наприклад перегортати сторінки, вписувати текст, пристосовувати підсвічування екрану, активувати профілі.</p>
 
-					<p>You can see the instructions and download the app from its project page: <a href="https://github.com/adpa1013/kompanion">KOReader Companion App</a></p>
+					<p>Прочитати докладну інструкцію та завантажити додаток можна з цієї сторінки проєкту на GitHub: <a href="https://github.com/adpa1013/kompanion">Kompanion</a></p>
 
 					<div class="L2-Sub-heading" id="L2-userpatches">12.3 Користувацькі латки <span class="microns_warning" title="Тема поглибленого рівня"></span></div>
 
@@ -5627,7 +5627,7 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 
 					<p>Якщо виникають будь-які проблеми з латками, щоб повернутися до попереднього стану програми необхідно просто видалити файл латки.</p>
 
-					<div class="tip"><span class="microns_tip" title="Useful tip"></span> <span class="external">Deepwiki</span> is an AI powered service which creates architectural overviews and flow diagrams from <span class="external">GitHub</span> repositories. You can access the created documentation for KOReader <a href="https://deepwiki.com/koreader/koreader">here</a>. Please note that, this documentation <b>is not</b> created by KOReader developers, but our devs rate it as useful. This can be a good starting point for understanding how KOReader's code is organized, if you want to contribute to the project.</div>
+					<div class="tip"><span class="microns_tip" title="Корисна порада"></span> <span class="external">Deepwiki</span> є сервісом на базі ШІ, який створює архітектурні огляди і діаграми потоків з репозиторіїв <span class="external">GitHub</span>. <a href="https://deepwiki.com/koreader/koreader">На цій сторінці</a> можна побачити документацію, створену для KOReader. Майте на увазі, що ця документація <b>не створена</b> розробниками KOReader, але розробники оцінюють її як корисну. Якщо ви бажаєте зробити свій внесок до проєкту, це може бути хорошою відправною точкою для розуміння того, як організований код KOReader.</div>
 
 					</section>
 
@@ -5635,56 +5635,56 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 
 					<section id="readingimprovements">
 
-					<div class="L1-Chapter-heading" id="L1-readingimprovements" data-jump>13 READING IMPROVEMENTS</div>
+					<div class="L1-Chapter-heading" id="L1-readingimprovements" data-jump>13 ПОКРАЩЕННЯ ЧИТАННЯ</div>
 
-					<p>In this section we will first explain two KOreader plugins that might improve your reading speed. Then we will list some fonts that can improve your reading speed and comprehension.</p>
+					<p>У цьому розділі спершу буде роз'яснено два модулі KOReader, які можуть збільшити швидкість читання. Після цього буде подано деякі шрифти, які можуть допомогти пришвидшити читання і сприйняття.</p>
 
-					<div class="L2-Sub-heading" id="L2-fastreadingplugins" data-jump>13.1 Plugins for Faster Reading</div>
+					<div class="L2-Sub-heading" id="L2-fastreadingplugins" data-jump>13.1 Модулі для швидшого читання</div>
 
-					<div class="L3-Smaller-heading">1. Perception Expander plugin</div>
+					<div class="L3-Smaller-heading">1. Модуль «Розширення сприйняття»</div>
 
-					<p>When you enable, this plugin adds two vertical lines to the reading area, near the left and right edges as you can see in the image below. These lines serve as the start/end markers for your eyes, when reading a line from your book. Working principle of this plugin is based on the fact that, you don't really need to look at the first and last words of a line directly, because with some practice you can perceive them with your peripheral vision.</p>
+					<p>Після увімкнення, цей модуль додає до області читання два вертикальні рядки біля правого і лівого країв, як показано на зображенні нижче. Під час читання рядка у книзі ці лінії слугують маркерами початку та кінця для ваших очей. Принцип роботи цього модуля базується на тому факті, що насправді вам не потрібно дивитися прямо на перше й останнє слова у рядку, оскільки після певної практики ви можете сприймати їх периферійним зором.</p>
 
 					<img loading="lazy" src="pictures/perception_expander.png" style="width:80%;">
 
 					<ul>
-						<li><b>Vertical gray lines:</b> Perception expander indicators</li>
-						<li><b>Red line:</b> Your eyes following the text normally</li>
-						<li><b>Blue line:</b> Your eyes jumping between the indicators (shorter distance)</li>
+						<li><b>Вертикальні сірі лінії:</b> індикатори розширення сприйняття</li>
+						<li><b>Червона лінія:</b> напрямок, яким зазвичай рухаються ваші очі під час читання тексту</li>
+						<li><b>Синя лінія:</b> маршрут, яким рухаються ваші очі під час читання з використанням індикаторів (відстань коротша)</li>
 					</ul>
 
-					<p>To use this plugin, you have to first enable it by going to:</p>
+					<p>Щоб використовувати цей модуль, спершу потрібно увімкнути його, перейшовши до:</p>
 
 					<div class="menu-breadcrumbs">ВЕРХНЄ МЕНЮ / <img class="img_inline" src="pictures/top_tools.svg" style="width:22px;"> / Більше інструментів / Керування модулями / Розширення сприйняття</div>
 
-					<p>After enabling the plugin, you will have a new menu item here:</p>
+					<p>Після увімкнення модуля, з'явиться новий пункт меню тут:</p>
 
 					<div class="menu-breadcrumbs">ВЕРХНЄ МЕНЮ / <img class="img_inline" src="pictures/top_document.svg" style="width:26px;"> / Модуль швидкого читання</div>
 
-					<p>You can toggle the <b>expander lines</b> from this menu and also configure the indicators according to your liking and peripheral vision skill level. You can watch the <b>Tim Ferriss</b> video that inspired this plugin <a href="https://youtu.be/jeOHqI9SqOI">here</a>.</p>
+					<p>З цього меню можна перемикати <b>лінії розширення</b>, а також налаштувати індикатори відповідно до своїх вподобань і рівня навичок периферійного зору. <a href="https://youtu.be/jeOHqI9SqOI">Тут</a> можна подивитися відео від <b>Тіма Ферріса (Tim Ferriss)</b>, яке надихнуло на створення даного модуля.</p>
 
 					<div class="L3-Smaller-heading">2. Модуль FastReader</div>
 
-					<p>This plugin is a <b>RSVP (Rapid Serial Visual Presentation)</b> reader. This technique is based on flashing the word(s) at the center of the screen quickly. Your eyes don't need to move when reading like this so the reading speed can be faster. And if you improve the skill, you can perceive more than one word at once, which further increases the reading speed.</p>
+					<p>Цей модуль базується на техніці <b>RSVP (Rapid Serial Visual Presentation / швидке послідовне візуальне представлення)</b>. Дана техніка базується на швидкому показі слів у центрі екрану. При такому читання немає потреби рухати очима, тож швидкість читання може збільшуватися. Якщо натренувати таку навичку, можна сприймати більше одного слова за раз, що ще більше пришвидшує читання.</p>
 
-					<p>To use this plugin, you have to first enable it by going to:</p>
+					<p>Щоб використовувати цей модуль, спершу його потрібно увімкнути тут:</p>
 
 					<div class="menu-breadcrumbs">ВЕРХНЄ МЕНЮ / <img class="img_inline" src="pictures/top_tools.svg" style="width:26px;"> / Більше інструментів / Керування модулями / FastReader</div>
 
-					<p>After enabling the plugin, you will have a new menu item here:</p>
+					<p>Після увімкнення модуля, з'явиться новий пункт меню тут:</p>
 
 					<div class="menu-breadcrumbs">ВЕРХНЄ МЕНЮ / <img class="img_inline" src="pictures/top_tools.svg" style="width:26px;"> / Більше інструментів / FastReader</div>
 
-					<p>You can start the plugin from this menu and also configure the settings like:</p>
+					<p>З цього меню можна запустити модуль, а також налаштувати параметри на зразок цих:</p>
 
 					<ul>
-						<li><span class="ui">RSVP speed</span> - Flashing speed in WPM (words per minute)</li>
-						<li><span class="ui">Preview words</span> - How many words to show at once</li>
+						<li><span class="ui">Швидкість RSVP</span> – швидкість зміни слів у словах на хвилину (WPM – words per minute)</li>
+						<li><span class="ui">Показ слів</span> – скільки слів буде показуватися одночасно</li>
 					</ul>
 
-					<p>You can start using the plugin in <b>single word</b> and <b>low WPM (slower)</b> mode and increase them as you get better.</p>
+					<p>Почати використання модуля можна з режиму <b>одного слова</b> та <b>малої кількості слів на хвилину (повільніше)</b> і збільшувати їх по мірі покращення навички.</p>
 
-					<div class="L2-Sub-heading" id="L2-specialfonts" data-jump>13.2 Special Fonts</div>
+					<div class="L2-Sub-heading" id="L2-specialfonts" data-jump>13.2 Спеціальні шрифти</div>
 
 					<p>In this section we will show you some fonts that might improve your reading experience. These fonts are not an exclusive feature of KOReader, but we are including them here because sometimes our users ask about them in our issues and discussions.</p>
 
@@ -5737,7 +5737,7 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 <li><a href="#tip-switchdocuments">Швидке перемикання між документами</a></li>
 <li><a href="#tip-seewordcount">Кількість рядків/слів на сторінці</a></li>
 <li><a href="#tip-changebookcover">Зміна обкладинки книги</a></li>
-<li><a href="#tip-createwallpaper">Creating a sleep screen wallpaper from documents</a></li>
+<li><a href="#tip-createwallpaper">Створення шпалер для екрану сну з документів</a></li>
 <li><a href="#tip-disablelinks">Уникнення випадкових відкриттів посилань</a></li>
 <li><a href="#tip-midnightstatistics">Статистика читання після півночі</a></li>
 <li><a href="#tip-verticaltategaki">Reading vertically formatted books</a></li>
@@ -5759,9 +5759,9 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 
 					<p>Обкладинку книги можна змінити за допомогою цього меню:</p>
 
-					<div class="menu-breadcrumbs">TOP MENU / <img class="img_inline" src="pictures/top_hamburger.svg" style="width:22px;"> / Book information / (long-tap) Cover image: / Set custom</div>
+					<div class="menu-breadcrumbs">ВЕРХНЄ МЕНЮ / <img class="img_inline" src="pictures/top_hamburger.svg" style="width:22px;"> / Відомості про книгу / (затисніть) Зображення обкладинки: / Вказати власну</div>
 
-					<div class="L3-Smaller-heading" id="tip-createwallpaper">Creating a sleep screen wallpaper from documents</div>
+					<div class="L3-Smaller-heading" id="tip-createwallpaper">Створення шпалер для екрану сну з документів</div>
 					<p>Деякі книги не містять правильних обкладинок. Або обкладинка може знаходитися на другій сторінці книги, через що вона не відображається як слід. Також обкладинка може бути непридатна для відображення на екрані з е-чорнилами (занадто світла чи темна). Або ж ви просто бажаєте призначити якесь зображення з книги в якості її обкладинки.</p>
 
 					<p>In situations like this you can quickly take a screenshot and set it as the current book’s cover. There are two screenshot gestures depending on where you are:</p>
@@ -5889,7 +5889,7 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 <li><a href="#ts-slowbook">Моя книга повільна</a></li>
 <li><a href="#ts-ghostingpageturn">Сліди від попередньої сторінки при перегортанні</a></li>
 <li><a href="#ts-ghostingsleepscreen">Ghosting on sleep screen</a></li>
-<li><a href="#ts-progresssync">Progress Sync problems</a></li>
+<li><a href="#ts-progresssync">Проблеми з синхронізацією поступу</a></li>
 <li><a href="#ts-sleepcover">Проблема з переведенням пристрою в режим сну чи пробудження обкладинкою</a></li>
 <li><a href="#ts-tapmisrecognition">Іноді програма реагує на мої дотики як на довгі дотики чи подвійні дотики</a></li>
 <li><a href="#ts-cantwritetosd">KOReader не може записувати на SD-карту</a></li>
@@ -5910,9 +5910,9 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 
 					<p>But if you are sure that your battery is healthy and drain happens only in KOReader, cause might be:</p>
 					<ul>
-						<li>A problematic firmware update</li>
-						<li>A third-party plugin</li>
-						<li>A user patch</li>
+						<li>Проблемне оновлення прошивки</li>
+						<li>Сторонній модуль</li>
+						<li>Користувацька латка</li>
 					</ul>
 
 					<p>These are the steps to follow if you have a drain problem:</p>
@@ -5960,7 +5960,7 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 					<div class="menu-breadcrumbs">TOP MENU / <img class="img_inline" src="pictures/gear.svg" style="width:22px;"> / Screen / E-ink settings / Sleep screen anti-ghosting redraws</div>
 
 
-					<div class="L3-Smaller-heading" id="ts-progresssync">Progress Sync problems</div>
+					<div class="L3-Smaller-heading" id="ts-progresssync">Проблеми з синхронізацією поступу</div>
 
 					<p>
 						Це може бути спричинено функцією <span class="ui">Записати виділене у PDF</span> в KOReader, якщо функція увімкнена. Збереження виділеного фрагмента в PDF змінить файл, тому синхронізація не вдасться. Якщо плануєте використовувати обидві функції, у налаштуваннях модуля <span class="ui">Синхронізація поступу</span> змініть <span class="ui">Метод зіставлення документів</span> на <span class="ui">Назва файлу</span> замість стандартного зіставлення <span class="ui">Двійковий</span>:
@@ -6024,9 +6024,9 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 					<p>If you want to completely reset KOReader to its factory defaults, you should delete this directory manually. When you start KOReader after deleting this directory, it will be automatically re-created with the <b>default settings</b>.</p>
 
 
-					<div class="L3-Smaller-heading" id="ts-disableads" data-jump>Disabling ads on Amazon Kindle devices</div>
+					<div class="L3-Smaller-heading" id="ts-disableads" data-jump>Вимкнення реклами на пристроях Amazon Kindle</div>
 
-					<p>This is technically possible, but unfortunately we can't change the <b>default sleep screen behavior</b> on these readers. Because this might trigger a negative reaction from Amazon, which might lock down the Kindle ecosystem (no more KOReader for Kindles) or even endanger the whole project (no more KOReader). For further info, you can check this discussion with our developers <a href="https://github.com/koreader/koreader/issues/14098">here</a>. Our stance is in line with the <b>MobileRead</b> forums' stance which you can read <a href="https://www.mobileread.com/forums/showthread.php?t=200942">here</a>.</p>
+					<p>Це технічно можливо, але, на жаль, ми не можемо змінити <b>поведінку типового екрану сну</b> на цих е-читалках. Оскільки це може спричинити негативну реакцію від Amazon, який може закрити екосистему Kindle (і більше не буде KOReader для Kindle) або навіть загрожувати цілому проєкту (і більше не буде KOReader). Більше інформації можна дізнатися прочитавши дискусію з розробниками програми <a href="https://github.com/koreader/koreader/issues/14098">тут</a>. Наша позиція відповідає позиції форумів <b>MobileRead</b>, яку можна прочитати <a href="https://www.mobileread.com/forums/showthread.php?t=200942">тут</a>.</p>
 
 					<div class="L3-Smaller-heading" id="ts-publishernumbers">Я бачу маленькі цифри збоку, коли читаю книгу</div>
 					<p>Ці малі цифри називаються <b>номерами сторінок видавця</b>. Якщо коротко, то це справжні номери сторінок з друкованої версії книги. Докладніше про них читайте у розділі <a class="internalink" href="#L2-pagenumbering">Нумерація сторінок</a> цього посібника.</p>
