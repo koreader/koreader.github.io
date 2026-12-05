@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-04 19:56+0000\n"
-"PO-Revision-Date: 2026-12-04 19:53+0000\n"
+"PO-Revision-Date: 2026-12-05 10:24+0000\n"
 "Last-Translator: Vitalii <stopchan@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Ukrainian <https://hosted.weblate.org/projects/koreader/user-"
 "guide/uk/>\n"
@@ -15695,6 +15695,10 @@ msgid ""
 "document</b>, profile has to be executed instantly to be able to perform its "
 "actions."
 msgstr ""
+"Профілі автоматично виконуються з незначною затримкою, щоб уникнути "
+"перешкоджання іншим операціям/подіям KOReader'а. Однак, у певних випадках "
+"(на зразок <b>закриття документа</b>) профілі повинні бути виконані негайно, "
+"щоб виконати свої дії."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:6757-6
 msgid "You can enable this instant execution option from:"
@@ -15717,6 +15721,10 @@ msgid ""
 "<b>before</b> the document is closed. This running order is necessary for "
 "proper execution in this case."
 msgstr ""
+"При увімкненні цієї функції, наприклад, у профілі з перемикачем <span "
+"class=\"ui\">при закритті книги</span>, профіль буде виконаний <b>перед</b> "
+"закриттям документа. Цей порядок виконання є необхідним для правильного "
+"виконання у саме таких випадках."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:6765-6
 msgid ""
@@ -15725,6 +15733,9 @@ msgid ""
 "If you observe that your profile is not working correctly, then you can try "
 "disabling this option."
 msgstr ""
+"Щоразу при увімкненні <span class=\"ui\">автовиконання</span> для профілю, "
+"ми радимо увімкнути також функцію <span class=\"ui\">Виконати негайно</span>"
+". Якщо профіль не працює коректно, тоді цю функцію можна вимкнути."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:6769-6
 msgid ""
@@ -15733,6 +15744,10 @@ msgid ""
 "profile is almost infinite and we don't know how they might interact. This "
 "is why it doesn't come enabled by <b>default</b>."
 msgstr ""
+"<span class=\"microns_warning\" title=\"Попередження\"></span> Це "
+"налаштування також може призвести до (невідомих) проблем, оскільки кількість "
+"комбінацій дій у профілі є майже необмеженою і ми не знаємо як вони можуть "
+"взаємодіяти. Ось чому функція <b>типово</b> не увімкнена."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:6772-6
 msgid ""
@@ -15926,6 +15941,8 @@ msgstr ""
 msgid ""
 "External <span class=\"microns_warning\" title=\"Advanced topic\"></span>"
 msgstr ""
+"Зовнішні <span class=\"microns_warning\" title=\"Тема поглибленого рівня\">"
+"</span>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:6852-6
 msgid ""
@@ -15969,6 +15986,8 @@ msgid ""
 "AI plugins that allow you to use cloud or local models to interact with the "
 "text you are reading:"
 msgstr ""
+"Модулі ШІ, які дозволяють використовувати хмарні та локальні моделі для "
+"взаємодії з текстом, який ви читаєте:"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ul.li.ol.li:6867-9
 msgid ""
@@ -15979,6 +15998,13 @@ msgid ""
 "running on your computer via <b>Ollama</b> compatibility. Very detailed "
 "instructions are in the linked GitHub page of the plugin."
 msgstr ""
+"<a href=\"https://github.com/zeeyado/koassistant.koplugin\" data-jump>Модуль "
+"KOAssistant.</a> Дуже потужний модуль ШІ, який гнучко налаштовується. "
+"Дозволяє перекладати і пояснювати текст, порівнювати книги, статті тощо "
+"шляхом створення власних дій з додатковими контекстами та інструкціями. "
+"Підтримує локальні моделі, які працюють на вашому комп'ютері за допомогою "
+"сумісності <b>Ollama</b>. Дуже детальні інструкції наявні на сторінці модуля "
+"на GitHub."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ul.li.ol.li:6871-9
 msgid ""
@@ -16030,7 +16056,7 @@ msgstr ""
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:6890-6
 msgid "Finding more plugins"
-msgstr ""
+msgstr "Знаходження інших модулів"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:6892-11
 msgid ""
@@ -16038,6 +16064,9 @@ msgid ""
 "external plugins are <b>not a part of</b> the KOReader project. So be "
 "careful when installing and using them."
 msgstr ""
+"<span class=\"microns_warning\"></span> Ми повторюємо, що зовнішні модулі "
+"<b>не є частиною</b> проєкту KOReader. Тож будьте обережні при їх "
+"встановленні й використанні."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:6895-6
 msgid ""
@@ -16059,6 +16088,8 @@ msgid ""
 "<a href=\"https://github.com/topics/koreader-plugin\">This page</a> shows a "
 "list of repos with the <b>koreaderplugin</b> tag."
 msgstr ""
+"<a href=\"https://github.com/topics/koreader-plugin\">Ця сторінка</a> "
+"показує список репозиторіїв з теґом <b>koreaderplugin</b>."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:6904-6
 msgid ""
@@ -16066,18 +16097,25 @@ msgid ""
 "considerably, so it became much harder to decide which plugin to use. These "
 "curated lists of KOReader resources come handy when finding useful plugins:"
 msgstr ""
+"З ШІ-кодингом кількість проєктів модулів KOReader постійно збільшується, тож "
+"стає все важче вирішити який модуль використовувати. При пошуку потрібних "
+"модулів стануть в нагоді ці відібрані списки ресурсів для KOReader:"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ul.li:6906-7
 msgid ""
 "<a href=\"https://github.com/jannick-holm/awesome-koreader\">Awesome "
 "KOReader</a> repo"
 msgstr ""
+"Репозиторій <a href=\"https://github.com/jannick-holm/awesome-koreader\">"
+"Awesome KOReader</a>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ul.li:6909-7
 msgid ""
 "Another <a href=\"https://github.com/ruiribeiro04/awesome-koreader\">Awesome "
 "KOReader</a> repo"
 msgstr ""
+"Ще один репозиторій <a href=\"https://github.com/ruiribeiro04/awesome-"
+"koreader\">Awesome KOReader</a>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:6914-6
 msgctxt "user_guide/en.html:L2-pluginslist"
@@ -16230,6 +16268,10 @@ msgid ""
 "class=\"internalink\" href=\"#L2-fastreadingplugins\">Plugins for Faster "
 "Reading</a>"
 msgstr ""
+"<b> Розширення сприйняття </b> – допомагає з використанням вашого "
+"периферійного зору для швидшого читання. Роз'яснений у цьому розділі "
+"посібника: <a class=\"internalink\" href=\"#L2-fastreadingplugins\">Модулі "
+"для швидшого читання</a>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:7028-6
 msgid ""
@@ -16363,13 +16405,13 @@ msgstr ""
 "Він працює, запускаючи на пристрої простий HTTP-сервер, який обслуговує "
 "сторінку з елементами керування KOReader. До цієї сторінки можна отримати "
 "доступ через мережу Wi-Fi та керувати своїм пристроєм для читання. Приклад "
-"використання цього модуля можна прочитати на<a href=\"https://"
+"використання цього модуля можна прочитати на <a href=\"https://"
 "www.mobileread.com/forums/showthread.php?t=359837\">форумі MobileRead</a> "
 "(англійською мовою)."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:7110-6
 msgid "But be aware of these points when using this plugin:"
-msgstr ""
+msgstr "При використанні даного модуля майте на увазі такі моменти:"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ul.li:7113-7
 msgid "This is an experimental plugin so <b>use this at your own risk</b>"
@@ -16396,6 +16438,8 @@ msgstr ""
 msgid ""
 "To see what you can control remotely using the <b>HTTP Inspector</b> plugin:"
 msgstr ""
+"Щоб побачити, чим можна віддалено керувати за допомогою модуля <b>HTTP-"
+"інспектор</b>:"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ol.li:7125-7
 msgid "Start <span class=\"ui\">HTTP Inspector server</span> on your device:"
@@ -16418,15 +16462,18 @@ msgid ""
 "Open this page <b>http://your-ereader-IP:8080/koreader/event</b> on a device "
 "that is connected to the same network as your e-reader"
 msgstr ""
+"Відкрийте сторінку <b>http://IP-адреса_вашої_е-читалки:8080/koreader/event</"
+"b> на пристрої, під'єднаному до тієї ж мережі, що й е-читалка"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:7134-6
 msgid ""
 "Your list will populate depending on the installed plugins and user patches."
 msgstr ""
+"Список заповниться залежно від встановлених модулів і користувацьких латок."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:7136-6
 msgid "Kompanion - KOReader Companion App"
-msgstr ""
+msgstr "Kompanion – додаток-компаньйон для KOReader"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:7138-6
 msgid ""
@@ -16436,12 +16483,21 @@ msgid ""
 "KOReader. You can remotely perform many actions like turning pages, entering "
 "text, adjusting screen light, activating profiles."
 msgstr ""
+"Це додаток для Android, який дозволяє контролювати KOReader з пристроїв з ОС "
+"Android, що знаходяться в тій же мережі. Для зв'язку з KOReader він "
+"використовує модуль <span class=\"ui\">KOReader HTTP-інспектор</span>. За "
+"допомогою нього можна віддалено виконувати багато дій, наприклад перегортати "
+"сторінки, вписувати текст, пристосовувати підсвічування екрану, активувати "
+"профілі."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:7141-6
 msgid ""
 "You can see the instructions and download the app from its project page: <a "
 "href=\"https://github.com/adpa1013/kompanion\">KOReader Companion App</a>"
 msgstr ""
+"Прочитати докладну інструкцію та завантажити додаток можна з цієї сторінки "
+"проєкту на GitHub: <a href=\"https://github.com/adpa1013/kompanion\">"
+"Kompanion</a>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:7143-6
 msgid ""
@@ -16604,10 +16660,19 @@ msgid ""
 "a good starting point for understanding how KOReader's code is organized, if "
 "you want to contribute to the project."
 msgstr ""
+"<span class=\"microns_tip\" title=\"Корисна порада\"></span> <span "
+"class=\"external\">Deepwiki</span> є сервісом на базі ШІ, який створює "
+"архітектурні огляди і діаграми потоків з репозиторіїв <span "
+"class=\"external\">GitHub</span>. <a href=\"https://deepwiki.com/koreader/"
+"koreader\">На цій сторінці</a> можна побачити документацію, створену для "
+"KOReader. Майте на увазі, що ця документація <b>не створена</b> розробниками "
+"KOReader, але розробники оцінюють її як корисну. Якщо ви бажаєте зробити "
+"свій внесок до проєкту, це може бути хорошою відправною точкою для розуміння "
+"того, як організований код KOReader."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:7211-6
 msgid "13 READING IMPROVEMENTS"
-msgstr ""
+msgstr "13 ПОКРАЩЕННЯ ЧИТАННЯ"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:7213-6
 msgid ""
@@ -16615,15 +16680,18 @@ msgid ""
 "improve your reading speed. Then we will list some fonts that can improve "
 "your reading speed and comprehension."
 msgstr ""
+"У цьому розділі спершу буде роз'яснено два модулі KOReader, які можуть "
+"збільшити швидкість читання. Після цього буде подано деякі шрифти, які "
+"можуть допомогти пришвидшити читання і сприйняття."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:7215-6
 msgctxt "user_guide/en.html:L2-fastreadingplugins"
 msgid "13.1 Plugins for Faster Reading"
-msgstr ""
+msgstr "13.1 Модулі для швидшого читання"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:7217-6
 msgid "1. Perception Expander plugin"
-msgstr ""
+msgstr "1. Модуль «Розширення сприйняття»"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:7219-6
 msgid ""
@@ -16634,24 +16702,36 @@ msgid ""
 "really need to look at the first and last words of a line directly, because "
 "with some practice you can perceive them with your peripheral vision."
 msgstr ""
+"Після увімкнення, цей модуль додає до області читання два вертикальні рядки "
+"біля правого і лівого країв, як показано на зображенні нижче. Під час "
+"читання рядка у книзі ці лінії слугують маркерами початку та кінця для ваших "
+"очей. Принцип роботи цього модуля базується на тому факті, що насправді вам "
+"не потрібно дивитися прямо на перше й останнє слова у рядку, оскільки після "
+"певної практики ви можете сприймати їх периферійним зором."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ul.li:7224-7
 msgid "<b>Vertical gray lines:</b> Perception expander indicators"
-msgstr ""
+msgstr "<b>Вертикальні сірі лінії:</b> індикатори розширення сприйняття"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ul.li:7226-7
 msgid "<b>Red line:</b> Your eyes following the text normally"
 msgstr ""
+"<b>Червона лінія:</b> напрямок, яким зазвичай рухаються ваші очі під час "
+"читання тексту"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ul.li:7228-7
 msgid ""
 "<b>Blue line:</b> Your eyes jumping between the indicators (shorter distance)"
 msgstr ""
+"<b>Синя лінія:</b> маршрут, яким рухаються ваші очі під час читання з "
+"використанням індикаторів (відстань коротша)"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:7232-6
 msgctxt "user_guide/en.html+readingimprovements.p:23-0"
 msgid "To use this plugin, you have to first enable it by going to:"
 msgstr ""
+"Щоб використовувати цей модуль, спершу потрібно увімкнути його, перейшовши "
+"до:"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:7234-6
 msgid ""
@@ -16665,7 +16745,7 @@ msgstr ""
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:7237-6
 msgctxt "user_guide/en.html+readingimprovements.p:28-0"
 msgid "After enabling the plugin, you will have a new menu item here:"
-msgstr ""
+msgstr "Після увімкнення модуля, з'явиться новий пункт меню тут:"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:7239-6
 msgid ""
@@ -16682,6 +16762,10 @@ msgid ""
 "You can watch the <b>Tim Ferriss</b> video that inspired this plugin <a "
 "href=\"https://youtu.be/jeOHqI9SqOI\">here</a>."
 msgstr ""
+"З цього меню можна перемикати <b>лінії розширення</b>, а також налаштувати "
+"індикатори відповідно до своїх вподобань і рівня навичок периферійного зору. "
+"<a href=\"https://youtu.be/jeOHqI9SqOI\">Тут</a> можна подивитися відео від "
+"<b>Тіма Ферріса (Tim Ferriss)</b>, яке надихнуло на створення даного модуля."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:7246-6
 msgid "2. FastReader Plugin"
@@ -16695,11 +16779,17 @@ msgid ""
 "speed can be faster. And if you improve the skill, you can perceive more "
 "than one word at once, which further increases the reading speed."
 msgstr ""
+"Цей модуль базується на техніці <b>RSVP (Rapid Serial Visual Presentation / "
+"швидке послідовне візуальне представлення)</b>. Дана техніка базується на "
+"швидкому показі слів у центрі екрану. При такому читання немає потреби "
+"рухати очима, тож швидкість читання може збільшуватися. Якщо натренувати "
+"таку навичку, можна сприймати більше одного слова за раз, що ще більше "
+"пришвидшує читання."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:7251-6
 msgctxt "user_guide/en.html+readingimprovements.p:42-0"
 msgid "To use this plugin, you have to first enable it by going to:"
-msgstr ""
+msgstr "Щоб використовувати цей модуль, спершу його потрібно увімкнути тут:"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:7253-6
 msgid ""
@@ -16713,7 +16803,7 @@ msgstr ""
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:7256-6
 msgctxt "user_guide/en.html+readingimprovements.p:47-0"
 msgid "After enabling the plugin, you will have a new menu item here:"
-msgstr ""
+msgstr "Після увімкнення модуля, з'явиться новий пункт меню тут:"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:7258-6
 msgid ""
@@ -16727,30 +16817,37 @@ msgstr ""
 msgid ""
 "You can start the plugin from this menu and also configure the settings like:"
 msgstr ""
+"З цього меню можна запустити модуль, а також налаштувати параметри на зразок "
+"цих:"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ul.li:7264-7
 msgid ""
 "<span class=\"ui\">RSVP speed</span> - Flashing speed in WPM (words per "
 "minute)"
 msgstr ""
+"<span class=\"ui\">Швидкість RSVP</span> – швидкість зміни слів у словах на "
+"хвилину (WPM – words per minute)"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ul.li:7266-7
-#, fuzzy
-#| msgid "<span class=\"ui\">History</span> - List of books you opened"
 msgid ""
 "<span class=\"ui\">Preview words</span> - How many words to show at once"
-msgstr "<span class=\"ui\">Історія</span> – список книг, які ви відкривали"
+msgstr ""
+"<span class=\"ui\">Показ слів</span> – скільки слів буде показуватися "
+"одночасно"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:7270-6
 msgid ""
 "You can start using the plugin in <b>single word</b> and <b>low WPM "
 "(slower)</b> mode and increase them as you get better."
 msgstr ""
+"Почати використання модуля можна з режиму <b>одного слова</b> та <b>малої "
+"кількості слів на хвилину (повільніше)</b> і збільшувати їх по мірі "
+"покращення навички."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:7274-6
 msgctxt "user_guide/en.html:L2-specialfonts"
 msgid "13.2 Special Fonts"
-msgstr ""
+msgstr "13.2 Спеціальні шрифти"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:7276-6
 msgid ""
@@ -16788,7 +16885,7 @@ msgstr ""
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:7288-6
 msgid "B612"
-msgstr ""
+msgstr "B612"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:7289-6
 msgid ""
@@ -16902,7 +16999,7 @@ msgstr "Зміна обкладинки книги"
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ul.li:7328-1
 msgctxt "user_guide/en.html+tips.ul.li:10--5"
 msgid "Creating a sleep screen wallpaper from documents"
-msgstr ""
+msgstr "Створення шпалер для екрану сну з документів"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ul.li:7329-1
 msgctxt "user_guide/en.html+tips.ul.li:11--5"
@@ -16998,23 +17095,19 @@ msgid "You can change your book cover from this menu:"
 msgstr "Обкладинку книги можна змінити за допомогою цього меню:"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:7356-6
-#, fuzzy
-#| msgctxt "user_guide/en.html+html.body.div.div:4782-5"
-#| msgid ""
-#| "TOP MENU / <img class=\"img_inline\" src=\"pictures/top_hamburger.svg\" "
-#| "style=\"width:22px;\"> / Book information"
 msgid ""
 "TOP MENU / <img class=\"img_inline\" src=\"pictures/top_hamburger.svg\" "
 "style=\"width:22px;\"> / Book information / (long-tap) Cover image: / Set "
 "custom"
 msgstr ""
 "ВЕРХНЄ МЕНЮ / <img class=\"img_inline\" src=\"pictures/top_hamburger.svg\" "
-"style=\"width:22px;\"> / Відомості про книгу"
+"style=\"width:22px;\"> / Відомості про книгу / (затисніть) Зображення "
+"обкладинки: / Вказати власну"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:7359-6
 msgctxt "user_guide/en.html:tip-createwallpaper"
 msgid "Creating a sleep screen wallpaper from documents"
-msgstr ""
+msgstr "Створення шпалер для екрану сну з документів"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:7360-6
 msgid ""
@@ -17561,7 +17654,7 @@ msgstr "Вийти з заставки сну"
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ul.li:7523-1
 msgctxt "user_guide/en.html+troubleshooting.ul.li:15--5"
 msgid "Progress Sync problems"
-msgstr ""
+msgstr "Проблеми з синхронізацією поступу"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ul.li:7524-1
 msgctxt "user_guide/en.html+troubleshooting.ul.li:16--5"
@@ -17649,17 +17742,15 @@ msgstr ""
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ul.li:7544-7
 msgid "A problematic firmware update"
-msgstr ""
+msgstr "Проблемне оновлення прошивки"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ul.li:7545-7
 msgid "A third-party plugin"
-msgstr ""
+msgstr "Сторонній модуль"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ul.li:7546-7
-#, fuzzy
-#| msgid "User patches"
 msgid "A user patch"
-msgstr "Користувацькі латки"
+msgstr "Користувацька латка"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:7549-6
 msgid "These are the steps to follow if you have a drain problem:"
@@ -17848,7 +17939,7 @@ msgstr ""
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:7605-6
 msgctxt "user_guide/en.html:ts-progresssync"
 msgid "Progress Sync problems"
-msgstr ""
+msgstr "Проблеми з синхронізацією поступу"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:7607-6
 msgid ""
@@ -18071,7 +18162,7 @@ msgstr ""
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:7683-6
 msgctxt "user_guide/en.html:ts-disableads"
 msgid "Disabling ads on Amazon Kindle devices"
-msgstr ""
+msgstr "Вимкнення реклами на пристроях Amazon Kindle"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:7685-6
 msgid ""
@@ -18085,6 +18176,15 @@ msgid ""
 "stance which you can read <a href=\"https://www.mobileread.com/forums/"
 "showthread.php?t=200942\">here</a>."
 msgstr ""
+"Це технічно можливо, але, на жаль, ми не можемо змінити <b>поведінку "
+"типового екрану сну</b> на цих е-читалках. Оскільки це може спричинити "
+"негативну реакцію від Amazon, який може закрити екосистему Kindle (і більше "
+"не буде KOReader для Kindle) або навіть загрожувати цілому проєкту (і більше "
+"не буде KOReader). Більше інформації можна дізнатися прочитавши дискусію з "
+"розробниками програми <a href=\"https://github.com/koreader/koreader/issues/"
+"14098\">тут</a>. Наша позиція відповідає позиції форумів <b>MobileRead</b>, "
+"яку можна прочитати <a href=\"https://www.mobileread.com/forums/"
+"showthread.php?t=200942\">тут</a>."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:7689-6
 msgctxt "user_guide/en.html:ts-publishernumbers"
