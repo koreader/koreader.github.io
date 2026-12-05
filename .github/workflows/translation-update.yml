@@ -54,6 +54,14 @@ jobs:
             exit 1
           fi
 
+          # html2po does not yet attach translator comments to HTML attributes.
+          if [ "$(grep -c '^msgid "en"$' i18n/user_guide.pot)" -ne 1 ] ||
+             ! grep -Eq '^#: user_guide/en\.html%2Bhtml\[lang\]:[0-9]+-[0-9]+$' i18n/user_guide.pot; then
+            echo "Error: Could not identify the HTML language tag translation"
+            exit 1
+          fi
+          sed -i '/^msgid "en"$/i #. HTML language tag: use the language code (e.g. ar, ru, pt-BR), not the word for either English or the language. This also determines text direction.' i18n/user_guide.pot
+
       # - name: Update or create language PO files
       #   run: |
       #     # Find all existing PO files and update them with msgmerge
