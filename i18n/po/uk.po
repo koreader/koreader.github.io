@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-05 16:51+0000\n"
-"PO-Revision-Date: 2026-12-05 16:38+0000\n"
+"PO-Revision-Date: 2026-12-06 17:51+0000\n"
 "Last-Translator: Vitalii <stopchan@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Ukrainian <https://hosted.weblate.org/projects/koreader/user-"
 "guide/uk/>\n"
@@ -15320,7 +15320,7 @@ msgstr "-"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.table.tr.td:6610-8
 msgid "On exiting sleep screen"
-msgstr "Вийти з заставки сну"
+msgstr "При виході з заставки сну"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.table.tr.td.p:6611-8
 msgid "Run this profile every time device exits the sleep screen"
@@ -17182,18 +17182,25 @@ msgid ""
 "current book’s cover. There are two screenshot gestures depending on where "
 "you are:"
 msgstr ""
+"У ситуаціях, подібних до цієї, можна швидко зробити знімок екрану і "
+"встановити його як обкладинку поточної книги. Є два жести, залежно від того, "
+"де ви знаходитеся:"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ol.li:7365-7
 msgid ""
 "The default screenshot gesture <span class=\"ui\">long-diagonal swipe</span> "
 "if you are in <b>reader mode</b> and <b>file browser</b>"
 msgstr ""
+"Типовий жест створення знімка екрану – <span class=\"ui\">довге діагональне "
+"протягування</span> у <b>режимі читання</b> та <b>Оглядачі файлів</b>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ol.li:7369-7
 msgid ""
 "The alternative screenshot gesture <span class=\"ui\">two-finger large "
 "diagonal tap on corners</span> if you are in the <b>image viewer</b>"
 msgstr ""
+"Альтернативний жест – <span class=\"ui\">дотик двома пальцями у протилежних "
+"кутах по діагоналі</span> у <b>Переглядачі зображень</b>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:7373-6
 msgid ""
@@ -17201,6 +17208,9 @@ msgid ""
 "screenshot, so it will be cropped to exact size and aspect ratio of your "
 "device without stretching."
 msgstr ""
+"У <b>Переглядачі зображень</b> можна масштабувати і переміщувати зображення "
+"перед тим, як зробити знімок екрану, тож воно буде обрізане до розміру і "
+"співвідношення сторін екрану пристрою (без розтягування)."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:7375-6
 msgid ""
@@ -17330,7 +17340,7 @@ msgstr ""
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:7412-6
 msgctxt "user_guide/en.html:tip-verticaltategaki"
 msgid "Reading vertically formatted books"
-msgstr ""
+msgstr "Читання книг з вертикальним текстом"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:7414-6
 msgid ""
@@ -17339,6 +17349,10 @@ msgid ""
 "that can do this. It is basically a clone of KOReader with added vertical "
 "text rendering."
 msgstr ""
+"Наразі офіційний KOReader не підтримує візуалізацію книг, текст в яких "
+"розташований вертикально (татеґакі – 縦書き), але один з наших користувачів "
+"створив відгалуження програми, яке вміє це робити. Фактично, це клон "
+"KOReader, в який додана візуалізація вертикального тексту."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:7416-6
 msgid ""
@@ -17348,6 +17362,11 @@ msgid ""
 "languages. It can at least render Chinese too, according to the feedback "
 "from Chinese users."
 msgstr ""
+"<b>Японське вертикальне письмо</b> є основною метою створення даного "
+"відгалуження. Однак, оскільки там впроваджено підтримку <b>режиму тексту "
+"EPUB: вертикальний справа наліво</b> на рівні візуалізації двигуном, він "
+"також може працювати з іншими мовами з вертикальним письмом. Щонайменше, за "
+"відгуками китайських користувачів, він може візуалізувати китайські тексти."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:7420-6
 msgid ""
@@ -17356,6 +17375,10 @@ msgid ""
 "like they do in the official KOReader, so this replacement should be "
 "functionally equivalent."
 msgstr ""
+"Майте на увазі, що це відгалуження (не модуль чи користувацька латка), тож "
+"повністю заміняє оригінальний KOReader. Але звичайні книги з горизонтальним "
+"текстом поводяться практично так само, як і в офіційному KOReader, тож ця "
+"заміна має бути функціонально рівноцінною."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:7422-6
 msgid ""
@@ -17365,6 +17388,11 @@ msgid ""
 "repo is <a href=\"https://github.com/koreader/koreader/issues/11469\">here</"
 "a>."
 msgstr ""
+"Перейти на це відгалуження можна без видалення оригінального KOReader. "
+"Просто слідуйте інструкціям з <a href=\"https://github.com/m-tky/koreader-"
+"tategumi\">репозиторію</a> відгалуження. Дискусія щодо розробки ведеться у "
+"нашому репозиторії <a href=\"https://github.com/koreader/koreader/issues/"
+"11469\">тут</a>."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:7424-6
 msgid ""
@@ -17372,6 +17400,10 @@ msgid ""
 "use the fork's repo for vertical text related questions/issues, instead of "
 "the official KOReader repo."
 msgstr ""
+"<span class=\"microns_warning\"></span> Якщо бажаєте перейти на це "
+"відгалуження, будь ласка, для обговорення питань і зауважень, пов'язаних з "
+"вертикальним текстом, використовуйте репозиторій відгалуження, а не "
+"репозиторій оригінального KOReader."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:7426-6
 msgid "14.2 Device Tips"
@@ -17478,19 +17510,14 @@ msgid "And then enable this option:"
 msgstr "Потім увімкніть цю функцію:"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ol.li.div:7456-8
-#, fuzzy
-#| msgid ""
-#| "TOP MENU / <img class=\"img_inline\" src=\"pictures/gear.svg\" "
-#| "style=\"width:22px;\"> / Screen / Screensaver / Settings / Keep the "
-#| "screensaver on screen after wakeup / Until 'Exit screensaver' gesture"
 msgid ""
 "TOP MENU / <img class=\"img_inline\" src=\"pictures/gear.svg\" "
 "style=\"width:22px;\"> / Screen / Sleep screen / Postpone screen update "
 "after wake-up / Until 'Exit sleep screen' gesture"
 msgstr ""
 "ВЕРХНЄ МЕНЮ / <img class=\"img_inline\" src=\"pictures/gear.svg\" "
-"style=\"width:22px;\"> / Екран / Заставка екрану / Налаштування / Залишати "
-"заставку екрану після пробудження / До жесту «Вийти з заставки екрану»"
+"style=\"width:22px;\"> / Екран / Заставка в режимі сну / Відкласти оновлення "
+"екрану після пробудження/ До жесту «Вийти з заставки сну»"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:7460-6
 msgctxt "user_guide/en.html:tip-controlwithinspector"
@@ -17505,6 +17532,12 @@ msgid ""
 "KOReader. You can remotely perform many actions like turning pages, entering "
 "text, adjusting screen light, activating profiles."
 msgstr ""
+"За допомогою додатка Android з відкритим вихідним кодом, можна керувати "
+"своїм KOReader з пристрою на ОС Android, який знаходиться у тій же мережі. "
+"Для зв'язку з KOReader він використовує модуль <span class=\"ui\">KOReader "
+"HTTP-інспектор</span>. Віддалено можна виконувати багато дій, на зразок "
+"перегортання сторінок, вписування тексту, підлаштування підсвічування "
+"екрану, активування профілів."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:7465-6
 msgid ""
@@ -17512,6 +17545,9 @@ msgid ""
 "href=\"https://github.com/TomasDiLeo/"
 "koreader_pageturner_companion\">KOReader Page Turner Companion</a>"
 msgstr ""
+"Почитати інструкцію та завантажити додаток можна на сторінці проєкту: <a "
+"href=\"https://github.com/TomasDiLeo/koreader_pageturner_companion\">"
+"KOReader Page Turner Companion</a>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:7467-6
 msgctxt "user_guide/en.html:tip-autoscreendim"
@@ -17682,11 +17718,9 @@ msgstr ""
 "нами</a>» цього посібника."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ul.li:7519-1
-#, fuzzy
-#| msgid "Text indentation problems"
 msgctxt "user_guide/en.html+troubleshooting.ul.li:11--5"
 msgid "Battery drain problems"
-msgstr "Проблеми з відступами у тексті"
+msgstr "Проблеми з розряджанням акумулятора"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ul.li:7520-1
 msgctxt "user_guide/en.html+troubleshooting.ul.li:12--5"
@@ -17699,11 +17733,9 @@ msgid "Ghosting when turning pages"
 msgstr "Сліди від попередньої сторінки при перегортанні"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ul.li:7522-1
-#, fuzzy
-#| msgid "Exit sleep screen"
 msgctxt "user_guide/en.html+troubleshooting.ul.li:14--5"
 msgid "Ghosting on sleep screen"
-msgstr "Вийти з заставки сну"
+msgstr "Залишкові зображення на екрані сну"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ul.li:7523-1
 msgctxt "user_guide/en.html+troubleshooting.ul.li:15--5"
@@ -17733,11 +17765,9 @@ msgid "Backup your KOReader settings"
 msgstr "Резервне копіювання налаштувань KOReader"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ul.li:7528-1
-#, fuzzy
-#| msgid "KOReader can control your device"
 msgctxt "user_guide/en.html+troubleshooting.ul.li:20--5"
 msgid "Resetting KOReader on Android devices"
-msgstr "KOReader може контролювати ваш пристрій"
+msgstr "Скидання KOReader на пристроях Android"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ul.li:7529-1
 msgctxt "user_guide/en.html+troubleshooting.ul.li:21--5"
@@ -17775,11 +17805,9 @@ msgid "What is a Nightly Version?"
 msgstr "Що таке нічні версії?"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:7538-6
-#, fuzzy
-#| msgid "Text indentation problems"
 msgctxt "user_guide/en.html:ts-batterydrain"
 msgid "Battery drain problems"
-msgstr "Проблеми з відступами у тексті"
+msgstr "Проблеми з розряджанням акумулятора"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:7540-6
 msgid ""
@@ -17787,12 +17815,18 @@ msgid ""
 "started draining abnormally when using KOReader, generally first suspect is "
 "the battery degradation."
 msgstr ""
+"KOReader використовує заряд акумулятора дуже ощадливо. Тож якщо акумулятор "
+"вашої е-читалки при використанні KOReader розряджається незвично швидко, "
+"найімовірніше проблема в тому, що акумулятор деградував."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:7542-6
 msgid ""
 "But if you are sure that your battery is healthy and drain happens only in "
 "KOReader, cause might be:"
 msgstr ""
+"Однак, якщо ви впевнені, що з акумулятором все гаразд і швидке розряджання "
+"відбувається тільки під час використання KOReader, причиною може бути щось з "
+"цього:"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ul.li:7544-7
 msgid "A problematic firmware update"
@@ -17809,12 +17843,16 @@ msgstr "Користувацька латка"
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:7549-6
 msgid "These are the steps to follow if you have a drain problem:"
 msgstr ""
+"Ось кроки, які можна виконати, якщо наявна проблема швидкого розряду "
+"акумулятора:"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ol.li:7552-7
 msgid ""
 "<b>Update your device</b> to the latest firmware version. If there are no "
 "firmware updates for your device, skip to the next step."
 msgstr ""
+"<b>Оновіть свій пристрій</b> до останньої версії прошивки. Якщо оновлень "
+"прошивки немає, пропустіть це і перейдіть до наступного кроку."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ol.li:7555-7
 msgid ""
@@ -17822,6 +17860,9 @@ msgid ""
 "the third party plugins and user patches</b> that you have installed and "
 "restart KOReader."
 msgstr ""
+"Якщо оновлення прошивки не вирішило проблему швидкого розряду акумулятора, "
+"<b>вилучіть усі сторонні модулі й користувацькі латки</b>, які були "
+"встановлені, а потім перезапустіть KOReader."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ol.li:7558-7
 msgid ""
@@ -17829,18 +17870,18 @@ msgid ""
 "<b>factory resetting</b> your device and <b>reinstalling KOReader</b> (don't "
 "forget to backup your main library folder)."
 msgstr ""
+"Якщо проблема швидкого розряду акумулятора не зникла після перших двох "
+"кроків, останнім варіантом дій є скидання пристрою <b>до заводських "
+"налаштувань</b> та <b>перевстановлення KOReader</b> (перед цим обов'язково "
+"зробіть резервну копію основної теки бібліотеки)."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:7563-6
-#, fuzzy
-#| msgid ""
-#| "For more information, you can check the <a href=\"https://github.com/"
-#| "koreader/koreader/wiki/Virtual-keyboard\">related wiki page</a>."
 msgid ""
 "If your problem continues, you can open an issue on our <a href=\"https://"
 "github.com/koreader/koreader/issues\">GitHub page</a>."
 msgstr ""
-"Більше інформації можна знайти на <a href=\"https://github.com/koreader/"
-"koreader/wiki/Virtual-keyboard\">відповідній сторінці вікі</a>."
+"Якщо проблема не зникла, відкрийте обговорення про неї на нашій <a "
+"href=\"https://github.com/koreader/koreader/issues\">сторінці GitHub</a>."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:7567-6
 msgctxt "user_guide/en.html:ts-slowbook"
@@ -17853,6 +17894,9 @@ msgid ""
 "Documents</a> section of the guide for tips and solutions <b>if a specific "
 "file is slow</b>."
 msgstr ""
+"<b>Якщо певний файл працює надто повільно</b>, прочитайте розділ посібника "
+"«<a class=\"internalink\" href=\"#L2-optimizing\">Оптимізація документів</a>"
+"», в якому є відповідні підказки і варіанти вирішення проблеми."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:7572-6
 msgid ""
@@ -17963,11 +18007,9 @@ msgstr ""
 "span>)."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:7596-6
-#, fuzzy
-#| msgid "Exit sleep screen"
 msgctxt "user_guide/en.html:ts-ghostingsleepscreen"
 msgid "Ghosting on sleep screen"
-msgstr "Вийти з заставки сну"
+msgstr "Залишкові зображення на екрані сну"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:7598-6
 msgid ""
@@ -17976,19 +18018,21 @@ msgid ""
 "your <b>sleep screen</b> despite the refresh before sleep. You can get rid "
 "of this by increasing the number of refreshes from here:"
 msgstr ""
+"У деяких випадках (залежно від багатьох чинників на зразок вмісту книги, "
+"освітленості, зображення екрану сну та моделі пристрою), на <b>екрані сну</"
+"b> залишкові зображення, незважаючи на оновлення екрану перед переходом "
+"пристрою в режим сну. Їх можна позбутися, якщо збільшити кількість оновлень "
+"екрану тут:"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:7601-6
-#, fuzzy
-#| msgid ""
-#| "TOP MENU / <img class=\"img_inline\" src=\"pictures/gear.svg\" "
-#| "style=\"width:22px;\"> / Screen / E-ink Settings"
 msgid ""
 "TOP MENU / <img class=\"img_inline\" src=\"pictures/gear.svg\" "
 "style=\"width:22px;\"> / Screen / E-ink settings / Sleep screen anti-"
 "ghosting redraws"
 msgstr ""
 "ВЕРХНЄ МЕНЮ / <img class=\"img_inline\" src=\"pictures/gear.svg\" "
-"style=\"width:22px;\"> / Екран / Налаштування е-чорнил"
+"style=\"width:22px;\"> / Екран / Налаштування е-чорнил / Перемалювання "
+"екрану сну, щоб зменшити артефакти"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:7605-6
 msgctxt "user_guide/en.html:ts-progresssync"
@@ -18182,11 +18226,9 @@ msgstr ""
 "За бажанням, можна зробити резервні копії також і цих тек."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:7672-6
-#, fuzzy
-#| msgid "KOReader can control your device"
 msgctxt "user_guide/en.html:ts-androidreset"
 msgid "Resetting KOReader on Android devices"
-msgstr "KOReader може контролювати ваш пристрій"
+msgstr "Скидання KOReader на пристроях Android"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:7674-6
 msgid ""
@@ -18196,6 +18238,11 @@ msgid ""
 "This location allows you to backup and synchronize your KOReader settings "
 "easily by saving them under this user-accessible directory."
 msgstr ""
+"На пристроях з ОС Android KOReader зберігає свої налаштування у теці <span "
+"class=\"ui\">Внутрішнє сховище/koreader/</span>. Це зроблено умисно, на "
+"відміну від інших додатків Android. Це розташування дозволяє легко робити "
+"резервні копії і синхронізувати налаштування KOReader, оскільки тека "
+"доступна для користувача."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:7677-6
 msgid ""
@@ -18204,6 +18251,10 @@ msgid ""
 "So if you uninstall KOReader and then install it again, it will start with "
 "your old settings."
 msgstr ""
+"Однак, якщо видалити KOReader або очистити його дані з меню <b>налаштувань "
+"ОС Android</b>, ця тека з налаштуваннями KOReader <b>залишиться</b>. Тож "
+"якщо видалити KOReader, а потім знову встановити його, він запуститься з "
+"старими налаштуваннями."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:7680-6
 msgid ""
@@ -18212,6 +18263,9 @@ msgid ""
 "directory, it will be automatically re-created with the <b>default settings</"
 "b>."
 msgstr ""
+"Якщо бажаєте повністю скинути KOReader до заводських налаштувань, вказану "
+"теку потрібно видалити власноруч. Після видалення вказаної теки KOReader "
+"запуститься з <b>типовими налаштуваннями</b>."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:7683-6
 msgctxt "user_guide/en.html:ts-disableads"
