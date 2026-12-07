@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-07 18:52+0000\n"
-"PO-Revision-Date: 2026-12-07 18:51+0000\n"
+"PO-Revision-Date: 2026-12-08 19:51+0000\n"
 "Last-Translator: António Oliveira <antonio.oliveira5487@gmail.com>\n"
 "Language-Team: Portuguese (Portugal) <https://hosted.weblate.org/projects/"
 "koreader/user-guide/pt_PT/>\n"
@@ -11820,6 +11820,12 @@ msgid ""
 "continue reading seamlessly when switching from your e-reader at home to "
 "your phone on the commute for example."
 msgstr ""
+"Se está a usar o KOReader em vários dispositivos tipo e-reader, telemóvel, "
+"tablet, ou computador desktop, o KOReader pode sincronizar o seu progresso "
+"de leitura entre eles. Ao utilizar a funcionalidade <span class=\"ui\">"
+"sincronização de progresso</span>, pode continuar a ler de forma harmoniosa "
+"quando muda para o seu e-reader em casa para ou seu telemóvel no trajeto "
+"para o trabalho por exemplo."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:5313-6
 msgid ""
@@ -11827,54 +11833,50 @@ msgid ""
 "plugin. Setting up synchronization involves these three steps which we will "
 "explain below:"
 msgstr ""
+"Esta funcionalidade é gerida pelo plugin de <span class=\"ui\">sincronização "
+"de progresso</span>. Configurar a sincronização envolve estes três passos os "
+"quais explicaremos abaixo:"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ol.li:5317-7
 msgid "Create a <b>sync account</b>"
-msgstr ""
+msgstr "Criar uma <b>conta de sincronização</b>"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ol.li:5318-7
 msgid ""
 "Login to your <b>sync account</b> from all the devices you want to "
 "synchronize"
 msgstr ""
+"Inicie sessão na sua <b>conta de sincronização</b> a partir de todos os "
+"dispositivos se quiser sincronizar"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ol.li:5320-7
 msgid "Automatically or manually synchronize your reading progress"
-msgstr ""
+msgstr "Sincronizar automaticamente ou manualmente o seu progresso de leitura"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:5323-6
-#, fuzzy
-#| msgid "Creating and modifying collections"
 msgid "1. Creating a sync account"
-msgstr "Criar e modificar colecções"
+msgstr "1. Criar uma conta de sincronização"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:5325-6
 msgid ""
 "To create a sync account, connect to a network on your device and open the "
 "<span class=\"ui\">progress sync</span> plugin in KOReader:"
 msgstr ""
+"Para criar uma conta de sincronização, conecte-se a uma nova rede no seu "
+"dispositivo e abra o plugin <span class=\"ui\">sincronização de progresso</"
+"span> no KOReader:"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:5328-6
-#, fuzzy
-#| msgid ""
-#| "TOP MENU / <img class=\"img_inline\" src=\"pictures/top_tools.svg\" "
-#| "style=\"width:22px;\"> / Profiles"
 msgid ""
 "TOP MENU / <img class=\"img_inline\" src=\"pictures/top_tools.svg\" "
 "style=\"width:26px;\"> / Progress sync"
 msgstr ""
 "MENU SUPERIOR / <img class=\"img_inline\" src=\"pictures/top_tools.svg\" "
-"style=\"width:22px;\"> / Perfis"
+"style=\"width:26px;\"> / Sincronização de progresso"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:5331-6
-#, fuzzy
-#| msgid ""
-#| "Change the text in the dialog and press the <span class=\"ui\">Save</"
-#| "span> button"
 msgid "and press the <span class=\"ui\">Register/Login</span> button."
-msgstr ""
-"Altere o texto na caixa de diálogo e prima o botão <span "
-"class=\"ui\">Guardar</span>"
+msgstr "e pressione o botão <span class=\"ui\">Registar/Iniciar Sessão</span>."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:5334-6
 msgid ""
@@ -11884,10 +11886,15 @@ msgid ""
 "class=\"external\">KOReader sync server</span> which will hold your reading "
 "progress."
 msgstr ""
+"Na janela que abre, insira um <span class=\"ui\">nome de utilizador</span> e "
+"<span class=\"ui\">palavra passe</span> e depois pressione o botão <span "
+"class=\"ui\">Registar</span>. Isto criará uma conta no <span "
+"class=\"external\">servidor de sincronização KOReader</span> que irá conter "
+"o seu progresso de leitura."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:5340-6
 msgid "2. Login to your sync account"
-msgstr ""
+msgstr "2. Inicie sessão na sua conta de sincronização"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:5342-6
 msgid ""
@@ -11896,6 +11903,11 @@ msgid ""
 "time press the <span class=\"ui\">Login</span> button. After this, your "
 "devices will be connected to your sync account."
 msgstr ""
+"Abra o mesmo menu em dispositivos que queira sincronizar. Insira o seu <span "
+"class=\"ui\">nome de utilizador</span> e <span class=\"ui\">palavra passe</"
+"span> e desta vez pressione o botão <span class=\"ui\">Iniciar sessão</span>"
+". Após isto, os seus dispositivos serão conectados à sua conta de "
+"sincronização."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:5347-6
 msgid ""
@@ -11903,16 +11915,21 @@ msgid ""
 "press the <span class=\"ui\">Device hostname</span> and enter a name for the "
 "current device."
 msgstr ""
+"Pode dar nomes reconhecíveis aos seus dispositivos. Novamente a partir do "
+"mesmo menu, pressione o <span class=\"ui\">Nome de dispositivo anfitrião</"
+"span> e introduza um nome para o dispositivo atual."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:5350-6
 msgid "3. Sync your progress"
-msgstr ""
+msgstr "3. Sincronizar o seu progresso"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:5352-6
 msgid ""
 "After everything is set up, you can synchronize your reading progress "
 "automatically or manually:"
 msgstr ""
+"Após tudo estar configurado, pode sincronizar o seu progresso de leitura "
+"automaticamente ou manualmente:"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ul.li:5355-7
 msgid ""
@@ -11922,6 +11939,11 @@ msgid ""
 "KOReader will send your reading progress to the server (of course this "
 "requires an available network connection)."
 msgstr ""
+"<b>Sincronização automática:</b> para sincronizar <b>automaticamente</b>, "
+"ative o item de menu <span class=\"ui\">Manter documentos sincronizados "
+"manualmente</span>. Agora sempre que <b>fechar um livro</b> ou <b>suspender/"
+"resumir o seu dispositivo</b>, o KOReader enviará o seu progresso de leitura "
+"para o servidor (claro que isto requer uma conexão de rede disponível)."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ul.li:5360-7
 msgid ""
@@ -11929,6 +11951,10 @@ msgid ""
 "device for battery or availability reasons, you can choose to synchronize "
 "<b>manually</b>. You have many options to trigger a synchronization:"
 msgstr ""
+"<b>Sincronização manual:</b> Se não tem uma conexão de internet constante no "
+"seu dispositivo por questões de bateria ou disponibilidade, pode escolher "
+"sincronizar <b>manualmente</b>. Tem várias opções para ativar uma "
+"sincronização:"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ul.li.ol.li:5364-8
 msgid ""
@@ -11938,6 +11964,12 @@ msgid ""
 "the server. To receive the latest progress from the server, press <span "
 "class=\"ui\">Pull progress from other devices now</span> menu item."
 msgstr ""
+"<b>A partir do menu:</b> No menu de plugin de <span class=\"ui\">"
+"Sincronização de progresso</span> pode pressionar o item de menu <span "
+"class=\"ui\">Enviar progresso deste dispositivo agora</span> para enviar o "
+"seu progresso no dispositivo atual para o servidor. Para receber o progresso "
+"do servidor mais recente, pressione o item de menu <span class=\"ui\">Obter "
+"progresso de outros dispositivos agora</span>."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ul.li.ol.li:5370-8
 msgid ""
@@ -11945,14 +11977,17 @@ msgid ""
 "the <span class=\"ui\">Gesture manager</span> so you can assign them to any "
 "gesture you like."
 msgstr ""
+"<b>Com gestos:</b> Estas ações (progresso de obter/enviar) estão disponíveis "
+"no <span class=\"ui\">Gestor de gestos</span> para que possa atribuir-lhes "
+"qualquer gesto que queira."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ul.li.ol.li:5374-8
-#, fuzzy
-#| msgid "You can add it to your <span class=\"ui\">Quick Menu</span>"
 msgid ""
 "<b>With quick menu:</b> You can add these actions to your <span "
 "class=\"ui\">Quick Menu</span>."
-msgstr "Pode adicioná-lo ao seu <span class=\"ui\">Menu Rápido</span>"
+msgstr ""
+"<b>Com o menu rápido:</b> Pode adicionar estas ações ao seu <span "
+"class=\"ui\">Menu Rápido</span>."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.ul.li.ol.li:5377-8
 msgid ""
@@ -11961,10 +11996,14 @@ msgid ""
 "<span class=\"ui\">profiles</span>, you can trigger sync with various "
 "filters and conditions."
 msgstr ""
+"<b>A partir de perfis:</b> Pode adicionar estas ações aos seus <span "
+"class=\"ui\">Perfis</span>. Especialmente com a funcionalidade de auto-"
+"execução dos <span class=\"ui\">perfis</span>, pode ativar a sincronização "
+"com vários filtros e condições."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.div:5382-6
 msgid "Document matching method options"
-msgstr ""
+msgstr "Opções de método de correspondência de documentos"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:5384-6
 msgid ""
@@ -11975,10 +12014,16 @@ msgid ""
 "class=\"ui\">Document matching method</span> option in the <b>progress sync</"
 "b> menu."
 msgstr ""
+"De maneira a sincronizar o progresso de um documento em dois diferentes "
+"dispositivos, o KOReader primeiro tem que identificar estes dois ficheiros "
+"enquanto \"iguais\". Ás vezes isto pode ser complicado, por isso temos dois "
+"métodos dos quais pode escolher, dependendo da sua utilização do KOReader. "
+"Pode alterar o método da opção <span class=\"ui\">Método de correspondência "
+"de documento</span> no menu de <b>progresso de sincronização</b>."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:5389-6
 msgid "Binary matching (default)"
-msgstr ""
+msgstr "Correspondência binária (predefinição)"
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:5390-6
 msgid ""
@@ -11989,6 +12034,13 @@ msgid ""
 "hash so <b>binary matching</b> method works only if both files are perfectly "
 "identical."
 msgstr ""
+"Por predefinição, <b>sincronização de progresso</b> utiliza o método de "
+"<span class=\"ui\">correspondência binária</span> para identificar os "
+"ficheiros. Neste métodos, o KOReader gera um <b>hash MD5</b> parcial do "
+"conteúdo do ficheiro (que se parece a isto: 0b229176d4e8db7f...) Qualquer "
+"alteração pequena a este ficheiro, altera completamente esta hash por isso o "
+"método de <b>correspondência binária</b> funciona apenas se ambos os "
+"ficheiros forem perfeitamente idênticos."
 
 #: user_guide/en.html%2Bhtml.body.div.main.div.section.p:5396-6
 msgid ""
