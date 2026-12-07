@@ -2803,18 +2803,18 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 
 					<div class="menu-breadcrumbs">MENU SUPERIOR / <img class="img_inline" src="pictures/top_document.svg" style="width:22px;"> / Fonte / Definições de fonte / Gerar documento de teste de fonte</div></div>
 
-					<div class="L3-Smaller-heading" data-jump>Changing the status bar and user interface fonts</div>
+					<div class="L3-Smaller-heading" data-jump>Alterar as fontes da barra de estado e da interface do utilizador</div>
 
 					<p>Pode alterar esta configuração neste menu:</p>
 
-					<div class="menu-breadcrumbs">TOP MENU / <img class="img_inline" src="pictures/gear.svg" style="width:26px;"> / Status bar / Configure items / Item font</div>
+					<div class="menu-breadcrumbs">MENU SUPERIOR / <img class="img_inline" src="pictures/gear.svg" style="width:26px;"> / Barra de estado / Configurar itens / Fonte de item</div>
 
-					<p>You can use any installed font for the status bar. If you need to display a lot of information while maintaining legibility, we suggest the <b>DINish Condensed</b> font. You can download it <a href="https://github.com/playbeing/dinish">here</a> and install using the same procedure explained above.</p>
+					<p>Pode utilizar qualquer fonte instalada para a barra de estado. Se precisa de mostrar muita informação e manter legibilidade, sugerimos a fonte <b>DINish Condensed</b>. Pode transferi-la <a href="https://github.com/playbeing/dinish">aqui</a> e instalá-la utilizando o mesmo procedimento explicado acima.</p>
 
-					<p>If you want to change the font of KOReader's user interface (menus and dialogs), you can do it with a <span class="ui">user patch</span>. Instructions are here: <a href="https://github.com/koreader/koreader/issues/14846">User interface font changer patch</a></p>
+					<p>Se quiser alterar a fonte da interface de utilizador do KOReader (menus e diálogos), pode fazê-lo com um <span class="ui">patch do utilizado</span>. As instruções estão aqui: <a href="https://github.com/koreader/koreader/issues/14846">Patch de alteração de fonte de interface de utilizador</a></p>
 
-					<div class="L3-Smaller-heading">Font suggestions for e-ink screens</div>
-					<p>These fonts look good on an e-ink screen due to their increased contrast:</p>
+					<div class="L3-Smaller-heading">Sugestões de fontes para ecrãs e-ink</div>
+					<p>Estas fontes parecem bem em um ecrã e-ink devido ao seu contraste aumentado:</p>
 
 					<table style="width: 100%;  margin-left: auto; margin-right: auto; table-layout: fixed; border: none;">
 						<tr>
@@ -2827,7 +2827,7 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 
 							<td style="vertical-align: top;"><p style="text-indent: 0rem; text-align: center;"><b>Sans Serif:</b></p>
 							<ul>
-								<li><a href="https://fonts.google.com/specimen/Geologica">Geologica (Current user guide font)</a></li>
+								<li><a href="https://fonts.google.com/specimen/Geologica">Geologica (A fonte de guia de utilizador atual)</a></li>
 								<li><a href="https://fonts.google.com/specimen/Varela+Round">Varela Round</a></li>
 								<li><a href="https://fonts.google.com/specimen/Wix+Madefor+Text">Wix Madefor Text</a></li>
 								<li><a href="https://fonts.google.com/specimen/Google+Sans+Flex">Google Sans Flex</a></li>
@@ -2835,16 +2835,16 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 						</tr>
 					</table>
 
-					<p>In the guide we have a <a class="internalink" href="#L2-specialfonts">Special Fonts</a> section that might be useful if you need a font that is specifically developed for better legibility, Dyslexia or ADHD.</p>
+					<p>No guia temos uma secção <a class="internalink" href="#L2-specialfonts">Fontes Especiais</a> que pode ser mais útil se precisa de uma fonte que é especificamente desenvolvida para melhor legibilidade, Dislexia ou PHDA.</p>
 
-					<p>Also we suggest checking the <a href="https://github.com/Chairzard/WP-Fonts">WP Fonts</a> project. It has the largest compilation of free/open-source fonts for KOReader, with bugfixes and other additions like kerning fixes, enabling ligatures and opentype features that weren't properly implemented, etc.</p>
+					<p>Também sugerimos consulte o projeto <a href="https://github.com/Chairzard/WP-Fonts">WP Fonts</a>. Tem a maior compilação de fontes grátis/fonte aberta para o KOReader, com correções de erros e outros acrescentos como correções de kerning, ativar ligaduras e funcionalidades de opentype que não foram devidamente implementadas, etc.</p>
 
 					<br>
 
 					<p><b>Sugestão Monospace</b></p>
 					<p>Se está a planear utilizar a sua própria fonte monoespaçada, provavelmente já tem uma favorita, por isso não oferecemos exemplos aqui. Mas pode encontrar e comparar muitas fontes monoespaçadas em <a href="https://www.programmingfonts.org/">programmingfonts.org</a></p>
 
-					<p>You can also discover more fonts on the <a href="https://fonts.google.com">Google Fonts</a> website.</p>
+					<p>Pode descobrir mais fontes no website <a href="https://fonts.google.com">Google Fonts</a>.</p>
 
 
 
@@ -2875,39 +2875,39 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 
 					<p>Aqui pode aumentar ou diminuir o tamanho da sua fonte Monoespaço ao ajustar a sua escala enquanto percentagem do tamanho predefinido.</p>
 
-					<div class="L3-Smaller-heading">Technical details of KOReader font system and troubleshooting <span class="microns_warning" title="Advanced topic"></span></div>
+					<div class="L3-Smaller-heading">Detalhes técnicos do sistema de fontes e resolução de problemas do KOReader <span class="microns_warning" title="Advanced topic"></span></div>
 
-					<p>If you are having problems with the font weights when adding fonts to KOReader, this section can help you to understand how KOReader's font processing works:</p>
+					<p>Se está a ter problemas com os pesos de fonte quando adiciona fontes ao KOReader, esta secção pode ajudá-lo a perceber como é que o processamento de fontes do KOReader funciona:</p>
 
 					<ol>
-						<li>When starting up, KOReader compiles the available fonts by reading their embedded <b>font metadata/info</b> and classifies them according to family and weights. KOReader tries to determine the <b>font family information</b> from the metadata included in the font, so <b>font names are not important</b> when copying to your device.</li>
+						<li>Ao inciar, o KOReader compila as fontes disponíveis ao ler os <b>metadados/informação da fonte</b> embutidos e classifica-os de acordo com a família e pesos. O KOReader tenta determinar a <b>informação da família da fonte</b> a partir dos metadados incluídos na fonte, e por isso <b>nomes de fontes não são importantes</b> ao copiar a partir do seu dispositivo.</li>
 
-						<li>If you have more than one font file for a font family, KOReader will try to fit fonts in one of these 4 categories: <b>Regular, Bold, Italic & BoldItalic</b>. An ideal case looks like this:
+						<li>Se possui mais que um ficheiro de fonte ou família de fontes, o KOReader tentará encaixar fontes em uma destas 4 categorias: <b>Regular, Bold, Italic & BoldItalic</b>. Um cenário ideal é parecido com isto:
 							<ul>
-								<li>Luciole-Regular.ttf mapped to <span class="ui">Font weight: 0</span> (Regular 400)</li>
-								<li>Luciole-Bold.ttf mapped to <span class="ui">Font weight: +3</span> (Bold 700)</li>
+								<li>Luciole-Regular.ttf mapeado para <span class="ui">Peso da fonte: 0</span> (Regular 400)</li>
+								<li>Luciole-Bold.ttf mapeado para <span class="ui">Peso da fonte: +3</span> (Bold 700)</li>
 								<li>Luciole-Regular-Italic.ttf</li>
 								<li>Luciole-Bold-Italic.ttf</li>
 							</ul>
-							If a font variation is not available, as well as for fractional adjustments, it will be synthesized from the nearest available weight.</li>
+							Se uma variação da fonte não está disponível, incluindo para ajustes fracionais, será sintetizado do peso mais perto disponível.</li>
 
-						<li>If your font provides only one file and it is not <b>Bold</b>, KOReader will assign it as (Regular 400) <span class="ui">Font weight: 0</span> and synthesize all other weights and variants itself. In other words KOReader will fake italic and bold for this font. (If your single font file is a <b>Bold</b> font, then KOReader will synthesize the <b>Regular</b> weight from this bold font.)</li>
+						<li>Se a sua fonte fornece apenas um ficheiro e não está em <b>Negrito</b>, o KOReader irá atribuí-la um <span class="ui">Peso da fonte: 0</span> (Regular 400) e sintetiza todos os outros pesos e variantes por si mesmo. Por outras palavras, o KOReader imitará itálico e negrito para esta fonte. (Se o seu ficheiro da fonte é uma fonte a <b>Negrito</b>, então o KOReader sintetizará o peso <b>Regular</b> a partir desta fonte.)</li>
 					</ol>
 
-					<p><span class="microns_info"></span> If you long-press on the <span class="ui">Font weight</span> label in the bottom menu, it will tell you which weight classes your current font provides.</p>
+					<p><span class="microns_info"></span> Se fizer um toque longo no rótulo <span class="ui">Peso de fonte</span> no menu inferior, isto vai indicar-lhe quais classes de peso a sua fonte atual fornece.</p>
 
-					<p><span class="microns_warning"></span> If your font also has other variants, things can get confusing. Let's say you copied a font family to your device. And upon startup, KOReader has read these variants of the font: <b>Light, Thin, Normal, Medium, ExtraBlack, SemiBold, Bold, Black</b> in this order. You would expect to see <b>Normal</b> variant to be used as the document's normal font (because it is named as <b>Normal</b>) but KOReader will use the <b>Light</b> variant because that is the first font in the list that doesn't have the <b>bold flag</b>. And it will ignore the <b>Thin, Normal</b> and <b>Medium</b> variants because it has already found a "not bold" font for the document.</p>
+					<p><span class="microns_warning"></span> Se a sua fonte também tem outras variantes, as coisas pode ficar confusas. Digamos que copiou uma família de fonte para o seu dispositivo. E no inicio, o KOReader leu estas variantes da fonte: <b>Light, Thin, Normal, Medium, ExtraBlack, SemiBold, Bold, Black</b> nesta orderm. Se espera ver a variante <b>Normal</b> ser usada enquanto a fonte normal do documento (porque está marcada como <b>Normal</b>) mas o KOReader utilizará a variante <b>Light</b> porque essa é a primeira fonte na lista que não tem o <b>rótulo bold</b>. E isso ignorará as variantes <b>Thin, Normal</b> e <b>Medium</b> porque já encontrou uma fonte "não negrito" para o documento.</p>
 
-					<p>And again according to this list, <b>ExtraBlack</b> will be used as the bold font because it is the first font in the list with the <b>bold flag</b>. And KOReader will ignore the <b>SemiBold, Bold, Black</b> variants, because KOReader has already found the "bold" it is looking for.</p>
+					<p>E novamente de acordo com esta lista, <b>ExtraBlack</b> será utilizado enquanto fonte para negrito porque é a primeira fonte na lista com o <b>rótulo negrito</b>. E o KOReader ignorará as variantes <b>SemiBold, Bold, Black</b>, porque o KOReader já encontrou a fonte "negrito" que estava à procura.</p>
 
-					<p>As a summary of the above: We copied the whole family and expected <b>Normal</b> and <b>Bold</b> variants to be chosen but instead, KOReader used <b>Light</b> and <b>ExtraBlack</b> variants. This happened because the order of the fonts that are fed to KOReader is not under our control so "first come is first served".</p>
+					<p>Enquanto resumo do que foi referido acima: Copiámos a família inteira e esperámos que as variantes <b>Normal</b> e <b>Bold</b> fossem escolhidas mas em vez disso, o KOReader utiliza as variantes <b>Light</b> e <b>ExtraBlack</b>. Isto aconteceu porque a ordem das fontes que são inseridas no KOReader não está sob o nosso controlo e é por isso "por ordem de chegada".</p>
 
-					<p>Solution is, transferring only the font files that you want to be used, like this:</p>
+					<p>A solução é, transferir apenas os ficheiros de fontes que quer que sejam utilizados, assim:</p>
 
 					<ul>
-						<li>Keep only one of <b>Thin, Extra Light, Light, Normal, Medium</b>: It will be used as the <b>regular font</b> (If your <b>Regular</b> font is too thin, just replace it with <b>Medium</b> weight if you have it).</li>
-						<li>Keep only one of <b>Semi Bold, Bold, Extra Bold, Black, Extra Black</b>: It will be used as the <b>bold font</b>.</li>
-						<li>You can also add italic variants of the same weight (i.e. medium/medium-italic).</li>
+						<li>Manter apenas um dos <b>Thin, Extra Light, Light, Normal, Medium</b>: Será utilizado enquanto a <b>fonte regular</b> (Se a sua fonte <b>Regular</b> for demasiado fina, substitua a mesma com o peso <b>Medium</b> se a tiver).</li>
+						<li>Mantenha apenas uma das <b>Semi Bold, Bold, Extra Bold, Black, Extra Black</b>: Será utilizada enquanto <b>fonte de negrito</b>.</li>
+						<li>Também pode adicionar variantes de itálico do mesmo peso (p.ex. medium/medium-italic).</li>
 					</ul>
 
 					<div class="L2-Sub-heading" id="L2-styletweaks">5.3 Ajustes de estilo <span class="microns"></span></div>
@@ -3092,7 +3092,7 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 
 					<section id="annotating">
 
-					<div class="L1-Chapter-heading" id="L1-annotating">6 ANNOTATING DOCUMENTS</div>
+					<div class="L1-Chapter-heading" id="L1-annotating">6 ANOTAR DOCUMENTOS</div>
 
 					<p>KOReader dá-lhe opções para interagir com o seu livro como se fosse um livro real. Muitas definições da janela de marcadores pode ser mudada aqui:</p>
 
@@ -3155,25 +3155,25 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 
 					<div class="menu-breadcrumbs">MENU SUPERIOR / <img class="img_inline" src="pictures/top_document.svg" style="width:22px;"> / Estilo de Destaques / Marcador de Notas</div>
 
-					<div class="L3-Smaller-heading" data-jump>What you can do with your highlight?</div>
+					<div class="L3-Smaller-heading" data-jump>O que pode fazer com o seu realce?</div>
 
-					<p>After highlighting a part of your document, you can tap on the highlight to see the <span class="ui">highlight menu</span>. From this highlight menu, you can reach another extended menu by tapping on the <span class="ui">... (three dots)</span> button as shown below:</p>
+					<p>Após realçar uma parte do seu documento, pode tocar no realce para ver o <span class="ui">menu de realce</span>. A partir deste menu de realce, pode alcançar outro menu estendido ao tocar no botão <span class="ui">... (três pontos)</span> conforme mostrado abaixo:</p>
 
 					<img loading="lazy" src="pictures/highlight_extended_menu.png" style="width: 60%;">
 
-					<p>Using this extended menu you can:</p>
+					<p>Ao utilizar este menu estendido pode:</p>
 					<ul>
-						<li><span class="ui">Extend</span> your highlight to include more text</li>
-						<li><span class="ui">Copy</span> the text to clipboard to paste elsewhere</li>
-						<li><span class="ui">Search</span> the text on Wikipedia</li>
-						<li><span class="ui">Look up</span> the text in an installed dictionary</li>
-						<li><span class="ui">Translate</span> the text using the <span class="external">Google Translate</span> service</li>
-						<li><span class="ui">View HTML</span> source of the highlighted section, which is useful when writing a <span class="ui">style tweak</span></li>
-						<li><span class="ui">Generate QR code</span> which includes the highlighted text, to scan from another device with a camera and a QR-code reader application</li>
-						<li><span class="ui">Search</span> for the text in the book</li>
+						<li><span class="ui">Estender</span> o seu realce para incluir mais texto</li>
+						<li><span class="ui">Copiar</span> o texto para a área de transferências para colar em outro lado</li>
+						<li><span class="ui">Procurar</span> o texto na Wikipedia</li>
+						<li><span class="ui">Procurar</span> o texto em um dicionário instalado</li>
+						<li><span class="ui">Traduzir</span> o texto usando o serviço <span class="external">Google Translate</span></li>
+						<li><span class="ui">Ver HTML</span> fonte para a secção realçada, que é útil ao escrever <span class="ui">um ajuste de estilo</span></li>
+						<li><span class="ui">Gerar código QR</span> que inclui o texto realçado, para digitalizar a partir de outro dispositivo com uma câmara e aplicação de leitor de códigos QR</li>
+						<li><span class="ui">Procurar</span> pelo texto no livro</li>
 					</ul>
 
-					<div class="L2-Sub-heading" id="L2-howtohighlight">6.1 Highlight Modes</div>
+					<div class="L2-Sub-heading" id="L2-howtohighlight">6.1 Modos de Realce</div>
 
 					<p>
 						O KOReader possui dois modos de destaque para diferentes casos de utilização:
@@ -3193,8 +3193,8 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 
 					<div class="menu-breadcrumbs">MENU DE TOPO / <img class="img_inline" src="pictures/gear.svg" style="width:22px;"> / Toques e gestos / Pressionar longamente em texto / Rolamento automático quando seleção chega a um canto</div>
 
-					<div class="tip" data-jump><span class="microns_tip" title="Useful tip"></span> <span class="ui">Long-press on corner gesture</span> can cause problem when you want to long-press on text near the corners. We have special <span class="ui">gesture manager actions</span> that allows you to <b>toggle</b> or <b>temporarily disable</b> corner long-press gestures. You can assign these actions to a gesture or use them in your <span class="ui">quick menu</span>. You can find them here:
-					<div class="menu-breadcrumbs">TOP MENU / <img class="img_inline" src="pictures/gear.svg" style="width:26px;"> / Gesture manager / "ANY GESTURE" / Device / Toggle┆Ignore long-press on corners</div></div>
+					<div class="tip" data-jump><span class="microns_tip" title="Useful tip"></span> <span class="ui">Um gesto de toque longo no ecrã</span> pode causar problemas quando quer fazer um toque longo no texto ao pé dos cantos. Temos <span class="ui">ações de gestor de gestos</span> especiais que permite-lhe <b>alternar</b> ou <b>desativar temporariamente</b> gestos de toque longo de canto. Pode atribuir estas ações a um gesto ou usá-las no seu <span class="ui">menu rápido</span>. Pode encontrá-los aqui:
+					<div class="menu-breadcrumbs">MENU DE TOPO / <img class="img_inline" src="pictures/gear.svg" style="width:26px;"> / Gestor de gestos / "QUALQUER GESTO" / Dispositivo / Alternar ┆ Ignorar toques longos em cantos</div></div>
 
 					<div class="L3-Smaller-heading">Modo de destaque e selecção</div>
 
@@ -3365,7 +3365,7 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 
 					<div class="menu-breadcrumbs">MENU SUPERIOR / <img class="img_inline" src="pictures/top_tools.svg" style="width:22px;"> / Exportar Destaques / Escolher estilo de Destaque</div>
 
-					<p><span class="microns_info"></span> You can customize the filename of the exports from the plugin's menu (<span class="ui">Set export filename</span>) to include date/time information and other useful info.</p>
+					<p><span class="microns_info"></span> Pode personalizar o nome do ficheiro das exportações do menu do plugin (<span class="ui">Defina o nome do ficheiro a exportar</span>) para incluir informação de data/hora e outras informações úteis.</p>
 
 					<div class="tip"><span class="label_green">DICA</span> Pode atribuir ações de exportar a gestos para acesso mais rápido. Pode encontrar estes na categoria <span class="ui">Leitor</span> no <span class="ui">Gestor de Gestos</span>.</div>
 
@@ -3477,12 +3477,12 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 
 					<p>A funcionalidade <span class="ui">Endireitar automático</span> pode endireitar as páginas de um documento problemático, como por exemplo páginas de um PDF que tenham sido digitalizadas com um ângulo. Está disponível em documentos <b>PDF, DJVU, CBZ/CBT</b> e ficheiros de <b>imagem</b>. Para ativar, escolha o ângulo de inclinação máximo que o KOReader tentará corrigir. Se não ficar correto poderá ter que escolher um ângulo maior. Note que esta funcionalidade <b>pode abrandar o seu leitor</b> dependendo de vários fatores.</p>
 
-					<div class="L2-Sub-heading" id="L2-savepdfhighlights">7.3 Saving PDF Highlights</div>
+					<div class="L2-Sub-heading" id="L2-savepdfhighlights">7.3 Salvar Realces PDF</div>
 
 					<p>Para gravar os seus destaques, pode usar o recurso <span class="ui">Exportar destaques</span> do KOReader, que foi explicado numa secção anterior.</p>
 					<p>Se estiver a realçar um documento PDF, o KOReader também pode guardá-los diretamente no ficheiro PDF. Isto pode ser útil em determinadas situações porque, com este método, os seus destaques passam a fazer parte do ficheiro PDF. Isto significa que pode vê-los noutras aplicações ou plataformas sem instalar o KOReader. Por exemplo, se enviar um ficheiro com destaques para outro utilizador, este não necessita de instalar o KOReader para ver os seus destaques. Pode simplesmente enviar o ficheiro PDF com os seus destaques guardados e o outro utilizador poderá abrir e visualizar os destaques com um leitor de PDF <b>compatível</b>.</p>
 
-					<p>This feature should work on all PDF readers. We tested and confirmed these: Adobe Acrobat Reader, Chrome Browser, Deepin Reader, Evince, Firefox Browser, Foxit Reader, Ghostscript, LibreOffice, Moon Reader, MuPDF, Okular, Xpdf, Zathura.</p>
+					<p>Esta funcionalidade deve funcionar em todos os leitores PDF. Testámos e confirmámos estes: Adobe Acrobat Reader, Chrome Browser, Deepin Reader, Evince, Firefox Browser, Foxit Reader, Ghostscript, LibreOffice, Moon Reader, MuPDF, Okular, Xpdf, Zathura.</p>
 
 					<div class="warning"><span class="label_red">AVISO</span> Se está a utilizar o plugin <span class="ui">Progress Sync</span>, guardar destaques PDF mudará o seu ficheiro, e a sincronização falhará. Se planeia usar ambas funcionalidades, nas definições do plugin <span class="ui">Progress Sync</span>, mude o <span class="ui">Método de correspondência de documentos</span> para <span class="ui">Nome do ficheiro</span> Em vez da predefinição de correspondência <span class="ui">Binário</span>:
 					<div class="menu-breadcrumbs">MENU SUPERIOR / <img class="img_inline" src="pictures/top_tools.svg" style="width:22px;"> / Sincronização de Progresso / Método de correspondência de documentos</div></div>
@@ -3519,39 +3519,39 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 
 					<p>Resumindo, se quiser apagar ou exportar os destaques do PDF mais tarde, será preciso copiar a <span class="ui">pasta .sdr</span> associada ao seu livro ao fazer backup ou copiar o seu livro para outros dispositivos.</p>
 
-					<div class="L2-Sub-heading" id="L2-importpdfhighlights" data-jump>7.4 Importing PDF Highlights</div>
+					<div class="L2-Sub-heading" id="L2-importpdfhighlights" data-jump>7.4 Importar Realces PDF</div>
 
-					<p>KOReader can import highlights from PDF files which are marked with other PDF applications. We can't give a list of compatible applications, but import feature generally works with popular PDF readers.</p>
+					<p>O KOReader pode importar realces de ficheiros PDF que são marcados com outras aplicações PDF. Não podemos dar uma lista de aplicações compatíveis, mas a funcionalidade de importe geralmente funciona com leitores PDF normais.</p>
 
-					<p>To import the highlights:</p>
+					<p>Para importar os realces:</p>
 
 					<ol>
-						<li>Open your PDF file with KOReader</li>
+						<li>Abra o seu ficheiro PDF com o KOReader</li>
 
 						<li>Aceda à <span class="ui">lista de Marcadores</span> através do menu ou do gesto
-							<div class="menu-breadcrumbs">TOP MENU / <img class="img_inline" src="pictures/top_bookmark.svg" style="width:26px;"> / Bookmarks</div></li>
+							<div class="menu-breadcrumbs">MENU SUPERIOR / <img class="img_inline" src="pictures/top_bookmark.svg" style="width:26px;"> / Marcadores</div></li>
 
-						<li>Press the <span class="ui" style="font-family: microns;"></span> button at the top-left corner.</li>
+						<li>Pressione o botão <span class="ui" style="font-family: microns;"></span> no canto superior esquerdo.</li>
 
-						<li>On the opened dialog, choose <span class="ui">Import embedded annotations</span>. Your highlights will be added to the <span class="ui">Bookmarks</span> list.</li>
+						<li>No diálogo aberto, escolha <span class="ui">Importar anotações embutidas</span>. Os seus realces serão adicionados à lista de <span class="ui">Marcadores</span>.</li>
 					</ol>
 
-					<p>After the import process, highlights in the PDF will turn into regular KOReader highlights. Which means, you can:</p>
+					<p>Após o processo de importação, realces no ficheiro PDF serão tornados em realces KOReader regulares. O que significa que pode:</p>
 
 					<ul>
-						<li>Add notes to them</li>
-						<li>Change their style and color</li>
-						<li>Delete them <b>(See the note below)</b></li>
-						<li>Export them in various formats</li>
+						<li>Adicionar notas aos mesmos</li>
+						<li>Alterar o seu estilo e cor</li>
+						<li>Elimine-os <b>(Veja a nota em baixo)</b></li>
+						<li>Exportá-los em vários formatos</li>
 					</ul>
 
-					<p><b>How deletion works:</b> When you import highlights, KOReader doesn't modify the original highlights in your PDF. It adds imported highlights as a layer on top of the originals. So if you delete an imported highlight, only this <b>added layer</b> is deleted. Your original highlights are not deleted from the PDF file. You can open this PDF with another reader and still see the original highlights.</p>
+					<p><b>Como eliminações funcionam:</b> Quando importa realces, o KOReader não modifica os realces originais no seu PDF. Adiciona realces importados enquanto uma camada por cima dos originais. Por isso se eliminar um realce importado, apenas esta <b>camada adicionada</b> será eliminada. Os seus realces originais não são eliminados do ficheiro PDF. Pode abrir este PDF com outro leitor e continuar a ver os realces originais.</p>
 
-					<div class="warning"><span class="microns_warning" title="Warning"></span> If you enable the <span class="ui">Write highlights into PDF</span> option, embedded highlights too will be deleted from the PDF file when you delete an imported highlight.
+					<div class="warning"><span class="microns_warning" title="Warning"></span> Se ativar a opção <span class="ui">Escrever realces para o PDF</span>, realces embutidos também serão eliminados do ficheiro PDF quando elimina um realce importado.
 
-					<div class="menu-breadcrumbs">TOP MENU / <img class="img_inline" src="pictures/top_document.svg" style="width:26px;"> / Highlights / Write highlights into PDF</div></div>
+					<div class="menu-breadcrumbs">MENU SUPERIOR / <img class="img_inline" src="pictures/top_document.svg" style="width:26px;"> / Realces / Escrever realces para o PDF</div></div>
 
-					<div class="L2-Sub-heading" id="L2-ocr">7.5 Using OCR</div>
+					<div class="L2-Sub-heading" id="L2-ocr">7.5 Usar OCR</div>
 					<p>
 						<b>OCR (Reconhecimento Ótico de Caracteres)</b> é o processo de extrair texto de imagens. No contexto do KOReader, é geralmente usado para extrair texto de páginas de livro digitalizadas em ficheiros PDF. KOReader depende do <a href="https://github.com/tesseract-ocr/tessdoc">Tesseract Open Source OCR Engine</a> para esta tarefa.
 					</p>
@@ -3580,7 +3580,7 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 
 					<p>Esta acção está sob:</p>
 
-					<div class="menu-breadcrumbs">TOP MENU / <img class="img_inline" src="pictures/gear.svg" style="width:22px;"> / Taps and Gestures / Gesture manager / "ANY GESTURE" / Screen and lights / Full refresh rate</div>
+					<div class="menu-breadcrumbs">MENU DE TOPO / <img class="img_inline" src="pictures/gear.svg" style="width:22px;"> / Toques e Gestos / Gestor de gestos / "QUALQUER GESTO" / Ecrãs e luzes / Taxa de atualização completa</div>
 
 					<div class="L2-Sub-heading" id="L2-panelzoom">8.2 Zoom do Painel</div>
 
@@ -3626,7 +3626,7 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 
 					<p>A sua melhor opção é construir um ficheiro <b>CBZ</b> que funciona melhor no KOReader. Um ficheiro com uma extensão <b>.cbz</b> é um ficheiro zip (sem compressão) que é uma coleção de imagens. Guarda múltiplas imagens, geralmente ficheiros <b>.png</b> ou <b>.jpeg</b>, organizados em páginas de banda desenhada. KOReader também pode abrir ficheiros <b>CBT</b>, que são semelhantes a ficheiros <b>CBZ</b> mas usam um formato de arquivo <b>TAR</b>.</p>
 
-					<p>Easiest way to convert a manga to <b>CBZ</b> is to get the manga as images from various websites, then convert them using <a href="https://github.com/ciromattia/kcc">Kindle Comic Converter</a>. There are some useful settings like <b>auto-rotating two-page splits to landscape and applying dithering</b> so that e-ink rendered gradients are smoothly dithered without jagged layers.</p>
+					<p>A maneira mais fácil de converter uma manga para <b>CBZ</b> é obter as mangas como imagens de vários websites, e depois convertê-los com <a href="https://github.com/ciromattia/kcc">Kindle Comic Converter</a>. Existem algumas definições úteis como <b>auto rotação da divisão de duas páginas para paisagem e aplicar ruído digital</b> para que gradientes renderizados em e-ink seja renderizadas com ruído de forma suave sem camadas irregulares.</p>
 
 					<div class="L3-Smaller-heading">Que resolução usar</div>
 					<p>Os melhores resultados podem ser alcançados ao redimensionar as imagens para o tamanho exato do ecrã do seu e-reader. Um <b>CBZ</b> específico ao ecrã que tem como alvo o tamanho do ecrã do seu dispositivo previne redimensionamento durante leitura. KOReader reduz a escala das suas imagens para o seu ecrã enquanto lê mas isto não é recomendado porque KOReader adiciona uma passagem de incerteza antes de dimensionar e isto causa perda de qualidade.</p>
@@ -3656,9 +3656,9 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 
 					<div class="L2-Sub-heading" id="L2-mangatips">8.5 Outras dicas para manga</div>
 
-					<div class="L3-Smaller-heading">Getting rid of rainbow effect on color e-ink screens</div>
+					<div class="L3-Smaller-heading">Livrar-se do efeito de arco íris em cores em ecrãs e-ink</div>
 
-					<p>Due to the color e-ink screen technology, it is possible to see rainbow like color artifacts when reading black-and-white comics/manga with fine shading or dots. If you are having this problem, there is a KOReader plugin named <span class="external">Derainbowify</span> that solves it. You can see the detailed info and install instructions on the <a href="https://github.com/Euphoriyy/derainbowify.koplugin">GitHub page</a> of this plugin.</p>
+					<p>Devido à tecnologia de ecrã e-ink, é possível que veja artefactos de cor parecidos com um arco íris ao ler banda desenhada/manga a preto e branco com sombreamento fino ou pontos. Se está a ter este problema, existe um plugin do KOReader com o nome <span class="external">Derainbowify</span> que resolve isto. Pode ver a informação detalhada e instruções de instalação na <a href="https://github.com/Euphoriyy/derainbowify.koplugin">Página GitHub</a> deste plugin.</p>
 
 					<div class="L3-Smaller-heading">Modo imersivo no KOReader</div>
 
@@ -3666,7 +3666,7 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 						Se quiser desfrutar a sua manga de uma forma mais imersiva, certifique-se que selecionou a resolução exatamente igual à do seu dispositivo em <b>KCC</b> quando cria o seu ficheiro <b>CBZ</b>. Também pode esconde a barra de progresso inferior enquanto lê a sua manga no KOReader. Assim terá uma vista de tela cheia imersiva do seu manga sem obstruções.
 					</p>
 
-					<div class="L3-Smaller-heading">Extra step for smooth gradients <span class="microns_warning" title="Advanced topic"></span></div>
+					<div class="L3-Smaller-heading">Passo extra para suavizar gradientes <span class="microns_warning" title="Advanced topic"></span></div>
 
 					<p>
 						Depois de usar <span class="external">KCC</span> para criar um ficheiro <b>CBZ</b>, pode aplicar <b>ruído digital</b> às imagens. Desta maneira, gradiente renderizados em e-ink serão suavemente difundidos sem qualquer camadas serrilhadas. Este passo irá produzir volumes manga detalhados que parecerão melhor no KOReader.
@@ -3735,17 +3735,17 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 
 					<p><span class="ui">ATUALIZAR INFORMAÇÕES DO LIVRO EM CACHE:</span> KOReader armazena em cache a metadata de um livro e a capa do livro quando o adiciona à sua biblioteca. Se fizer algumas alterações ao livro após copiá-lo para o seu dispositivo, esta informação pode precisar de ser atualizada. Se ver uma capa ou metadata errados, pode atualizar a informação do livro com este item de menu.</p>
 
-					<div class="L3-Smaller-heading" data-jump>Showing hidden files and directories in File Browser</div>
-					<p>Normally, KOReader <b>file browser</b> doesn't show these two groups of files and directories:</p>
+					<div class="L3-Smaller-heading" data-jump>Mostrar ficheiros e diretórios escondidos no Navegador de Ficheiros</div>
+					<p>Normalmente, o <b>navegador de ficheiros</b> do KOReader não mostra estes dois grupos de ficheiros e diretórios:</p>
 
 					<ol>
-						<li><b>Hidden files and directories:</b> These are files and directories that start with a dot (.) character, like <span class="ui">.screensavers</span>. If you want to see these directories and files, enable this option:
+						<li><b>Ficheiros e diretórios escondidos:</b> Estes são os ficheiros e diretórios que começam com um caractere ponto (.), tipo <span class="ui">.screensavers</span>. Se quiser ver estes diretórios e ficheiros, ative esta opção:
 
-						<div class="menu-breadcrumbs">(FILE BROWSER) TOP MENU / <img class="img_inline" src="pictures/top_cabinet.svg" style="width:26px;"> / Settings / Show hidden files</div></li>
+						<div class="menu-breadcrumbs">(NAVEGADOR DE FICHEIROS) MENU DE TOPO / <img class="img_inline" src="pictures/top_cabinet.svg" style="width:26px;"> / Definições / Mostrar ficheiros escondidos</div></li>
 
-						<li><b>Unsupported file types:</b> These are the file types that KOReader <b>can't open directly</b>, like font files with a <b>.ttf</b> extension. KOReader can directly open these file types: PDF, EPUB, DJVU, MOBI, CBR, CBZ, CBT, DOCX, RTF, HTML, HTMLZ, TXT, XPS, FB2, PDB, CHM and MD document types, image files and ZIP/RAR archives, so only these files are visible in the <span class="ui">file browser</span>. If you want to see the unsupported file types too, you can enable this option:
+						<li><b>Tipos de ficheiros não suportados:</b> Estes são o tipo de ficheiros que o KOReader <b>não consegue abrir diretamente</b>, tipo ficheiros de fonte com uma extensão <b>.ttf</b>. O KOReader consegue abrir diretamente este tipo de ficheiros: PDF, EPUB, DJVU, MOBI, CBR, CBZ, CBT, DOCX, RTF, HTML, HTMLZ, TXT, XPS, FB2, PDB, CHM e documentos do tipo MD, ficheiros de imagem e arquivos ZIP/RAR, por isso apenas estes ficheiros estão visíveis no <span class="ui">navegador de ficheiros</span>. Se também quiser ver o tipo de ficheiros não suportados, pode ativar esta opção:
 
-						<div class="menu-breadcrumbs">(FILE BROWSER) TOP MENU / <img class="img_inline" src="pictures/top_cabinet.svg" style="width:26px;"> / Settings / Show unsupported files</div></li>
+						<div class="menu-breadcrumbs">(NAVEGADOR DE FICHEIROS) MENU SUPERIOR / <img class="img_inline" src="pictures/top_cabinet.svg" style="width:26px;"> / Definições / Mostrar ficheiros não suportados</div></li>
 					</ol>
 
 					<div class="L3-Smaller-heading">Trabalhar em múltiplos ficheiros</div>
@@ -4040,10 +4040,10 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 						<li>Pode adicionar os seus PDFs problemáticos a uma coleção, para que quando os abra o <span class="ui">Auto OCR</span> ou <span class="ui">Modo de refluir</span> é ativado com um perfil.</li>
 					</ul>
 
-					<div class="L2-Sub-heading" id="L2-optimizing">9.4 Optimizing Documents</div>
+					<div class="L2-Sub-heading" id="L2-optimizing">9.4 Otimizar Documentos</div>
 
 					<p>
-						KOReader is designed to work efficiently even on the limited hardware of e-book readers. But there will always be poorly formatted documents which slow down KOReader. Here we will give some tips for optimizing your document depending on the file type.
+						O KOReader está desenhado para trabalhar eficientemente mesmo no hardware limitado de leitores e-book. Mas haverão sempre documentos mal formatados que abrandarão o KOReader. Aqui damos algumas dicas para otimizar o seu documento dependendo do tipo de ficheiro.
 					</p>
 
 					<div class="L3-Smaller-heading">Ficheiros EPUB</div>
@@ -4083,7 +4083,7 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 
 					<div class="L3-Smaller-heading">Ficheiros PDF</div>
 
-					<p>PDF files can be slow because of these problems:</p>
+					<p>Ficheiros PDF podem ser lentos por causa destes problemas:</p>
 
 					<ul>
 						<li>O próprio ficheiro PDF pode ser <b>demasiado grande para a memória do seu dispositivo</b>.</li>
@@ -4099,9 +4099,9 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 							<div class="menu-breadcrumbs">MENU INFERIOR / <img class="img_inline" src="pictures/bottom_contrast.svg" style="width:22px;"> / Qualidade de renderização</div></li>
 					</ul>
 
-					<p>Unfortunately, for bad PDF files there are not many solutions. Generally best solution with problematic PDFs is trying to find a better version of it. Or if another file type is available for download, like EPUB instead of PDF (or reverse) you can try that format.</p>
+					<p>Infelizmente, para ficheiros PDF estragados não existem muitas soluções. Geralmente a melhor solução com PDFs problemáticos é encontrar uma versão melhor dos mesmos. Ou se outro tipo de ficheiro está disponível para download, como EPUB em vez de PDF (ou o inverso), pode tentar esse formato.</p>
 
-					<p>Also you can try to convert your documents into the more flexible EPUB format. Here are some apps that can help you when working with PDFs:</p>
+					<p>Também pode tentar converter os seus documentos para o formato EPUB mais flexível. Aqui estão algumas aplicações que podem ajudá-lo quando trabalha com PDF's:</p>
 
 					<ul>
 						<li><a href="https://calibre-ebook.com/">Calibre</a> pode converter os seus documentos para vários formatos. Também tem um editor de texto embutido que permite-lhe editar e-books (e arranjar problemas) nos formatos de e-book mais populares, EPUB e Kindle.</li>
@@ -4111,38 +4111,38 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 						<li><a href="https://github.com/ocrmypdf/OCRmyPDF">OCRmyPDF</a> é uma aplicação de linha de comandos que pode adicionar uma camada de texto OCR a ficheiros PDF digitalizados (que contém apenas imagens sem texto), permitindo pesquisa e copiar-colar. Pode ser especialmente útil para ler livros antigos digitalizados. Também pode otimizar as imagens para um ficheiro de tamanho menor.</li>
 					</ul>
 
-					<div class="L3-Smaller-heading">Manga and Comics</div>
+					<div class="L3-Smaller-heading">Manga e Bandas Desenhadas</div>
 
-					<p>We have a dedicated section for optimizing manga and comics: <a href="#L2-mangaprepare" class="internalink">Optimizing Manga</a></p>
+					<p>Temos uma secção dedicada para otimizar manga e bandas desenhadas: <a href="#L2-mangaprepare" class="internalink">Otimizar Manga</a></p>
 
 					<div class="L3-Smaller-heading">Ficheiros TEXT</div>
 
-					<p>KOReader has a very efficient text processing engine. Also books are cached on first opening so KOReader can open them faster next time. But despite these optimizations, unusually large text files might still take longer to open. For example, online Chinese novels are known to reach tens of millions of words and generally saved as text files.</p>
+					<p>O KOReader tem um motor de processador de texto muito eficiente. Livros também são armazenados em cache na primeira abertura para que o KOReader os possa abrir mais rápido na próxima vez. Mas apesar destas otimizações, ficheiros de texto excecionalmente grandes poderão mesmo assim levar algum tempo a abrir. Por exemplo, novelas Chinesas online são conhecidas por alcançar as dezenas de milhões de carateres e são geralmente guardadas enquanto ficheiros de texto.</p>
 
-					<p>Problem with large text files is the delay when first rendering the book and when modifying the text appearance later. If you try to change the font size of a very large <b>.txt</b> book, you might see a big delay after each adjustment because all of the book has to be rendered again. KOReader has a <b>partial rendering</b> system which shortens this type of delay considerably. But this feature <b>can't be used with text files</b> because these files are not divided into chapters (you can read more about <span class="ui">partial rendering</span> <a href="#L2-indicators" class="internalink">here</a>).</p>
+					<p>O problema com ficheiros de texto grandes é que o atraso da primeira renderização do livro e o modificar a aparência do texto posteriormente. Se tentar alterar o tamanho da fonte em um livro <b>.txt</b> muito grande, poderá observar um grande atraso após cada ajuste devido ao facto do livro ter que ser renderizado novamente. O KOReader tem um sistema de <b>renderização parcial</b> que encurta este tipo de atraso consideravelmente. Mas esta funcionalidade <b>não pode ser usada com ficheiros de texto</b> porque estes ficheiros não estão divididos em capítulos (pode ler mais sobre <span class="ui">renderização parcial</span> <a href="#L2-indicators" class="internalink">aqui</a>).</p>
 
-					<p>To benefit from <b>partial rendering</b> speed-up, you can convert your large text file to <b>EPUB</b> format using the <span class="external">Calibre</span> application. <span class="external">Calibre</span> will automatically divide your text file into smaller individual files during conversion and pack them into a standard <b>EPUB</b> file. After this conversion, you can change your book appearance much faster. You can download <span class="external">Calibre</span> from this <a href="https://calibre-ebook.com/">page</a> and find online tutorials for the <b>TXT-to-EPUB conversion</b> procedure.</p>
+					<p>Para beneficiar da rapidez de <b>renderização parcial</b>, pode converter o seu ficheiro de texto grande para o formato <b>EPUB</b> usando a aplicação <span class="external">Calibre</span>. <span class="external">Calibre</span> automaticamente dividirá o seu ficheiro de texto em ficheiros individuais mais pequenos durante a conversão e empacotá-los-à em um ficheiro <b>EPUB</b> standard. Após esta conversão, pode alterar a aparência do seu livro muito mais rápido. Pode transferir <span class="external">Calibre</span> a partir desta <a href="https://calibre-ebook.com/">página</a> e encontrar tutoriais online para o procedimento de <b>conversão de TXT-para-EPUB</b>.</p>
 
 					<div class="L3-Smaller-heading">Páginas Web</div>
 
-					<p><a href="https://github.com/gildas-lormeau/SingleFile#install">SingleFile</a> is a browser extension for <b>Mozilla Firefox, Google Chrome</b> and <b>Microsoft Edge</b>. This extension allows saving a web page as a <b>single .html file</b> with all the resources (images, stylesheets, scripts) embedded. Then you can copy this single file to your device and read with KOReader.</p>
+					<p><a href="https://github.com/gildas-lormeau/SingleFile#install">SingleFile</a> é uma extensão de browser para <b>Mozilla Firefox, Google Chrome</b> e <b>Microsoft Edge</b>. Esta extensão permite guardar uma página web como um <b>único ficheiro .html</b> com todos os recursos (imagens, stylesheets, scripts) embutidos. Depois pode copiar este ficheiro individual para o seu dispositivos e lê-lo com o KOReader.</p>
 
 					<div class="L2-Sub-heading" id="L2-opdscatalogs" data-jump>9.5 Catalogo OPDS</div>
 
-					<p>An <b>OPDS (Open Publication Distribution System) catalog</b> is an online feed that acts like a digital library index. KOReader has OPDS support so you can browse these digital libraries, search for books on them and download the books directly to your device.</p>
+					<p>Um <b>catálogo OPDS (Open Publication Distribution System)</b> é um feed online que funciona como um índice de biblioteca digital. O KOReader suporta OPDS para que possa navegar estas bibliotecas digitais por livros nas mesmas e transferir os ficheiros diretamente para o seu dispositivo.</p>
 
-					<p>KOReader comes pre-configured with some large OPDS catalogs like <a href="https://www.gutenberg.org/">Project Gutenberg</a> and <a href="https://standardebooks.org/">Standard Ebooks</a> and you can add other OPDS catalogs. To open the OPDS dialog, go to:</p>
+					<p>O KOReader vem pré-configurado com alguns catálogos OPDS grander como <a href="https://www.gutenberg.org/">Project Gutenberg</a> e <a href="https://standardebooks.org/">Standard Ebooks</a> e pode adicionar outros catálogos OPDS. Para abrir o diálogo OPDS, vá a:</p>
 
-					<div class="menu-breadcrumbs">(FILE BROWSER) TOP MENU / <img class="img_inline" src="pictures/top_search.svg" style="width:26px;"> / OPDS catalog</div>
+					<div class="menu-breadcrumbs">(NAVEGADOR DE FICHEIROS) MENU SUPERIOR / <img class="img_inline" src="pictures/top_search.svg" style="width:26px;"> / Catálogo OPDS</div>
 
-					<p><b>Using personal OPDS servers</b></p>
-					<p>In addition to the public catalogs, you can use OPDS system to manage your own library. Using the <span class="external">Calibre</span> application, you can serve the books on your computer as an OPDS catalog, which you can browse directly from KOReader. Click <a href="https://manual.calibre-ebook.com/generated/en/calibre-server.html">here</a> for <span class="external">Calibre</span> instructions about configuring an OPDS server.</p>
+					<p><b>Utilizar servidores OPDS pessoais</b></p>
+					<p>Para além de catálogos públicos, pode utilizar o sistema OPDS para gerir a sua própria biblioteca. Utilizando a aplicação <span class="external">Calibre</span>, pode servir os livros no seu computador em um catálogo OPDS, o qual pode navegar diretamente a partir do KOReader. Clique <a href="https://manual.calibre-ebook.com/generated/en/calibre-server.html">aqui</a> para instruções <span class="external">Calibre</span> sobre configurar um servidor OPDS.</p>
 
-					<p><span class="external">Kavita</span> is also an open-source and feature rich, cross platform reading server. You can setup your own server and share your reading collection with your friends and family. It also has <b>OPDS</b> and <b>progress sync</b> support for KOReader. Using this application, you can access your library from your reader device and synchronize reading positions between different devices to continue reading where you have left. Project's page is <a href="https://www.kavitareader.com/">here</a>. Documentation for <b>OPDS</b> and <b>progress sync</b> for KOReader users is <a href="https://wiki.kavitareader.com/guides/3rdparty/koreader/">here</a>.</p>
+					<p><span class="external">Kavita</span> também e um servidor de leitura de fonte aberta e rico em funcionalidades, funcional entre plataformas. Pode configurar o seu próprio servidor e partilhar a sua coleção de leitura com os seus amigos e família. Também tem suporte de <b>OPDS</b> e <b>sincronização de progresso</b> para o KOReader. Ao utilizar esta aplicação pode aceder à sua biblioteca a partir do ser dispositivo de leitura e sincronizar posições de leitura entre diferentes dispositivos para continuar a ler onde parou. A página do projeto está <a href="https://www.kavitareader.com/">aqui</a>. A documentação para <b>OPDS</b> e <b>sincronização de progresso</b> para utilizadores do KOReader está <a href="https://wiki.kavitareader.com/guides/3rdparty/koreader/">aqui</a>.</p>
 
-					<p>After setting up your own OPDS servers, you need to add them to KOReader. Instructions are <a href="https://github.com/koreader/koreader/wiki/OPDS-support">here</a>.</p>
+					<p>Após configurar o seu servidor OPDS, pode precisar de adicioná-los ao KOReader. As instruções estão <a href="https://github.com/koreader/koreader/wiki/OPDS-support">aqui</a>.</p>
 
-					<div class="L2-Sub-heading" id="L2-synchronizingprogress" data-jump>9.6 Synchronizing Progress</div>
+					<div class="L2-Sub-heading" id="L2-synchronizingprogress" data-jump>9.6 Sincronizar Progresso</div>
 
 					<p>If you are using KOReader on several devices like e-reader, phone, tablet or desktop computer, KOReader can synchronize your reading progress between them. Using the <span class="ui">progress sync</span> feature, you can continue reading seamlessly when switching from your e-reader at home to your phone on the commute for example.</p>
 
