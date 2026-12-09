@@ -4198,23 +4198,23 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 					<p><b>Correspondência binária (predefinição)</b></p>
 					<p>Por predefinição, <b>sincronização de progresso</b> utiliza o método de <span class="ui">correspondência binária</span> para identificar os ficheiros. Neste métodos, o KOReader gera um <b>hash MD5</b> parcial do conteúdo do ficheiro (que se parece a isto: 0b229176d4e8db7f...) Qualquer alteração pequena a este ficheiro, altera completamente esta hash por isso o método de <b>correspondência binária</b> funciona apenas se ambos os ficheiros forem perfeitamente idênticos.</p>
 
-					<p>If you are copying the <b>exact same file</b> manually to all your devices, this method should work. But for example if you are using <span class="external">Calibre</span> to send books to your devices, <b>binary matching</b> will fail.</p>
+					<p>Se está a copiar <b>exatamente o mesmo ficheiro</b> manualmente para todos os seus dispositivos, este método deve funcionar. Mas por exemplo se está a usar <span class="external">Calibre</span> para enviar livros para os seus dispositivos, <b>correspondência binária</b> irá falhar.</p>
 
-					<p>Because <span class="external">Calibre</span> writes its own information like <b>viewer progress</b> directly into the file, which changes the <b>file hash calculation</b>, so KOReader will treat these files (original and <span class="external">Calibre</span> modified) as two different books. If you have this problem you can use the alternative method explained below.</p>
+					<p>Porque o <span class="external">Calibre</span> escreve a sua própria informação tal como <b>progresso de visualização</b> diretamente para o ficheiro, que altera o <b>calcular do hash do ficheiro</b>, e por isso os KOReader trata estes ficheiros (original e modificado pelo <span class="external">Calibre</span>) enquanto dois livros diferentes. Se tem este problema pode usar o método alternativo explicado abaixo.</p>
 
 					<br>
 					<p><b>Correspondência de nome de ficheiro</b></p>
 
-					<p>This is a "looser" matching method designed for users whose files might vary slightly between devices due to the changes made to the documents by other software like <span class="external">Calibre</span>, as explained above.</p>
+					<p>Isto é um método de correspondência "menos restritivo" desenhado para utilizadores cujos ficheiros variam ligeiramente entre dispositivos devido a alterações feitas aos documentos feitas por outro software como o <span class="external">Calibre</span>, conforme explicado acima.</p>
 
-					<p>In this method, KOReader only checks if the <b>filenames (including the extension) of the two documents</b> are identical to match them. So if you are using <span class="external">Calibre</span> or some other library management software to manage your library across different devices, you can change to <span class="ui">Filename matching</span>.</p>
+					<p>Neste método, o KOReader verifica apenas se os <b>nomes de ficheiros (incluindo a extensão) dois documentos</b> são idênticos para os corresponder. Por isso se estiver a usar o <span class="external">Calibre</span> ou algum outro software de gestão de biblioteca para gerir a sua biblioteca entre diferentes dispositivos, pode alterá-lo para <span class="ui">Correspondência de nome de ficheiro</span>.</p>
 
-					<div class="info"><span class="microns_info" title="Contextual information"></span> You can also have a look at the <a href="#L2-metadatastorage" class="internalink">Book metadata storage options</a> section of the guide for in-depth information.</div>
+					<div class="info"><span class="microns_info" title="Contextual information"></span> Também pode dar uma vista de olhos à secção <a href="#L2-metadatastorage" class="internalink">Opções de armazenamento de metadados do livro</a> do guia para informações mais aprofundadas.</div>
 
-					<div class="L3-Smaller-heading">Privacy and security of the synchronization process</div>
+					<div class="L3-Smaller-heading">Privacidade e segurança do processo de sincronização</div>
 
 					<ul>
-						<li><span class="external">KOReader sync server</span>, the software that handles KOReader's synchronization process is an open-source project. You can find more information including the source code on its <a href="https://github.com/koreader/koreader-sync-server">GitHub page</a>.</li>
+						<li><span class="external">Servidor de sincronização KOReader</span>, o software que lida com o processo de sincronização do KOReader é um projeto de código aberto. Pode obter mais informações incluindo a fonte do código na sua <a href="https://github.com/koreader/koreader-sync-server">página GitHub</a>.</li>
 
 						<li>Synchronization server <b>does not store file name or content</b>. This means, the server can't know what you are reading. When you synchronize the progress of a document, only this information is transferred and kept on the server:
 
