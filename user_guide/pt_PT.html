@@ -4216,65 +4216,65 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 					<ul>
 						<li><span class="external">Servidor de sincronização KOReader</span>, o software que lida com o processo de sincronização do KOReader é um projeto de código aberto. Pode obter mais informações incluindo a fonte do código na sua <a href="https://github.com/koreader/koreader-sync-server">página GitHub</a>.</li>
 
-						<li>Synchronization server <b>does not store file name or content</b>. This means, the server can't know what you are reading. When you synchronize the progress of a document, only this information is transferred and kept on the server:
+						<li>O servidor de sincronização <b>não armazena o nome ou conteúdo do ficheiro</b>. Isto significa que, o servidor não consegue saber o que está a ler. Quando sincroniza o progresso de um documento, apenas esta informação é transferida e mantida no servidor:
 
 							<ol>
-								<li>User name (that you have chosen)</li>
-								<li>Unique id of the document (MD5 hash of the file which looks like this: 0b229176...)</li>
-								<li>Furthest reading position for this document</li>
+								<li>Nome de utilizador (que escolheu)</li>
+								<li>Id único do documento (hash MD5 do ficheiro que se parece com isto: 0b229176...)</li>
+								<li>A posição de leitura mais à frente para este documento</li>
 							</ol></li>
 
-						<li>Your password <b>is not stored</b> on the server (only a MD5 hash is kept).</li>
+						<li>A sua palavra passe <b>não é armazenada</b> no servidor (apenas um hash MD5 é mantido).</li>
 
-						<li>All communication between KOReader and the sync server is secured with HTTPS.</li>
+						<li>Toda a comunicação entre o KOReader e servidor de sincronização é seguro através de HTTPS.</li>
 					</ul>
 
-					<div class="L3-Smaller-heading">Hosting your own sync server <span class="microns_warning" title="Advanced topic"></span></div>
+					<div class="L3-Smaller-heading">Hospedar o seu próprio servidor de sincronização <span class="microns_warning" title="Advanced topic"></span></div>
 
-					<p>You also have the option to host your own sync server if you wish. You can use the official <a href="https://github.com/koreader/koreader-sync-server">KOReader sync server</a> or one of the alternatives you can see on this <a href="https://github.com/ruiribeiro04/awesome-koreader/#sync-servers-self-hosted">page</a>.</p>
+					<p>Também tem a opção de hospedar o seu próprio servidor de sincronização se desejar. Pode usar o <a href="https://github.com/koreader/koreader-sync-server">servidor de sincronização KOReader</a> oficial ou uma das alternativas que pode ver nesta <a href="https://github.com/ruiribeiro04/awesome-koreader/#sync-servers-self-hosted">página</a>.</p>
 
-					<p>There are also other projects like <a href="https://github.com/janeczku/calibre-web">Calibre-Web</a> which are library management solutions with an integrated <b>KOReader sync server</b>.</p>
+					<p>Também existem outros projetos como <a href="https://github.com/janeczku/calibre-web">Calibre-Web</a> que são soluções de gestão de biblioteca com um <b>servidor de sincronização KOReader</b> embutido.</p>
 
-					<div class="L2-Sub-heading" id="L2-metadataarchive" data-jump>9.7 Book Metadata Archive</div>
+					<div class="L2-Sub-heading" id="L2-metadataarchive" data-jump>9.7 Arquivo de Metadados de Livro</div>
 
-					<p>First we will explain KOReader's file deletion behavior so you will better understand the <b>Book Metadata Archive</b> feature:</p>
+					<p>Primeiro explicaremos o comportamento de eliminação de ficheiros do KOReader para que perceba melhor a funcionalidade <b>Arquivo de Metadados de Livros</b>:</p>
 
-					<p>Normally when you copy a document to your device and open it for the first time, KOReader creates a new directory with a name like <span class="ui">your_document_name.sdr</span> and uses this directory to keep the settings, annotations and progress for this document.</p>
+					<p>Normalmente quando copia um documento para o seu dispositivo e abre-o pela primeira vez, o KOReader cria um novo diretório com o nome tipo <span class="ui">your_document_name.sdr</span> e utiliza este diretório para manter as definições, anotações e progresso para este documento.</p>
 
-					<p>When you delete a document using KOReader's <span class="ui">File Browser</span>, KOReader deletes this <b>.sdr directory</b> too. Which means that you lose all the settings, annotations and progress for the deleted document. If you copy this document to your e-reader again and open it with KOReader, it will be like opening it for the first time.</p>
+					<p>Quando elimina um documento usando o <span class="ui">Navegador de Ficheiros</span> do KOReader, o KOReader também elimina este <b>diretório .sdr</b>. O que significa que perde todas as configurações, anotações e progresso para o documento eliminado. Se copiar este documento para o seu e-reader novamente e abri-lo sem o KOReader, será como abri-lo pela primeira vez.</p>
 
-					<p>But for example, what if you want to delete the finished books (maybe you don't like clutter in your library or you are out of space), but also you don't want to lose the highlights from these books? <b>Book Metadata Archive</b> feature allows you to do this.</p>
+					<p>Mas por exemplo, e se quiser eliminar os livros acabados (talvez não goste de desordem na sua biblioteca ou não tem espaço), mas também não quer perder os realces desses livros? A funcionalidade <b>Arquivo de Metadados de Livros</b> permite-lhe fazer isso.</p>
 
 					<br>
 
-					<p><b>How this feature works:</b></p>
+					<p><b>Como é que esta funcionalidade trabalha:</b></p>
 
 					<ol>
-						<li>First you have to activate the feature by choosing an <b>archive location</b> here:
-							<div class="menu-breadcrumbs">TOP MENU / <img class="img_inline" src="pictures/gear.svg" style="width:26px;"> / Document / Book metadata archive / Archive location:</div></li>
+						<li>Primeiro tem que ativar a funcionalidade ao escolher a <b>localização de arquivo</b> aqui:
+							<div class="menu-breadcrumbs">MENU SUPERIOR / <img class="img_inline" src="pictures/gear.svg" style="width:26px;"> / Documento / Localização de metadados do Livro / Localização de arquivo:</div></li>
 
-						<li>Now when you delete a document from the <span class="ui">File Browser</span>, you will see this option is enabled in the confirmation dialog: <span class="ui">[ ] save book to metadata archive</span></li>
+						<li>Agora quando elimina um documento a partir do <span class="ui">Navegador de Ficheiros</span>, verá que esta opção está ativada no diálogo de confirmação: <span class="ui">[ ] guardar livro para o arquivo de metadados</span></li>
 
-						<li>If you check this option when deleting, KOReader will copy the settings file for this document to your archive directory which you have chosen at the first step above.</li>
+						<li>Se marcar esta opção ao eliminar, o KOReader copiará as definições de ficheiro deste documento para o ser arquivo de diretório o qual terá escolhido no primeiro passo acima.</li>
 
-						<li>Then KOReader will delete your document and its associated <span class="ui">your_document_name.sdr</span> directory.</li>
+						<li>Depois o KOReader eliminará o seu documento e o diretório <span class="ui">your_document_name.sdr</span> associado.</li>
 					</ol>
 
-					<p>Your document is deleted, but its settings are in the archive. If you copy this document to your device again and open it, KOReader will notice that the settings for this document are in the archive and tell you this: <b>"This book was previously opened on this device. Would you like to restore its metadata from the archive?"</b> <span class="ui">Restore</span> button will use this archived settings file for this document so you will get back the settings, annotations and progress for this document.</p>
+					<p>O seu documento é eliminado, mas as suas configurações estão no arquivo. Se copiar este documento para o seu dispositivo novamente e abri-lo, o KOReader vai notar que as definições para este documento estão no arquivo e diz-lhe isto: <b>"Este livro foi aberto previamente neste dispositivo. Desejaria restaurar os seus metadados a partir do arquivo?"</b> O botão <span class="ui">Restaurar</span> utilizará este ficheiro de definições arquivada para este documento e por isso irá ter as definições, anotações e progresso para este documento de volta.</p>
 
-					<p>You can see the list of archived documents here:</p>
-					<div class="menu-breadcrumbs">TOP MENU / <img class="img_inline" src="pictures/gear.svg" style="width:26px;"> / Document / Book metadata archive / Archived books list</div>
+					<p>Pode ver a lista de documentos arquivados aqui:</p>
+					<div class="menu-breadcrumbs">MENU DE TOPO / <img class="img_inline" src="pictures/gear.svg" style="width:26px;"> / Documento / Localização da metadata do livro / Lista de livros arquivados</div>
 
-					<p>From this list, you can access the archived document's <b>information/metadata</b> and <b>bookmarks</b> by tapping on the name of the document. Also you can delete the document from the archive.</p>
+					<p>A partir desta lista, pode aceder à <b>informação/metadados</b> e <b>marcadores</b> do documento ao tocar no nome do documento. Também pode eliminar o documento a partir do arquivo.</p>
 
 					<br>
 
 					<p><b>Guardar metadados para o arquivo ao fechar o livro</b></p>
-					<p>If you enable this option from the same menu mentioned above, KOReader will save a copy of the the <b>settings file</b> of every document when closing it. Even if you delete a document and its .sdr folder outside of KOReader (Android file manager, when connected to your pc...) you will still have a backup of your document's settings.</p>
+					<p>Se ativar esta opção a partir do mesmo menu mencionado acima, o KOReader guardará uma cópia do <b>ficheiro de definições</b> para cada documento quando o fecha. Mesmo que elimine um documento e a sua pasta .sdr fora do KOReader (gestor de ficheiros Android, quando conectado ao seu pc...) ainda terá uma cópia de segurança das definições do seu documento.</p>
 
-					<p><span class="microns_info"></span> If <span class="ui">Save metadata to archive on book closing</span> option is enabled, but you uncheck the <span class="ui">save book to metadata archive</span> option in the file delete dialog, KOReader will delete the previously created settings archive file for this document.</p>
+					<p><span class="microns_info"></span> Se a opção <span class="ui">Guardar metadados para o arquivo no fechar do livro</span> estiver ativa, mas desmarcar a opção <span class="ui">guardar para o arquivo de metadados de livros</span> no diálogo de eliminação de ficheiro, o KOReader eliminará o ficheiro de arquivo das definições previamente criado para este documento.</p>
 
-					<div class="warning"><span class="microns_warning" title="Warning"></span> KOReader recognizes deleted files from their file hashes. This means the file you copied back to your device should be identical to the deleted file. Any changes like Calibre metadata written into the file or PDF highlights added, will change the hash of a file. In this case KOReader can't offer you the <span class="ui">Restore</span> option because it will see this as a different file. See the next section of the guide for more detailed info: <a class="internalink" href="L2-metadatastorage">Book Metadata Storage</a></div>
+					<div class="warning"><span class="microns_warning" title="Warning"></span> O KOReader reconhece ficheiros eliminados a partir dos hashes dos seus ficheiros. Isto significa que o ficheiro que copiou de volta para o seu dispositivo deve ser idêntico ao ficheiro eliminado. Quaisquer mudanças tipo metadados do Calibre escritos para o ficheiro ou realces PDF adicionados, alterará o hash do ficheiro. Neste caso o KOReader não pode oferecer-lhe a opção <span class="ui">Restaurar</span> porque verá isto enquanto um ficheiro diferente. Veja a secção seguinte do guia para informação mais detalhada: <a class="internalink" href="L2-metadatastorage">Armazenamento de Metadados de Livros</a></div>
 
 					<div class="L2-Sub-heading" id="L2-metadatastorage">9.8 Opções de armazenamento de metadados <span class="microns"></span></div>
 
@@ -4314,7 +4314,7 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 
 					<div class="L3-Smaller-heading">2. Diretórios de metadados num único diretório KOReader</div>
 
-					<div class="menu-breadcrumbs">TOP MENU / <img class="img_inline" src="pictures/gear.svg" style="width:26px;"> / Document / Book metadata location: ./docsettings</div>
+					<div class="menu-breadcrumbs">MENU SUPERIOR / <img class="img_inline" src="pictures/gear.svg" style="width:26px;"> / Documento / Localização do livro de metadados: ./docsettings</div>
 
 					<p>Este método é essencialmente o mesmo que o predefinido acima. A diferença é, que neste método, todas as pastas <b>.sdr</b> dos seus livros estarão dentro de um único diretório <b>que estão dentro da estrutura principal do diretório do KOReader</b>, em vez do diretório da sua biblioteca, ao lado dos ficheiros dos livros.</p>
 
@@ -4332,7 +4332,7 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 
 					<div class="L3-Smaller-heading">3. Diretórios individuais de metadados HASHED num único diretório KOReader</div>
 
-					<div class="menu-breadcrumbs">TOP MENU / <img class="img_inline" src="pictures/gear.svg" style="width:26px;"> / Document / Book metadata location: ./hashdocsettings</div>
+					<div class="menu-breadcrumbs">MENU SUPERIOR / <img class="img_inline" src="pictures/gear.svg" style="width:26px;"> / Documento / Localização do livro de metadados: ./hashdocsettings</div>
 
 					<p>Este método é semelhante a anteriores visto que as pastas <b>.sdr</b> estarão em um diretório interno. Mas este método foi desenvolvido para abordar as deficiências do método anterior. Porque normalmente se renomear um livro fora do KOReader (com o navegador/leitor de ficheiros nativo ao dispositivo a partir de um computador ao qual está ligado), o nome da pasta <b>.sdr</b> não vai corresponder e toda a metadata para aquele livro será perdido. <b>Se está a utilizar o Navegador de Ficheiros do KOReader para operações em ficheiros, isto é gerido automáticamente para que não hajam consequências.</b></p>
 
@@ -4435,8 +4435,8 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 
 					<div class="menu-breadcrumbs">MENU SUPERIOR / <img class="img_inline" src="pictures/gear.svg" style="width:22px;"> / Gestor de Gestos</div>
 
-					<p>You can see an overview of your currently defined gestures here:</p>
-					<div class="menu-breadcrumbs" data-jump>TOP MENU / <img class="img_inline" src="pictures/gear.svg" style="width:26px;"> / Taps and gestures / Gesture overview</div>
+					<p>Pode ver uma vista geral dos seus gestos atualmente definidos aqui:</p>
+					<div class="menu-breadcrumbs" data-jump>MENU SUPERIOR / <img class="img_inline" src="pictures/gear.svg" style="width:26px;"> / Toques e gestos / Vista geral de gestos</div>
 
 					<div class="centering-div">
 
@@ -4486,8 +4486,8 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 
 					<p>Esta é uma lista de todas as ações que pode atribuir a um gesto ao usar o menu <span class="ui">Gerenciador de Gestos</span>. Também pode usar a função de pesquisa no seu navegador (geralmente <b>Ctrl+F</b>) para pesquisar uma ação aqui. Estas ações também podem ser usadas no seu próprio <span class="ui">Menu Rápido</span>. Por favor verifique a secção relevante no guia para mais informações.</p>
 
-					<p>You can see an overview of your currently defined gestures here:</p>
-					<div class="menu-breadcrumbs" data-jump>TOP MENU / <img class="img_inline" src="pictures/gear.svg" style="width:26px;"> / Taps and gestures / Gesture overview</div>
+					<p>Pode ver uma vista geral dos seus gestos atualmente definidos aqui:</p>
+					<div class="menu-breadcrumbs" data-jump>MENU SUPERIOR / <img class="img_inline" src="pictures/gear.svg" style="width:26px;"> / Toques e gestos / Vista geral de gestos</div>
 
 					<div class="info"><span class="label_blue">INFORMAÇÃO</span> Ao escolher uma ação para um gesto, irá ver um item especial na lista chamado <span class="label_blue">pass through</span>. Esta ação é usada para manter o comportamento padrão desse gesto, tal como seleção de texto ao efetuar um toque longo ao pé dos cantos. Se quiser desativar este gesto para evitar ações acidentais, escolha <span class="ui">nada</span> como ação. Por outras palavras <span class="ui">pass through</span>=<b>outro gestor mode atuar sobre a mesma</b>, <span class="ui">nada</span>=<b>engolir a ação</b>.</div>
 
@@ -4506,7 +4506,7 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 							<li>Pesquisa de Coleções</li>
 							<li>Navegador de marcadores</li>
 							<li>Pesquisar no dicionário</li>
-							<li>Load dictionary preset <span style="font-family: microns;"></span></li>
+							<li>Carregar predefinição de dicionário <span style="font-family: microns;"></span></li>
 							<li>Alternar entre predefinições de dicionário</li>
 							<li>Pesquisar na Wikipédia</li>
 							<li>Mostrar menu</li>
@@ -4517,7 +4517,7 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 							<li>Captura de Ecrã</li>
 							<li>Alterar servidor SSH</li>
 							<li>Mostrar efemérides</li>
-							<li>Reading statistics <span style="font-family: microns;"></span></li>
+							<li>Ler estatísticas <span style="font-family: microns;"></span></li>
 							<li>Estatísticas de leitura: alternar</li>
 							<li>Estatísticas de leitura: mostrar progresso</li>
 							<li>Estatísticas de leitura: mostrar range de tempo</li>
@@ -4544,13 +4544,13 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 							<li>Desativar utilização do toque</li>
 							<li>Alterar utilização do toque</li>
 							<li>Inverter botões de virar página</li>
-							<li>Set page-turn button inversion <span style="font-family: microns;"></span></li>
+							<li>Definir botão de inversão de virar de página <span style="font-family: microns;"></span></li>
 							<li>Alternar repetição de tecla</li>
 							<li>Alternar acelerômetro</li>
 							<li>Ativar acelerómetro por 5 segundos</li>
 							<li>Alternar rotação automática na orientação atual</li>
-							<li>Set lock auto rotation to current orientation <span style="font-family: microns;"></span></li>
-							<li>Rotation <span style="font-family: microns;"></span></li>
+							<li>Definir bloquear de rotação automática para a orientação atual <span style="font-family: microns;"></span></li>
+							<li>Rotação <span style="font-family: microns;"></span></li>
 
 							<li>Alternar orientação</li>
 							<li>Inverter rotação</li>
@@ -4575,17 +4575,17 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 							<li>Aumentar a temperatura de cor da iluminação frontal</li>
 							<li>Reduzir a temperatura de cor da iluminação frontal</li>
 							<li>Alternar modo noturno</li>
-							<li>Set night mode <span style="font-family: microns;"></span></li>
+							<li>Definir modo de noite <span style="font-family: microns;"></span></li>
 
 							<li>Recarregamento total do ecrã</li>
 							<li>Taxa de atualização completa (sempre)</li>
 							<li>Taxa de atualização total (sem estar e modo noturno)</li>
 							<li>Taxa máxima de atualização (em modo noturno)</li>
-							<li>Always flash on chapter boundaries <span style="font-family: microns;"></span></li>
+							<li>Piscar sempre nos limites de capítulo <span style="font-family: microns;"></span></li>
 							<li>Alternar flashe no limite dos capítulos</li>
-							<li>Never flash on chapter's 2nd page <span style="font-family: microns;"></span></li>
+							<li>Nunca piscar na segunda página do capítulo <span style="font-family: microns;"></span></li>
 							<li>Alternar limpeza na 2.ª página de um capítulo</li>
-							<li>Always flash on pages with images <span style="font-family: microns;"></span></li>
+							<li>Piscar sempre nas páginas com imagens <span style="font-family: microns;"></span></li>
 							<li>Alternar atualização de páginas com imagens</li>
 
 							<li>Desligar temperatura de cor automática</li>
@@ -4598,10 +4598,10 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 
 						<div class="L3-Smaller-heading">Navegador de ficheiros</div>
 						<ol>
-							<li>Set display mode <span style="font-family: microns;"></span></li>
-							<li>Sort by <span style="font-family: microns;"></span></li>
-							<li>Reverse sorting <span style="font-family: microns;"></span></li>
-							<li>Folders and files mixed <span style="font-family: microns;"></span></li>
+							<li>Definir modo de exibição <span style="font-family: microns;"></span></li>
+							<li>Ordenar por <span style="font-family: microns;"></span></li>
+							<li>Ordenar por ordem reversa <span style="font-family: microns;"></span></li>
+							<li>Pastas e ficheiros misturados <span style="font-family: microns;"></span></li>
 							<li>Mostrar menu +</li>
 							<li>Alternar modo de seleção</li>
 							<li>Atualizar conteúdo</li>
@@ -4621,7 +4621,7 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 							<li>Mostrar menu inferior</li>
 							<li>Alternar barra de estado</li>
 							<li>Alternar barra de progresso do capítulo</li>
-							<li>Load status bar preset <span style="font-family: microns;"></span></li>
+							<li>Carregar predefinição da barra de estado <span style="font-family: microns;"></span></li>
 							<li>Capítulo anterior</li>
 							<li>Próximo capítulo</li>
 							<li>Primeira página</li>
@@ -4668,7 +4668,7 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 							<li>Alternar sentido de rotação da página</li>
 							<li>Alternar índice personalizado</li>
 							<li>Alternar fluxos ocultos personalizados</li>
-							<li>Set highlight action <span style="font-family: microns;"></span></li>
+							<li>Definir ação de realce <span style="font-family: microns;"></span></li>
 							<li>Alternar ação de destaque</li>
 							<li>Alternar estilo do destaque</li>
 							<li>Guardar metadados do livro</li>
@@ -4678,7 +4678,7 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 							<li>Exportar todas as notas de todos os livros no histórico</li>
 							<li>Mover livro atual para o arquivamento</li>
 							<li>Estatísticas de leitura: livro atual</li>
-							<li>Set auto progress sync <span style="font-family: microns;"></span></li>
+							<li>Definir sincronização de progresso automático <span style="font-family: microns;"></span></li>
 							<li>Alternar sincronização automática de progresso</li>
 							<li>enviar progresso deste dispositivo</li>
 							<li>Obter o progresso de outros dispositivos</li>
@@ -4686,34 +4686,34 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 
 						<div class="L3-Smaller-heading">Documentos refluíveis</div>
 						<ol>
-							<li>Set typography language <span style="font-family: microns;"></span></li>
+							<li>Definir tipografia de idioma <span style="font-family: microns;"></span></li>
 							<li>Alternar pontuação suspensa</li>
-							<li>Font <span style="font-family: microns;"></span></li>
+							<li>Fonte <span style="font-family: microns;"></span></li>
 							<li>Aumentar o tamanho da fonte</li>
 							<li>Diminuir o tamanho da fonte</li>
 							<li>Tamanho da fonte</li>
-							<li>Word spacing <span style="font-family: microns;"></span></li>
-							<li>Word expansion <span style="font-family: microns;"></span></li>
-							<li>Contrast <span style="font-family: microns;"></span></li>
-							<li>Font weight <span style="font-family: microns;"></span></li>
-							<li>Font hinting <span style="font-family: microns;"></span></li>
+							<li>Espaçamento de palavras <span style="font-family: microns;"></span></li>
+							<li>Expansão de palavra <span style="font-family: microns;"></span></li>
+							<li>Contraste <span style="font-family: microns;"></span></li>
+							<li>Peso de fonte <span style="font-family: microns;"></span></li>
+							<li>Hinting de fonte <span style="font-family: microns;"></span></li>
 
-							<li>Font kerning <span style="font-family: microns;"></span></li>
-							<li>Two columns <span style="font-family: microns;"></span></li>
-							<li>L/R margins <span style="font-family: microns;"></span></li>
-							<li>Sync T/B margins <span style="font-family: microns;"></span></li>
+							<li>Espaçamento entre letras de fonte <span style="font-family: microns;"></span></li>
+							<li>Duas colunas <span style="font-family: microns;"></span></li>
+							<li>Margens E/D <span style="font-family: microns;"></span></li>
+							<li>Sincronizar margens T/B <span style="font-family: microns;"></span></li>
 							<li>Margem de cima</li>
 							<li>Margem de baixo</li>
-							<li>View mode <span style="font-family: microns;"></span></li>
-							<li>Render mode <span style="font-family: microns;"></span></li>
-							<li>Zoom <span style="font-family: microns;"></span></li>
+							<li>Modo de vista <span style="font-family: microns;"></span></li>
+							<li>Modo de renderização <span style="font-family: microns;"></span></li>
+							<li>Ampliação <span style="font-family: microns;"></span></li>
 							<li>Espaçamento entre linhas</li>
 
-							<li>Alt status bar <span style="font-family: microns;"></span></li>
-							<li>Embedded style <span style="font-family: microns;"></span></li>
-							<li>Embedded fonts <span style="font-family: microns;"></span></li>
-							<li>Image scaling <span style="font-family: microns;"></span></li>
-							<li>Invert images <span style="font-family: microns;"></span></li>
+							<li>Barra de estado alternativa <span style="font-family: microns;"></span></li>
+							<li>Estilo embutido <span style="font-family: microns;"></span></li>
+							<li>Fontes embutidas <span style="font-family: microns;"></span></li>
+							<li>Escalonamento de imagem <span style="font-family: microns;"></span></li>
+							<li>Inverter imagens <span style="font-family: microns;"></span></li>
 							<li>Alternar ajustes de estilo</li>
 							<li>Editar ajuste de estilo específico do livro</li>
 							<li>Alternar ajustes de estilo específicos ao livro</li>
@@ -4724,33 +4724,33 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 							<li>Alternar passagem de páginas</li>
 							<li>Alternar o marcador de livro</li>
 							<li>Alternar refluxo</li>
-							<li>Zoom mode <span style="font-family: microns;"></span></li>
+							<li>Modo de ampliação <span style="font-family: microns;"></span></li>
 							<li>Alterar fator de ampliação</li>
 							<li>Alternar ampliação de painel</li>
-							<li>Page crop <span style="font-family: microns;"></span></li>
-							<li>Margin <span style="font-family: microns;"></span></li>
+							<li>Recorte de página <span style="font-family: microns;"></span></li>
+							<li>Margem <span style="font-family: microns;"></span></li>
 							<li>Sobreposição horizontal</li>
 							<li>Sobreposição vertical</li>
 
-							<li>Fit <span style="font-family: microns;"></span></li>
-							<li>Zoom to <span style="font-family: microns;"></span></li>
-							<li>Number of columns/rows to split page <span style="font-family: microns;"></span></li>
-							<li>Zoom factor <span style="font-family: microns;"></span></li>
-							<li>Direction <span style="font-family: microns;"></span></li>
-							<li>View mode <span style="font-family: microns;"></span></li>
-							<li>Page gap <span style="font-family: microns;"></span></li>
-							<li>Line spacing <span style="font-family: microns;"></span></li>
-							<li>Alignment <span style="font-family: microns;"></span></li>
-							<li>Font size <span style="font-family: microns;"></span></li>
+							<li>Ajuste <span style="font-family: microns;"></span></li>
+							<li>Ampliar para <span style="font-family: microns;"></span></li>
+							<li>Número de colunas/linhas para dividir página <span style="font-family: microns;"></span></li>
+							<li>Fator de ampliação <span style="font-family: microns;"></span></li>
+							<li>Direção <span style="font-family: microns;"></span></li>
+							<li>Modo de vista <span style="font-family: microns;"></span></li>
+							<li>Intervalo de página <span style="font-family: microns;"></span></li>
+							<li>Espaçamento de linha <span style="font-family: microns;"></span></li>
+							<li>Alinhamento <span style="font-family: microns;"></span></li>
+							<li>Tamanho da fonte <span style="font-family: microns;"></span></li>
 
-							<li>Change font size <span style="font-family: microns;"></span></li>
-							<li>Word gap <span style="font-family: microns;"></span></li>
-							<li>Reflow <span style="font-family: microns;"></span></li>
-							<li>Contrast <span style="font-family: microns;"></span></li>
-							<li>Dewatermark <span style="font-family: microns;"></span></li>
-							<li>Render quality <span style="font-family: microns;"></span></li>
-							<li>Document language <span style="font-family: microns;"></span></li>
-							<li>Forced OCR <span style="font-family: microns;"></span></li>
+							<li>Alterar tamanho da fonte <span style="font-family: microns;"></span></li>
+							<li>Intervalo entre palavras <span style="font-family: microns;"></span></li>
+							<li>Refluir <span style="font-family: microns;"></span></li>
+							<li>Contraste <span style="font-family: microns;"></span></li>
+							<li>Retirar marca de água <span style="font-family: microns;"></span></li>
+							<li>Qualidade de renderização <span style="font-family: microns;"></span></li>
+							<li>Idioma do documento <span style="font-family: microns;"></span></li>
+							<li>OCR forçado <span style="font-family: microns;"></span></li>
 							<li>Writing direction <span style="font-family: microns;"></span></li>
 
 							<li>Invert document <span style="font-family: microns;"></span></li>
