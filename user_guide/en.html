@@ -1993,7 +1993,7 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 						<tr>
 							<td style="vertical-align: top; width: 8%;"><img loading="lazy" class="img_inline" src="pictures/texture-box.svg" style="width:80%;"></td>
 							<td><p style="text-indent: 0rem;"><span class="label_red">Highlighting icon</span>
-							This icon shows up when you are in the <span class=ui>Select and highlight mode</span>. KOReader has an additional highlight mode which allows you to start a highlight and turn pages to make long highlights which can span multiple pages. You can read about this in the <a class="internalink" href="#bookmarks">BOOKMARKS, HIGHLIGHTING AND NOTES</a>
+							This icon shows up when you are in the <span class=ui>Select and highlight mode</span>. KOReader has an additional highlight mode which allows you to start a highlight and turn pages to make long highlights which can span multiple pages. You can read about this in the <a class="internalink" href="#L1-annotating">Annotating Documents</a>
 							section of this guide. When you start a highlight in this mode, this icon is shown at the corner to remind you that you are still in the highlighting mode. It disappears when you finish your highlight by <b>selecting the end of the passage</b>
 							or when you <b>cancel the highlight</b>
 							(by tapping again on the beginning of your highlight or on this <span class=ui>highlighting icon</span>).</p></td>
@@ -2648,7 +2648,7 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 						/ Settings / Alternative table of contents</div>
 
 					<p>You can find more info about the <b>table of contents</b>
-						tools available in KOReader in this relevant section of the guide: <a class="internalink" href="#toctools">Table Of Contents Tools</a></p>
+						tools available in KOReader in this relevant section of the guide: <a class="internalink" href="#L2-toctools">Table of Contents Tools</a></p>
 
 					<div class="L2-Sub-heading" id="L2-markingfornavigation" data-jump>4.2 Marking Pages</div>
 
@@ -3747,8 +3747,7 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 					</ul>
 
 					<p>You can see it in the example image above, next to the <b>Adjust margins</b>
-						style tweak. Now this style tweak is added to the actions list. You can find it under <span class=ui>Gesture Manager > Reflowable documents</span>
-						category. It will be at the end of the list.</p>
+						style tweak. To assign it to a gesture, open <span class=ui>Gestures in reader</span> and select a gesture. Your style tweak is at the end of the <span class=ui>Reflowable documents (epub, fb2, txt…)</span> list.</p>
 
 					<br>
 
@@ -3915,7 +3914,7 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 					or <b>temporarily disable</b>
 					corner long-press gestures. You can assign these actions to a gesture or use them in your <span class=ui>quick menu</span>. You can find them here:
 					<div class="menu-breadcrumbs">TOP MENU / <img class="img_inline" src="pictures/gear.svg" style="width:26px;">
-						/ Gesture manager / "ANY GESTURE" / Device / Toggle┆Ignore long-press on corners</div></div>
+						/ Taps and gestures / Gestures in reader / "ANY GESTURE" / Device / Toggle long-press on corners or Ignore long-press on corners</div></div>
 
 					<div class="L3-Smaller-heading">Select and highlight mode</div>
 
@@ -4446,7 +4445,7 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 					<p>This action is under:</p>
 
 					<div class="menu-breadcrumbs">TOP MENU / <img class="img_inline" src="pictures/gear.svg" style="width:22px;">
-						/ Taps and Gestures / Gesture manager / "ANY GESTURE" / Screen and lights / Full refresh rate</div>
+						/ Taps and gestures / Gestures in reader / "ANY GESTURE" / Screen and lights / Full refresh rate (always)</div>
 
 					<div class="L2-Sub-heading" id="L2-panelzoom">8.2 Panel Zoom</div>
 
@@ -5500,7 +5499,7 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 
 					<div class=warning><span class=microns_warning title="Warning"></span>
 					KOReader recognizes deleted files from their file hashes. This means the file you copied back to your device should be identical to the deleted file. Any changes like Calibre metadata written into the file or PDF highlights added, will change the hash of a file. In this case KOReader can't offer you the <span class=ui>Restore</span>
-					option because it will see this as a different file. See the next section of the guide for more detailed info: <a class="internalink" href="L2-metadatastorage">Book Metadata Storage</a></div>
+					option because it will see this as a different file. See the next section of the guide for more detailed info: <a class="internalink" href="#L2-metadatastorage">Book Metadata Storage</a></div>
 
 					<div class="L2-Sub-heading" id="L2-metadatastorage">9.8 Book Metadata Storage<span class=microns_warning title="Advanced topic"></span></div>
 
@@ -5697,11 +5696,13 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 
 					<div class="L2-Sub-heading" id="L2-predefinedgestures">10.2 Predefined Gestures</div>
 					<p>
-						This section lists the gestures that are enabled when you install KOReader. You can change these gestures according to your preferences via:
+						This section lists the gestures that are enabled when you install KOReader. With a book open, you can change them here:
 					</p>
 
 					<div class="menu-breadcrumbs">TOP MENU / <img class="img_inline" src="pictures/gear.svg" style="width:22px;">
-						/ Gesture Manager</div>
+						/ Taps and gestures / Gestures in reader</div>
+
+					<p>In the file browser, choose <span class=ui>Gestures in file browser</span> under <span class=ui>Taps and gestures</span>.</p>
 
 					<p>You can see an overview of your currently defined gestures here:</p>
 					<div class="menu-breadcrumbs" data-jump>TOP MENU / <img class="img_inline" src="pictures/gear.svg" style="width:26px;">
@@ -6373,13 +6374,12 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 					<div class="L3-Smaller-heading">Easy method</div>
 
 					<ol>
-						<li>Go to <span class=ui>Gesture Manager</span>
-							menu via:
+						<li>With a book open, go to the following menu. To set up the gesture in the file browser, choose <span class=ui>Gestures in file browser</span> instead.
 							<div class="menu-breadcrumbs">TOP MENU / <img class="img_inline" src="pictures/gear.svg" style="width:22px;">
-								/ Taps and Gestures / Gesture Manager</div></li>
+								/ Taps and gestures / Gestures in reader</div></li>
 						<li>Decide a gesture for opening your menu and tap on it.</li>
 						<li>Choose the actions you want to see in your menu from the gesture configuration menu. You can select many actions at once of course.</li>
-						<li>After selecting all your actions, you will tell KOReader to treat this gesture as a menu. You achieve this by enabling <span class=ui>Show as Quick Menu</span>
+						<li>After selecting all your actions, you will tell KOReader to treat this gesture as a menu. You achieve this by enabling <span class=ui>Show as QuickMenu</span>
 							item on the second page as you can see <b>in the picture below</b>.</li>
 						<li>You can sort your menu items with the <span class=ui>Arrange actions and QuickMenu separators</span>
 							option from the same menu.</li>
@@ -6408,13 +6408,13 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 					Go to your newly created <span class=ui>Profile</span>
 					and enable <span class=ui>Show in action list</span>
 					(shown in the image below). This will make your <span class=ui>Profile</span>
-					visible in the <span class=ui>Gesture Manager</span>. Also enable <span class=ui>Show as Quick Menu</span>
+					visible in the <span class=ui>Gesture Manager</span>. Also enable <span class=ui>Show as QuickMenu</span>
 					(also in the image below) so your profile will be shown as a menu instead of being silently executed.</p>
 
 					<img loading="lazy" src="pictures/quickmenu_advanced.png" style="width:100%;">
 
 					<p><b>2.</b>
-					Now we need a way to access our menu. Go to the <span class=ui>Gesture Manager</span>
+					Now we need a way to access our menu. Open <span class=ui>Gestures in reader</span> or <span class=ui>Gestures in file browser</span>
 					and choose a gesture from the list to assign to our menu. Let’s say we want to tap the corner of the screen to show menu. Now tap on <span class=ui>Tap corner</span>
 					then choose <span class=ui>Bottom left</span>. Now tap on <span class=ui>General</span>
 					and go to the second page. You will find your profile as <span class=ui>Profile x</span>
@@ -6453,21 +6453,21 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 					<p>You can enable this option from the following menu if you have a <b>Gesture Manager based (Easy method)</b>
 						Quick Menu:</p>
 
-					<div class="menu-breadcrumbs">TOP MENU / <img class="img_inline" src="pictures/gear.svg" style="width:22px;">/ Taps and Gestures / Gesture Manager / "Your Quick Menu gesture" / Keep Quick Menu open</div>
+					<div class="menu-breadcrumbs">TOP MENU / <img class="img_inline" src="pictures/gear.svg" style="width:22px;">/ Taps and gestures / Gestures in reader / "Your Quick Menu gesture" / Keep QuickMenu open</div>
 
 					<p>Or from this menu, if you have a <b>Profiles based – (Advanced method)</b>
 						Quick Menu:</p>
 
-					<div class="menu-breadcrumbs">TOP MENU / <img class="img_inline" src="pictures/top_tools.svg" style="width:22px;">/ Profiles / "Your Quick Menu profile" / Edit actions / Keep Quick Menu open</div>
+					<div class="menu-breadcrumbs">TOP MENU / <img class="img_inline" src="pictures/top_tools.svg" style="width:22px;">/ Profiles / "Your Quick Menu profile" / Edit actions / Keep QuickMenu open</div>
 
 					<div class="L3-Smaller-heading">Opening Quick Menu at the gesture position</div>
 
-					<p>Normally Quick Menu opens centered at the middle of the screen. If you are using your e-reader with one hand, you can activate a setting which will open your menu at the gesture position. This way, menu will be closer to your finger and easier to access. To use this feature enable this option:</p>
+					<p>By default, the Quick Menu opens in the center of the screen. To open it where you perform the gesture, choose:</p>
 
-					<div class="menu-breadcrumbs">TOP MENU / <img class="img_inline" src="pictures/gear.svg" style="width:22px;">/ Taps and Gestures / Gesture Manager / "Your Quick Menu gesture" / Anchor Quick Menu to gesture position</div>
+					<div class="menu-breadcrumbs">TOP MENU / <img class="img_inline" src="pictures/gear.svg" style="width:22px;">/ Taps and gestures / Gestures in reader / "Your Quick Menu gesture" / QuickMenu position / gesture position</div>
 
 					<div class=info><span class=microns_info title="Contextual information"></span>
-					This is available only in a Quick Menu which is created via Gesture Manager (Easy method above).</div>
+					The <span class=ui>gesture position</span> option is available for gestures with <span class=ui>Show as QuickMenu</span> enabled (see the Easy method above).</div>
 
 					<div class="L3-Smaller-heading" data-jump>Adding profiles as menu items to a Quick Menu</div>
 
@@ -6573,7 +6573,7 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 							from the profile’s menu. Now you can select it via:
 
 							<div class="menu-breadcrumbs">TOP MENU / <img class="img_inline" src="pictures/gear.svg" style="width:22px;">
-								/ Taps and gestures / Gesture manager / "ANY GESTURE" / General / Profile  "YOUR PROFILE NAME"</div></li>
+								/ Taps and gestures / Gestures in reader / "ANY GESTURE" / General / Profile "YOUR PROFILE NAME"</div></li>
 						<li>From your <span class=ui>Quick Menu</span>.</li>
 						<li>You can also activate a profile <b>automatically</b>
 							depending on some conditions. See the next heading to learn how to use this powerful feature.</li>
@@ -6754,17 +6754,16 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 
 					<p>Profiles are auto-executed with a tiny delay to avoid interference with other operations/events of KOReader. But in some cases like <b>closing a document</b>, profile has to be executed instantly to be able to perform its actions.</p>
 
-					<p>You can enable this instant execution option from:</p>
+					<p>To run a profile immediately, choose:</p>
 
 					<div class="menu-breadcrumbs">TOP MENU / <img class="img_inline" src="pictures/top_tools.svg" style="width:26px;">
-						/ Profiles / "Your profile name" / Auto-execute / Execute promptly</div>
+						/ Profiles / "Your profile name" / Auto-execute / Executing delay / promptly</div>
 
-					<p>When you enable this option, for example on a profile with the trigger <span class=ui>on book closing</span>, your profile will be executed <b>before</b>
+					<p>When you select <span class=ui>promptly</span> for a profile with the trigger <span class=ui>on book closing</span>, your profile will be executed <b>before</b>
 						the document is closed. This running order is necessary for proper execution in this case.</p>
 
 					<p>Whenever you enable <span class=ui>Auto-execute</span>
-						for a profile, we suggest enabling this <span class=ui>Execute promptly</span>
-						option too. If you observe that your profile is not working correctly, then you can try disabling this option.</p>
+						for a profile, we suggest selecting <span class=ui>promptly</span>. If the profile does not work as expected, return to <span class=ui>Executing delay</span> and select <span class=ui>default</span>.</p>
 
 					<div class=warning><span class=microns_warning title="Warning"></span>
 					This setting may also cause (unknown) issues, because the number of action combinations in a profile is almost infinite and we don't know how they might interact. This is why it doesn't come enabled by <b>default</b>.</div>
@@ -6789,7 +6788,7 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 					</ol>
 
 					<p>Adding/removing actions of a set and enabling/sorting <span class=ui>Quick Menu</span>
-						are done via the same <span class=ui>actions menu</span>. The only difference is that the actions menu in the Gesture manager has two more items (Pass through), that is why <span class=ui>Show as Quick Menu</span>
+						are done via the same <span class=ui>actions menu</span>. The only difference is that the actions menu in the Gesture manager has two more items (Pass through), that is why <span class=ui>Show as QuickMenu</span>
 						and <span class=ui>Sort</span>
 						items are on the second page.</p>
 
@@ -7163,11 +7162,14 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 						<li>Restart KOReader</li>
 					</ol>
 
-					<div class="L3-Smaller-heading">Patch manager</div>
+					<div class="L3-Smaller-heading">Patch management</div>
 
-					<p>When you create a patches directory as instructed, a new plugin named <span class=ui>Patch Management</span>
-						becomes available in the plugins menu after restarting KOReader. With this plugin you can see the list and status of your user patches and enable/disable them. You can tap <span class=ui>About patch manager</span>
-						menu item to see more info.</p>
+					<p>After creating the <span class=ui>patches</span> directory and restarting KOReader, open:</p>
+
+					<div class="menu-breadcrumbs">TOP MENU / <img class="img_inline" src="pictures/top_tools.svg" style="width:22px;" alt="Tools">
+						/ More tools / Patch management</div>
+
+					<p>Here you can check the status of your patches and enable or disable them. Select <span class=ui>About patch management</span> for details.</p>
 
 					<div class="L3-Smaller-heading">Naming the patch</div>
 
@@ -7337,7 +7339,7 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 						feature on the desktop computers. You can find this feature under:</p>
 
 					<div class="menu-breadcrumbs">TOP MENU / <img class="img_inline" src="pictures/gear.svg" style="width:22px;">
-						/ Taps and gestures / Gesture manager / "ANY GESTURE" / General / Open Previous Document</div>
+						/ Taps and gestures / Gestures in reader / "ANY GESTURE" / General / Open previous document</div>
 
 					<p>Also you can use the <span class=ui>History</span>
 						dialog to switch between documents quickly. The history screen can be opened with the <span style="font-family: microns;"></span>
@@ -7451,7 +7453,7 @@ Everything is automatically generated based on en.html + PO files from Weblate.
 						<li>Choose any gesture (including the complex ones with custom multiswipes) and make it your <b>"unlock"</b>
 							gesture by going to:
 							<div class="menu-breadcrumbs">TOP MENU / <img class="img_inline" src="pictures/gear.svg" style="width:22px;">
-								/ Taps and gestures / Gesture manager / "ANY GESTURE" / Device / Exit sleep screen</div></li>
+								/ Taps and gestures / Gestures in reader / "ANY GESTURE" / Device / Exit sleep screen</div></li>
 						<li>And then enable this option:
 							<div class="menu-breadcrumbs">TOP MENU / <img class="img_inline" src="pictures/gear.svg" style="width:22px;">
 								/ Screen / Sleep screen / Postpone screen update after wake-up / Until 'Exit sleep screen' gesture</div></li>
